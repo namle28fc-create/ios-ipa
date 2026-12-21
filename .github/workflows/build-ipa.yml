@@ -1,5 +1,12 @@
 name: Build IPA
-on: workflow_dispatch
+
+on:
+  workflow_dispatch:
+    inputs:
+      xcode_version:
+        description: 'Phiên bản Xcode (ví dụ 16.2, 15.4, latest-stable)'
+        required: false
+        default: '16.2'
 
 jobs:
   build:
@@ -9,12 +16,34 @@ jobs:
         with:
           lfs: true
 
-      - name: Cài Pods (nếu có)
+      - name: Xem Xcode co san tren may
+        run: |
+          sw_vers
+          uname -m
+          ls /Applications | grep -i xcode || true
+          xcode-select -p
+          xcodebuild -version || true
+          xcodebuild -showsdks || true
+
+      - name: Chon Xcode
+        uses: maxim-lobanov/setup-xcode@v1
+        with:
+          xcode-version: ${{ github.event.inputs.xcode_version }}
+
+      - name: Xac nhan Xcode da chon
+        run: |
+          xcode-select -p
+          xcodebuild -version
+          xcodebuild -showsdks
+          sudo xcodebuild -license accept || true
+          xcodebuild -runFirstLaunch || true
+
+      - name: Cai Pods (neu co)
         run: |
           cd ios
           if [ -f Podfile ]; then pod install; fi
 
-      - name: Build không ký
+      - name: Build khong ky
         run: |
           cd ios
           if [ -d Unity-iPhone.xcworkspace ]; then
@@ -23,10 +52,11 @@ jobs:
             TARGET="-project Unity-iPhone.xcodeproj"
           fi
           xcodebuild $TARGET -scheme Unity-iPhone -configuration Release \
-            -sdk iphoneos -derivedDataPath ../build \
+            -sdk iphoneos -destination 'generic/platform=iOS' \
+            -derivedDataPath ../build \
             CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY=""
 
-      - name: Đóng gói IPA
+      - name: Dong goi IPA
         run: |
           mkdir Payload
           cp -R build/Build/Products/Release-iphoneos/*.app Payload/
