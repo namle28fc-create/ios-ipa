@@ -21,3 +21,47 @@ jobs:
           echo "Các bản Xcode có sẵn:"
           ls -d /Applications/Xcode*.app
           XC=$(ls -d /Applications/Xcode_*.app | grep -vi beta | sort -V | head -n 1)
+          echo "Chọn: $XC"
+          sudo xcode-select -s "$XC/Contents/Developer"
+          xcodebuild -version
+          xcodebuild -showsdks
+
+      - name: Kiểm tra thư mục build
+        run: |
+          ls -la "$BUILD_DIR"
+          test -d "$BUILD_DIR/Unity-iPhone.xcodeproj"
+
+      - name: CocoaPods (bỏ qua nếu không có Podfile)
+        working-directory: ${{ env.BUILD_DIR }}
+        run: |
+          if [ -f Podfile ]; then pod install; fi
+
+      - name: Build không ký
+        working-directory: ${{ env.BUILD_DIR }}
+        run: |
+          set -o pipefail
+          if [ -d Unity-iPhone.xcworkspace ]; then
+            TARGET="-workspace Unity-iPhone.xcworkspace"
+          else
+            TARGET="-project Unity-iPhone.xcodeproj"
+          fi
+          xcodebuild $TARGET -scheme Unity-iPhone -configuration Release \
+            -sdk iphoneos \
+            -derivedDataPath "$RUNNER_TEMP/build" \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            build
+
+      - name: Đóng gói IPA
+        run: |
+          APP=$(find "$RUNNER_TEMP/build/Build/Products" -maxdepth 2 -name "*.app" | head -n 1)
+          echo "Tìm thấy: $APP"
+          mkdir -p Payload
+          cp -R "$APP" Payload/
+          zip -r app-unsigned.ipa Payload
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: unsigned-ipa
+          path: app-unsigned.ipa
