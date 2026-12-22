@@ -1,4 +1,4 @@
-#if PLATFORM_BRATWURST
+#if PLATFORM_VISIONOS
 
 #import "UnityViewControllerBase.h"
 #import "UnityAppController.h"
@@ -6,4 +6,4 @@
 @implementation UnityDefaultViewController
 @end
 
-#endif // PLATFORM_BRATWURST
+#endif // PLATFORM_VISIONOS

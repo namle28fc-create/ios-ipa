@@ -151,6 +151,7 @@ struct AttachmentTimeline_t3D127A49A3AAEB911E5E6A99F0A7DC5BBCC39DB1;
 struct Binder_t91BFCE95A7057FADF4D8A1A342AFE52872246235;
 struct Bone_t4DCECFB81ED9C0BDD1A9B761CAE8FAA260417CA5;
 struct BoneData_t84F99F74AB40F657E1EB4C464E15811430305B7A;
+struct BoundingBoxAttachment_tCA4843C3E9EEF410AAFA78D2D00291C938907F44;
 struct ClippingAttachment_t9958F7CB96E1378A33774098F2E27DDA0D06A356;
 struct ColorTimeline_t47118E766EB711D4B9BDE023D9CF370CED0D536D;
 struct ConstraintData_t78B4B56F50592CC846546FE2F2FA6EE137D8CD45;
@@ -648,22 +649,6 @@ struct Bone_t4DCECFB81ED9C0BDD1A9B761CAE8FAA260417CA5  : public RuntimeObject
 	bool ___sorted;
 	bool ___active;
 };
-struct BoneData_t84F99F74AB40F657E1EB4C464E15811430305B7A  : public RuntimeObject
-{
-	int32_t ___index;
-	String_t* ___name;
-	BoneData_t84F99F74AB40F657E1EB4C464E15811430305B7A* ___parent;
-	float ___length;
-	float ___x;
-	float ___y;
-	float ___rotation;
-	float ___scaleX;
-	float ___scaleY;
-	float ___shearX;
-	float ___shearY;
-	int32_t ___transformMode;
-	bool ___skinRequired;
-};
 struct ConstraintData_t78B4B56F50592CC846546FE2F2FA6EE137D8CD45  : public RuntimeObject
 {
 	String_t* ___name;
@@ -843,22 +828,6 @@ struct Slot_t6C9F8A568734A033D371E1FA269E58AE118DEB85  : public RuntimeObject
 	ExposedList_1_tD73D23BD855506DEC8EFBB0A8EAA86A1F2053245* ___deform;
 	int32_t ___attachmentState;
 };
-struct SlotData_t2816203E3F6E61D19CD0F98B0654EBBF50E30BB1  : public RuntimeObject
-{
-	int32_t ___index;
-	String_t* ___name;
-	BoneData_t84F99F74AB40F657E1EB4C464E15811430305B7A* ___boneData;
-	float ___r;
-	float ___g;
-	float ___b;
-	float ___a;
-	float ___r2;
-	float ___g2;
-	float ___b2;
-	bool ___hasSecondColor;
-	String_t* ___attachmentName;
-	int32_t ___blendMode;
-};
 struct String_t  : public RuntimeObject
 {
 	int32_t ____stringLength;
@@ -1010,19 +979,6 @@ struct IntPtr_t
 {
 	void* ___m_value;
 };
-struct PathConstraintData_tDFEB8B30C77ED18DEA49FAD5842C2B28A272CA0F  : public ConstraintData_t78B4B56F50592CC846546FE2F2FA6EE137D8CD45
-{
-	ExposedList_1_t8AB80252C5BCE6B8A6A9C0098C944FC1A20830FF* ___bones;
-	SlotData_t2816203E3F6E61D19CD0F98B0654EBBF50E30BB1* ___target;
-	int32_t ___positionMode;
-	int32_t ___spacingMode;
-	int32_t ___rotateMode;
-	float ___offsetRotation;
-	float ___position;
-	float ___spacing;
-	float ___rotateMix;
-	float ___translateMix;
-};
 struct PathConstraintMixTimeline_t9634D302528A7B1D9B6C6527E73C7DA9C839B896  : public CurveTimeline_t2094AC2CB382D03145BAFF4E70C09C5A1435E07E
 {
 	int32_t ___pathConstraintIndex;
@@ -1159,6 +1115,14 @@ struct SkinEntry_tACB08011A31FCF4A72C87167112DE23DB47B5198_marshaled_com
 	Attachment_t4D43569E95C449AD75732FC16B0A47F07F176204* ___attachment;
 	int32_t ___hashCode;
 };
+struct AttachmentType_tA3BEF7E9D6035878229D3BF67F68E5726712750A 
+{
+	int32_t ___value__;
+};
+struct BlendMode_t0A136AF015FE67C8B00B2507E77E62B3C5EF42D3 
+{
+	int32_t ___value__;
+};
 struct BoundingBoxAttachment_tCA4843C3E9EEF410AAFA78D2D00291C938907F44  : public VertexAttachment_t664CA8A1B5A0699762A0CE9A8E4ABF6D1BAE89B9
 {
 };
@@ -1223,23 +1187,17 @@ struct Exception_t_marshaled_com
 	Il2CppSafeArray* ___native_trace_ips;
 	int32_t ___caught_in_unmanaged;
 };
-struct FileStream_t07C7222EE10B75F352B89B76E60820160FF10AD8  : public Stream_tF844051B786E8F7F4244DBD218D74E8617B9A2DE
+struct FileAccess_t3992FF4CCC61971B804DD291F06F696C3CF33C30 
 {
-	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___buf;
-	String_t* ___name;
-	SafeFileHandle_t033FA6AAAC65F4BB25F4CBA9A242A58C95CD406E* ___safeHandle;
-	bool ___isExposed;
-	int64_t ___append_startpos;
-	int32_t ___access;
-	bool ___owner;
-	bool ___async;
-	bool ___canseek;
-	bool ___anonymous;
-	bool ___buf_dirty;
-	int32_t ___buf_size;
-	int32_t ___buf_length;
-	int32_t ___buf_offset;
-	int64_t ___buf_start;
+	int32_t ___value__;
+};
+struct FileMode_t111B48D5347628AEFCBF9A0EC2833827A302ECBA 
+{
+	int32_t ___value__;
+};
+struct FileShare_t0A0E9739F5AB44D6B8026C9D2A2F1CEEE442733A 
+{
+	int32_t ___value__;
 };
 struct MeshAttachment_t129AA3395D17D2957BCBA07FFC642CD9993DDF35  : public VertexAttachment_t664CA8A1B5A0699762A0CE9A8E4ABF6D1BAE89B9
 {
@@ -1279,8 +1237,16 @@ struct PathAttachment_t8DFE0FF1F7A9950683FC14C486D2B9358D5BCB70  : public Vertex
 struct PathConstraintSpacingTimeline_t60D0519494F506BAF7DCA8FC28067F3288459BAF  : public PathConstraintPositionTimeline_t526029A398BEEE50A089F37D04E088CFA04122C6
 {
 };
+struct PositionMode_t680B6052DB6B0166D773A338C8A155945E582212 
+{
+	int32_t ___value__;
+};
 struct PowOut_tE5F62893D531C6E27506056F9F82B4315E372C60  : public Pow_tF5CE10769FDF1670C3DC50B778CB63F76A63EBA0
 {
+};
+struct RotateMode_tFEBBD39E407F44367CB2E7D26350B634177A38FB 
+{
+	int32_t ___value__;
 };
 struct RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 
 {
@@ -1296,9 +1262,76 @@ struct ScaleTimeline_tD7DC2CAFCB9D3DD26F3F264F8949C09621D9AE1B  : public Transla
 struct ShearTimeline_tEA5DD6588FC2CDE47438739646409726BE438DEB  : public TranslateTimeline_t36EFB83F76B7F46E3F19659128CF4F5428FEF8C5
 {
 };
+struct SpacingMode_tF195439963FE5F178C50AF1AFED5A14363113A5B 
+{
+	int32_t ___value__;
+};
 struct TransformMode_tBE7B74C5F7DE70A4EEBAB1646101BB58AE78F27C 
 {
 	int32_t ___value__;
+};
+struct BoneData_t84F99F74AB40F657E1EB4C464E15811430305B7A  : public RuntimeObject
+{
+	int32_t ___index;
+	String_t* ___name;
+	BoneData_t84F99F74AB40F657E1EB4C464E15811430305B7A* ___parent;
+	float ___length;
+	float ___x;
+	float ___y;
+	float ___rotation;
+	float ___scaleX;
+	float ___scaleY;
+	float ___shearX;
+	float ___shearY;
+	int32_t ___transformMode;
+	bool ___skinRequired;
+};
+struct FileStream_t07C7222EE10B75F352B89B76E60820160FF10AD8  : public Stream_tF844051B786E8F7F4244DBD218D74E8617B9A2DE
+{
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___buf;
+	String_t* ___name;
+	SafeFileHandle_t033FA6AAAC65F4BB25F4CBA9A242A58C95CD406E* ___safeHandle;
+	bool ___isExposed;
+	int64_t ___append_startpos;
+	int32_t ___access;
+	bool ___owner;
+	bool ___async;
+	bool ___canseek;
+	bool ___anonymous;
+	bool ___buf_dirty;
+	int32_t ___buf_size;
+	int32_t ___buf_length;
+	int32_t ___buf_offset;
+	int64_t ___buf_start;
+};
+struct PathConstraintData_tDFEB8B30C77ED18DEA49FAD5842C2B28A272CA0F  : public ConstraintData_t78B4B56F50592CC846546FE2F2FA6EE137D8CD45
+{
+	ExposedList_1_t8AB80252C5BCE6B8A6A9C0098C944FC1A20830FF* ___bones;
+	SlotData_t2816203E3F6E61D19CD0F98B0654EBBF50E30BB1* ___target;
+	int32_t ___positionMode;
+	int32_t ___spacingMode;
+	int32_t ___rotateMode;
+	float ___offsetRotation;
+	float ___position;
+	float ___spacing;
+	float ___rotateMix;
+	float ___translateMix;
+};
+struct SlotData_t2816203E3F6E61D19CD0F98B0654EBBF50E30BB1  : public RuntimeObject
+{
+	int32_t ___index;
+	String_t* ___name;
+	BoneData_t84F99F74AB40F657E1EB4C464E15811430305B7A* ___boneData;
+	float ___r;
+	float ___g;
+	float ___b;
+	float ___a;
+	float ___r2;
+	float ___g2;
+	float ___b2;
+	bool ___hasSecondColor;
+	String_t* ___attachmentName;
+	int32_t ___blendMode;
 };
 struct SystemException_tCC48D868298F4C0705279823E34B00F4FBDB7295  : public Exception_t
 {
@@ -4548,6 +4581,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VertexAttachment__cctor_m70A70E25B2C5192
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BoneData_t84F99F74AB40F657E1EB4C464E15811430305B7A* Bone_get_Data_mC4145D57AA72B76C86EB59A6DBF49563F27D53CA (Bone_t4DCECFB81ED9C0BDD1A9B761CAE8FAA260417CA5* __this, const RuntimeMethod* method) 
 {
 	{
@@ -6388,6 +6429,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* BoneData_ToString_m4791F37205688DA1
 		return L_0;
 	}
 }
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -12631,6 +12680,30 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PathConstraintData_set_TranslateMix_m744
 		return;
 	}
 }
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif

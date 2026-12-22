@@ -39,6 +39,7 @@ extern void BufferManager__ctor_m18C27C56D0CDB3F2B498D19F66562E887F4B3FDF (void)
 extern void SpriteSkin_get_sprite_mF15B0997564F1606CF54BABBE096459267570BDA (void);
 extern void SpriteSkin_get_spriteRenderer_m6BA6C5145F499FE6E718CE0C5BAE27450A9BDC80 (void);
 extern void SpriteSkin_get_spriteBoneWeights_m3F8CC9F85725ABD50DBB038E98869B86A53B0D73 (void);
+extern void SpriteSkin_get_dataIndex_m0254FD14560F5DBE6AF5D3F2C195E19C24A89FA6 (void);
 extern void SpriteSkin_get_autoRebind_m95820D1D14C64B25C58D2781C2D25556C75B5968 (void);
 extern void SpriteSkin_set_autoRebind_mDEE587A61DA9E162B6DF4B00DD50948493A04ADE (void);
 extern void SpriteSkin_get_boneTransforms_mD8CC46A5BAECECFEF8EE686CBE3C6E23569EE1D9 (void);
@@ -90,10 +91,12 @@ extern void SpriteSkin_GetSpriteBonesTransformFromPath_m6069CDC229A73558739E0900
 extern void SpriteSkin_CalculateBoneTransformsPath_m542BD7FEBC047939E4850CC03C936FF3C9B75315 (void);
 extern void SpriteSkin_DeactivateSkinning_mE3A93D904D7FD085827A85326A877E2CAAC7EE02 (void);
 extern void SpriteSkin_ResetSprite_m06E181F4DB7BFA9099DA1A453DC3CC6835D7F1F1 (void);
+extern void SpriteSkin_CountChildren_mF12E34775BCD805D3F7090212A0AFB00B8EEF7AD (void);
+extern void SpriteSkin_GetNewVertexDeformationHash_mCF8641139FA856721622F27CDB5FD3C884C3164B (void);
 extern void SpriteSkin__ctor_m68477AF9394FB0E996C4A6208E327B3683FA6AC5 (void);
 extern void Profiling__cctor_m71142E4CC419BC908E7DCB53FB855DC6F1AA40B2 (void);
-extern void U3CU3Ec__DisplayClass89_0__ctor_mFF6885501D3C4EBD9C0B3B9BCA82DB9D00EF8A6A (void);
-extern void U3CU3Ec__DisplayClass89_0_U3CGetSpriteBonesTransformsU3Eb__0_m37F16A88F0F94558FC938E6E04A672EE4596201C (void);
+extern void U3CU3Ec__DisplayClass92_0__ctor_mCA45C124A3ED11B8C894195F5FFF616771CB5EEF (void);
+extern void U3CU3Ec__DisplayClass92_0_U3CGetSpriteBonesTransformsU3Eb__0_m69DEB13405EBE3BF37FB7ECFFB896226FEABD098 (void);
 extern void PrepareDeformJob_Execute_m371FE77DC77A71B801C2ED2F08BD76ECAD5D4333 (void);
 extern void BoneDeformBatchedJob_Execute_mD24F84E1C367AC5B671D77CD67E961D395C28C61 (void);
 extern void SkinDeformBatchedJob_Execute_m105DF36043A75DCAC5E0111DE74EE0087D64E136 (void);
@@ -153,16 +156,19 @@ extern void SpriteSkinUtility_CalculateSpriteSkinBounds_m99D083830A48F235E94E562
 extern void SpriteSkinUtility_UpdateBounds_m9AE2780487507192D3150091AD31C6BCBD78CCD2 (void);
 extern void BurstedSpriteSkinUtilities_ValidateBoneWeights_m5E7F9120E9D22F0A097DD5B296BE3E9336D45017 (void);
 extern void BurstedSpriteSkinUtilities_ValidateBoneWeightsU24BurstManaged_m21CC2B3A2D0773D4D06FC7A380277502C103AC44 (void);
-extern void ValidateBoneWeights_00000116U24PostfixBurstDelegate__ctor_m13029415F51C949708B6860BBE7282CBCE7A11C9 (void);
-extern void ValidateBoneWeights_00000116U24PostfixBurstDelegate_Invoke_m78F350B0AAED3638EC431AAEF3A15A17D6E8BBF8 (void);
-extern void ValidateBoneWeights_00000116U24BurstDirectCall_GetFunctionPointerDiscard_m1FB44CA0CC7F40F1AF393D33D13A5327D84AB987 (void);
-extern void ValidateBoneWeights_00000116U24BurstDirectCall_GetFunctionPointer_m2CDE5DF74ACC2EEF75B3C69E385A97C074FFE209 (void);
-extern void ValidateBoneWeights_00000116U24BurstDirectCall_Constructor_mF55161DB9E15457D66D0E3019A75039920A3F246 (void);
-extern void ValidateBoneWeights_00000116U24BurstDirectCall_Initialize_mC9C187C1EA8E31CB28DD4C7497C6219C48AC12B8 (void);
-extern void ValidateBoneWeights_00000116U24BurstDirectCall__cctor_mC3154A22173E736B136D4645F56DEEC53DF763A5 (void);
-extern void ValidateBoneWeights_00000116U24BurstDirectCall_Invoke_m899B25F8A4D2150E5350C4C64C9C772BCA3A02A4 (void);
+extern void ValidateBoneWeights_0000011EU24PostfixBurstDelegate__ctor_mB252F9D2BAF4978C465EA12C3B146D67C8A81C67 (void);
+extern void ValidateBoneWeights_0000011EU24PostfixBurstDelegate_Invoke_m2956AFD2CF0E6CFCD1B6FA73DB6B25DF60CC9839 (void);
+extern void ValidateBoneWeights_0000011EU24BurstDirectCall_GetFunctionPointerDiscard_m026FA5A3A5D892F6258B052223884132B13113E8 (void);
+extern void ValidateBoneWeights_0000011EU24BurstDirectCall_GetFunctionPointer_m80634850F9CB672F88EA2C9B405E7DADEF4E308B (void);
+extern void ValidateBoneWeights_0000011EU24BurstDirectCall_Constructor_m585628E3BCB30C010921A44734102585E5526B7C (void);
+extern void ValidateBoneWeights_0000011EU24BurstDirectCall_Initialize_m3459B7929BBBE162B07D6DA3874A93625F533256 (void);
+extern void ValidateBoneWeights_0000011EU24BurstDirectCall__cctor_mC078203D5C0560EA5A84A9F4DCB588E051A84260 (void);
+extern void ValidateBoneWeights_0000011EU24BurstDirectCall_Invoke_m381EE91268F2A19E50E2356A0E7A8CFA84C349CD (void);
 extern void TransformAccessJob__ctor_mD6EAD8E55DC39C30642951F0247FFA88B681583B (void);
+extern void TransformAccessJob_ResetCache_m9DD6FA7692B7DD03131D2E9A9E6EF82F3C0FB065 (void);
+extern void TransformAccessJob_InitializeDataStructures_m020A60543A286A9EC487E6DC777FC034734F5465 (void);
 extern void TransformAccessJob_Destroy_m7E55E78C9A1623D95B3FB7213459F570DC410779 (void);
+extern void TransformAccessJob_ClearDataStructures_m4AFA32B0BBA00ACAEC589AFEFC7CC6862CE88DBB (void);
 extern void TransformAccessJob_get_transformData_mA6B68A115FF7CED15402C2F21E9F69BDF8E19A3B (void);
 extern void TransformAccessJob_get_transformMatrix_m0CC3B74850876DE7614AECF25BC8066778B1D00E (void);
 extern void TransformAccessJob_AddTransform_mBDE033F954908A88B2EBCE1B36AA8B143C86C92F (void);
@@ -173,14 +179,14 @@ extern void TransformAccessJob_GetDebugLog_mB459C748C56775F1D4333B60892921C46EAE
 extern void TransformAccessJob_RemoveTransformsByIds_m551E8030E2E18DDAD63024323AB7F39C578AB5E3 (void);
 extern void TransformAccessJob_RemoveTransformById_m7E5E23AD603EEDAC55F4E44041BD91F25D892AEF (void);
 extern void TransformData__ctor_mED230D1775060C4D1C0F02F7D757436387F20BD2 (void);
-extern void U3CU3Ec__DisplayClass20_0__ctor_mB0D4D107A7AC9A693208FA063707397BC4A9FF0D (void);
-extern void U3CU3Ec__DisplayClass20_0_U3CRemoveTransformsByIdsU3Eb__0_m06548754222548FAE77084902DD15E4D29E9A3B0 (void);
-extern void U3CU3Ec__DisplayClass21_0__ctor_m0B7D9026590364762D4B02B3901B3DA1B141D48C (void);
-extern void U3CU3Ec__DisplayClass21_0_U3CRemoveTransformByIdU3Eb__0_m5DDEEC753C43EE6C12B7FD6E6DB23A4702C6D189 (void);
+extern void U3CU3Ec__DisplayClass23_0__ctor_m632D12C39AB7D8D20E15705C2694BB29168FFDE9 (void);
+extern void U3CU3Ec__DisplayClass23_0_U3CRemoveTransformsByIdsU3Eb__0_mD6EDC436CA94C890AF2EE0A7DDE16900961EDDE7 (void);
+extern void U3CU3Ec__DisplayClass24_0__ctor_m3E27CACAC8BAAD1F7AD9728819E22297D462F347 (void);
+extern void U3CU3Ec__DisplayClass24_0_U3CRemoveTransformByIdU3Eb__0_m3B59725839B17E59A31C9D6105D25D9183BAF368 (void);
 extern void LocalToWorldTransformAccessJob_Execute_mA0FF58AB3050E308CF060A21E25F5448F2C987FE (void);
 extern void WorldToLocalTransformAccessJob_Execute_m35BD603238353EFDA8B1D3249BFB2B662F7FCED5 (void);
 extern void U24BurstDirectCallInitializer_Initialize_m3D7699F95291919D3D61A7D414F04C3C9703A382 (void);
-static Il2CppMethodPointer s_methodPointers[186] = 
+static Il2CppMethodPointer s_methodPointers[192] = 
 {
 	Bone_get_guid_m818AD823C67F82F6B1D2E23739495D3BA3B74ED7,
 	Bone_set_guid_mECC3F2B1AFBFB75D5DA16EFC85884C674A46CC58,
@@ -225,6 +231,7 @@ static Il2CppMethodPointer s_methodPointers[186] =
 	SpriteSkin_get_sprite_mF15B0997564F1606CF54BABBE096459267570BDA,
 	SpriteSkin_get_spriteRenderer_m6BA6C5145F499FE6E718CE0C5BAE27450A9BDC80,
 	SpriteSkin_get_spriteBoneWeights_m3F8CC9F85725ABD50DBB038E98869B86A53B0D73,
+	SpriteSkin_get_dataIndex_m0254FD14560F5DBE6AF5D3F2C195E19C24A89FA6,
 	SpriteSkin_get_autoRebind_m95820D1D14C64B25C58D2781C2D25556C75B5968,
 	SpriteSkin_set_autoRebind_mDEE587A61DA9E162B6DF4B00DD50948493A04ADE,
 	SpriteSkin_get_boneTransforms_mD8CC46A5BAECECFEF8EE686CBE3C6E23569EE1D9,
@@ -276,10 +283,12 @@ static Il2CppMethodPointer s_methodPointers[186] =
 	SpriteSkin_CalculateBoneTransformsPath_m542BD7FEBC047939E4850CC03C936FF3C9B75315,
 	SpriteSkin_DeactivateSkinning_mE3A93D904D7FD085827A85326A877E2CAAC7EE02,
 	SpriteSkin_ResetSprite_m06E181F4DB7BFA9099DA1A453DC3CC6835D7F1F1,
+	SpriteSkin_CountChildren_mF12E34775BCD805D3F7090212A0AFB00B8EEF7AD,
+	SpriteSkin_GetNewVertexDeformationHash_mCF8641139FA856721622F27CDB5FD3C884C3164B,
 	SpriteSkin__ctor_m68477AF9394FB0E996C4A6208E327B3683FA6AC5,
 	Profiling__cctor_m71142E4CC419BC908E7DCB53FB855DC6F1AA40B2,
-	U3CU3Ec__DisplayClass89_0__ctor_mFF6885501D3C4EBD9C0B3B9BCA82DB9D00EF8A6A,
-	U3CU3Ec__DisplayClass89_0_U3CGetSpriteBonesTransformsU3Eb__0_m37F16A88F0F94558FC938E6E04A672EE4596201C,
+	U3CU3Ec__DisplayClass92_0__ctor_mCA45C124A3ED11B8C894195F5FFF616771CB5EEF,
+	U3CU3Ec__DisplayClass92_0_U3CGetSpriteBonesTransformsU3Eb__0_m69DEB13405EBE3BF37FB7ECFFB896226FEABD098,
 	PrepareDeformJob_Execute_m371FE77DC77A71B801C2ED2F08BD76ECAD5D4333,
 	BoneDeformBatchedJob_Execute_mD24F84E1C367AC5B671D77CD67E961D395C28C61,
 	SkinDeformBatchedJob_Execute_m105DF36043A75DCAC5E0111DE74EE0087D64E136,
@@ -339,16 +348,19 @@ static Il2CppMethodPointer s_methodPointers[186] =
 	SpriteSkinUtility_UpdateBounds_m9AE2780487507192D3150091AD31C6BCBD78CCD2,
 	BurstedSpriteSkinUtilities_ValidateBoneWeights_m5E7F9120E9D22F0A097DD5B296BE3E9336D45017,
 	BurstedSpriteSkinUtilities_ValidateBoneWeightsU24BurstManaged_m21CC2B3A2D0773D4D06FC7A380277502C103AC44,
-	ValidateBoneWeights_00000116U24PostfixBurstDelegate__ctor_m13029415F51C949708B6860BBE7282CBCE7A11C9,
-	ValidateBoneWeights_00000116U24PostfixBurstDelegate_Invoke_m78F350B0AAED3638EC431AAEF3A15A17D6E8BBF8,
-	ValidateBoneWeights_00000116U24BurstDirectCall_GetFunctionPointerDiscard_m1FB44CA0CC7F40F1AF393D33D13A5327D84AB987,
-	ValidateBoneWeights_00000116U24BurstDirectCall_GetFunctionPointer_m2CDE5DF74ACC2EEF75B3C69E385A97C074FFE209,
-	ValidateBoneWeights_00000116U24BurstDirectCall_Constructor_mF55161DB9E15457D66D0E3019A75039920A3F246,
-	ValidateBoneWeights_00000116U24BurstDirectCall_Initialize_mC9C187C1EA8E31CB28DD4C7497C6219C48AC12B8,
-	ValidateBoneWeights_00000116U24BurstDirectCall__cctor_mC3154A22173E736B136D4645F56DEEC53DF763A5,
-	ValidateBoneWeights_00000116U24BurstDirectCall_Invoke_m899B25F8A4D2150E5350C4C64C9C772BCA3A02A4,
+	ValidateBoneWeights_0000011EU24PostfixBurstDelegate__ctor_mB252F9D2BAF4978C465EA12C3B146D67C8A81C67,
+	ValidateBoneWeights_0000011EU24PostfixBurstDelegate_Invoke_m2956AFD2CF0E6CFCD1B6FA73DB6B25DF60CC9839,
+	ValidateBoneWeights_0000011EU24BurstDirectCall_GetFunctionPointerDiscard_m026FA5A3A5D892F6258B052223884132B13113E8,
+	ValidateBoneWeights_0000011EU24BurstDirectCall_GetFunctionPointer_m80634850F9CB672F88EA2C9B405E7DADEF4E308B,
+	ValidateBoneWeights_0000011EU24BurstDirectCall_Constructor_m585628E3BCB30C010921A44734102585E5526B7C,
+	ValidateBoneWeights_0000011EU24BurstDirectCall_Initialize_m3459B7929BBBE162B07D6DA3874A93625F533256,
+	ValidateBoneWeights_0000011EU24BurstDirectCall__cctor_mC078203D5C0560EA5A84A9F4DCB588E051A84260,
+	ValidateBoneWeights_0000011EU24BurstDirectCall_Invoke_m381EE91268F2A19E50E2356A0E7A8CFA84C349CD,
 	TransformAccessJob__ctor_mD6EAD8E55DC39C30642951F0247FFA88B681583B,
+	TransformAccessJob_ResetCache_m9DD6FA7692B7DD03131D2E9A9E6EF82F3C0FB065,
+	TransformAccessJob_InitializeDataStructures_m020A60543A286A9EC487E6DC777FC034734F5465,
 	TransformAccessJob_Destroy_m7E55E78C9A1623D95B3FB7213459F570DC410779,
+	TransformAccessJob_ClearDataStructures_m4AFA32B0BBA00ACAEC589AFEFC7CC6862CE88DBB,
 	TransformAccessJob_get_transformData_mA6B68A115FF7CED15402C2F21E9F69BDF8E19A3B,
 	TransformAccessJob_get_transformMatrix_m0CC3B74850876DE7614AECF25BC8066778B1D00E,
 	TransformAccessJob_AddTransform_mBDE033F954908A88B2EBCE1B36AA8B143C86C92F,
@@ -361,10 +373,10 @@ static Il2CppMethodPointer s_methodPointers[186] =
 	TransformAccessJob_RemoveTransformsByIds_m551E8030E2E18DDAD63024323AB7F39C578AB5E3,
 	TransformAccessJob_RemoveTransformById_m7E5E23AD603EEDAC55F4E44041BD91F25D892AEF,
 	TransformData__ctor_mED230D1775060C4D1C0F02F7D757436387F20BD2,
-	U3CU3Ec__DisplayClass20_0__ctor_mB0D4D107A7AC9A693208FA063707397BC4A9FF0D,
-	U3CU3Ec__DisplayClass20_0_U3CRemoveTransformsByIdsU3Eb__0_m06548754222548FAE77084902DD15E4D29E9A3B0,
-	U3CU3Ec__DisplayClass21_0__ctor_m0B7D9026590364762D4B02B3901B3DA1B141D48C,
-	U3CU3Ec__DisplayClass21_0_U3CRemoveTransformByIdU3Eb__0_m5DDEEC753C43EE6C12B7FD6E6DB23A4702C6D189,
+	U3CU3Ec__DisplayClass23_0__ctor_m632D12C39AB7D8D20E15705C2694BB29168FFDE9,
+	U3CU3Ec__DisplayClass23_0_U3CRemoveTransformsByIdsU3Eb__0_mD6EDC436CA94C890AF2EE0A7DDE16900961EDDE7,
+	U3CU3Ec__DisplayClass24_0__ctor_m3E27CACAC8BAAD1F7AD9728819E22297D462F347,
+	U3CU3Ec__DisplayClass24_0_U3CRemoveTransformByIdU3Eb__0_m3B59725839B17E59A31C9D6105D25D9183BAF368,
 	LocalToWorldTransformAccessJob_Execute_mA0FF58AB3050E308CF060A21E25F5448F2C987FE,
 	WorldToLocalTransformAccessJob_Execute_m35BD603238353EFDA8B1D3249BFB2B662F7FCED5,
 	U24BurstDirectCallInitializer_Initialize_m3D7699F95291919D3D61A7D414F04C3C9703A382,
@@ -380,42 +392,42 @@ extern void LocalToWorldTransformAccessJob_Execute_mA0FF58AB3050E308CF060A21E25F
 extern void WorldToLocalTransformAccessJob_Execute_m35BD603238353EFDA8B1D3249BFB2B662F7FCED5_AdjustorThunk (void);
 static Il2CppTokenAdjustorThunkPair s_adjustorThunks[9] = 
 {
-	{ 0x06000063, PrepareDeformJob_Execute_m371FE77DC77A71B801C2ED2F08BD76ECAD5D4333_AdjustorThunk },
-	{ 0x06000064, BoneDeformBatchedJob_Execute_mD24F84E1C367AC5B671D77CD67E961D395C28C61_AdjustorThunk },
-	{ 0x06000065, SkinDeformBatchedJob_Execute_m105DF36043A75DCAC5E0111DE74EE0087D64E136_AdjustorThunk },
-	{ 0x06000066, CalculateSpriteSkinAABBJob_Execute_mD93917686FF5B004B49DC055B42C9F4DB42EF756_AdjustorThunk },
-	{ 0x06000067, FillPerSkinJobSingleThread_Execute_mC5F785E6FA0AC412C792AF1FE03A8D8B08EA2C84_AdjustorThunk },
-	{ 0x06000068, CopySpriteRendererBuffersJob_Execute_m4EFBA68E2C6B03752414B97C768E2B80F688F643_AdjustorThunk },
-	{ 0x060000B3, TransformData__ctor_mED230D1775060C4D1C0F02F7D757436387F20BD2_AdjustorThunk },
-	{ 0x060000B8, LocalToWorldTransformAccessJob_Execute_mA0FF58AB3050E308CF060A21E25F5448F2C987FE_AdjustorThunk },
-	{ 0x060000B9, WorldToLocalTransformAccessJob_Execute_m35BD603238353EFDA8B1D3249BFB2B662F7FCED5_AdjustorThunk },
+	{ 0x06000066, PrepareDeformJob_Execute_m371FE77DC77A71B801C2ED2F08BD76ECAD5D4333_AdjustorThunk },
+	{ 0x06000067, BoneDeformBatchedJob_Execute_mD24F84E1C367AC5B671D77CD67E961D395C28C61_AdjustorThunk },
+	{ 0x06000068, SkinDeformBatchedJob_Execute_m105DF36043A75DCAC5E0111DE74EE0087D64E136_AdjustorThunk },
+	{ 0x06000069, CalculateSpriteSkinAABBJob_Execute_mD93917686FF5B004B49DC055B42C9F4DB42EF756_AdjustorThunk },
+	{ 0x0600006A, FillPerSkinJobSingleThread_Execute_mC5F785E6FA0AC412C792AF1FE03A8D8B08EA2C84_AdjustorThunk },
+	{ 0x0600006B, CopySpriteRendererBuffersJob_Execute_m4EFBA68E2C6B03752414B97C768E2B80F688F643_AdjustorThunk },
+	{ 0x060000B9, TransformData__ctor_mED230D1775060C4D1C0F02F7D757436387F20BD2_AdjustorThunk },
+	{ 0x060000BE, LocalToWorldTransformAccessJob_Execute_mA0FF58AB3050E308CF060A21E25F5448F2C987FE_AdjustorThunk },
+	{ 0x060000BF, WorldToLocalTransformAccessJob_Execute_m35BD603238353EFDA8B1D3249BFB2B662F7FCED5_AdjustorThunk },
 };
-static const int32_t s_InvokerIndices[186] = 
+static const int32_t s_InvokerIndices[192] = 
 {
-	5613,
-	4514,
-	5714,
-	5584,
-	1322,
-	5584,
-	8832,
-	4030,
-	2272,
-	5714,
-	5714,
-	5532,
-	5584,
-	5532,
-	4439,
-	8840,
-	5714,
-	5714,
-	5714,
-	1916,
-	1916,
-	4489,
-	5714,
-	5714,
+	5636,
+	4535,
+	5737,
+	5607,
+	1333,
+	5607,
+	8860,
+	4050,
+	2290,
+	5737,
+	5737,
+	5555,
+	5607,
+	5555,
+	4460,
+	8868,
+	5737,
+	5737,
+	5737,
+	1932,
+	1932,
+	4510,
+	5737,
+	5737,
 	0,
 	0,
 	0,
@@ -432,184 +444,193 @@ static const int32_t s_InvokerIndices[186] =
 	0,
 	0,
 	0,
-	5613,
-	5613,
-	5396,
-	5532,
-	4439,
-	5613,
-	4514,
-	5613,
-	4514,
-	5530,
-	4437,
-	5532,
-	4439,
-	5532,
-	5584,
-	5714,
-	5714,
-	5714,
-	5714,
-	5714,
-	5714,
-	5714,
-	5714,
-	5714,
-	5714,
-	5714,
-	5714,
-	5714,
-	5532,
-	5714,
-	4439,
-	5714,
-	4030,
-	5532,
-	5388,
-	5402,
-	5401,
-	5613,
-	5613,
-	5714,
-	8818,
-	5714,
-	4439,
-	5714,
-	2015,
-	5532,
-	5714,
-	8069,
-	7884,
-	7678,
-	7127,
-	7494,
-	5714,
-	5714,
-	5714,
-	8870,
-	5714,
-	3238,
-	5714,
-	4489,
-	4489,
-	4489,
-	5714,
-	4489,
-	8840,
-	5613,
-	4489,
-	4514,
-	4514,
-	4514,
-	4514,
-	4489,
-	4514,
-	7637,
-	5714,
-	5714,
-	4514,
-	5714,
-	5714,
-	5714,
-	5714,
-	5714,
-	5714,
-	5714,
-	4489,
-	5714,
-	3213,
-	2740,
-	5613,
-	5613,
-	5613,
-	5613,
-	5714,
-	8870,
-	5613,
-	4514,
-	5714,
-	5714,
-	5714,
-	5584,
-	5532,
-	5388,
-	4311,
-	5714,
-	8403,
-	8403,
-	7795,
-	8402,
-	8403,
-	5984,
-	6217,
-	6005,
-	6960,
-	8281,
-	8054,
-	7635,
-	7635,
-	2497,
-	1477,
-	8669,
-	8834,
-	8870,
-	8870,
-	8870,
-	7635,
-	5714,
-	5714,
-	5397,
-	5395,
-	4514,
+	5636,
+	5636,
+	5418,
+	5607,
+	5555,
+	4460,
+	5636,
+	4535,
+	5636,
+	4535,
+	5553,
+	4458,
+	5555,
+	4460,
+	5555,
+	5607,
+	5737,
+	5737,
+	5737,
+	5737,
+	5737,
+	5737,
+	5737,
+	5737,
+	5737,
+	5737,
+	5737,
+	5737,
+	5737,
+	5555,
+	5737,
+	4460,
+	5737,
+	4050,
+	5555,
+	5410,
+	5424,
+	5423,
+	5636,
+	5636,
+	5737,
+	8846,
+	5737,
+	4460,
+	5737,
+	2032,
+	5555,
+	5737,
+	8095,
+	7909,
+	7701,
+	7156,
+	7517,
+	5737,
+	5737,
+	8429,
+	8860,
+	5737,
+	8898,
+	5737,
+	3257,
+	5737,
+	4510,
+	4510,
+	4510,
+	5737,
+	4510,
+	8868,
+	5636,
+	4510,
+	4535,
+	4535,
+	4535,
+	4535,
+	4510,
+	4535,
+	7660,
+	5737,
+	5737,
+	4535,
+	5737,
+	5737,
+	5737,
+	5737,
+	5737,
+	5737,
+	5737,
+	4510,
+	5737,
+	3232,
+	2757,
+	5636,
+	5636,
+	5636,
+	5636,
+	5737,
+	8898,
+	5636,
+	4535,
+	5737,
+	5737,
+	5737,
+	5607,
+	5555,
+	5410,
+	4331,
+	5737,
+	8429,
+	8429,
+	7819,
+	8428,
+	8429,
+	6010,
+	6245,
+	6031,
+	6989,
+	8307,
+	8080,
+	7658,
+	7658,
+	2514,
+	1493,
+	8697,
+	8862,
+	8898,
+	8898,
+	8898,
+	7658,
+	5737,
+	5737,
+	5737,
+	5737,
+	5737,
+	5419,
+	5417,
+	4535,
 	0,
 	0,
-	5714,
-	5589,
-	5589,
-	5613,
-	4514,
-	4489,
-	4489,
-	5714,
-	3238,
-	5714,
-	3238,
-	2338,
-	2338,
-	8870,
+	5737,
+	5612,
+	5612,
+	5636,
+	4535,
+	4510,
+	4510,
+	5737,
+	3257,
+	5737,
+	3257,
+	2356,
+	2356,
+	8898,
 };
 static const Il2CppTokenRangePair s_rgctxIndices[7] = 
 {
-	{ 0x02000006, { 17, 7 } },
-	{ 0x02000007, { 24, 9 } },
-	{ 0x06000019, { 0, 6 } },
-	{ 0x0600001A, { 6, 8 } },
-	{ 0x0600001B, { 14, 3 } },
-	{ 0x060000AB, { 33, 3 } },
-	{ 0x060000AC, { 36, 7 } },
+	{ 0x02000006, { 19, 8 } },
+	{ 0x02000007, { 27, 11 } },
+	{ 0x06000019, { 0, 7 } },
+	{ 0x0600001A, { 7, 8 } },
+	{ 0x0600001B, { 15, 4 } },
+	{ 0x060000B1, { 38, 3 } },
+	{ 0x060000B2, { 41, 7 } },
 };
 extern const uint32_t g_rgctx_NativeArray_1U26_tCF66F0736E54CFB857B555009C8668F1C575EE5C;
 extern const uint32_t g_rgctx_NativeArray_1_get_IsCreated_mA908D3026F33807DEE3F56F6B270A1F81C60B066;
+extern const uint32_t g_rgctx_NativeArray_1_t18C719B16A768BD9B6F72CFE5A6BBE572390D2C3;
 extern const uint32_t g_rgctx_NativeArray_1_get_Length_m649FB6F6D64462DDDB1E038B5A1082AA56171E01;
 extern const uint32_t g_rgctx_NativeArray_1_Dispose_m8F08DD7AD4122E49DF943CE65E023B7DBEE3204F;
 extern const uint32_t g_rgctx_NativeArray_1_t18C719B16A768BD9B6F72CFE5A6BBE572390D2C3;
 extern const uint32_t g_rgctx_NativeArray_1__ctor_mDCB274EE8731EE527186453D0704DABDAFFE79B8;
 extern const uint32_t g_rgctx_NativeArray_1U26_t0FFD8A50C15BDA6859516A57052ED5BFFEC0CEE9;
 extern const uint32_t g_rgctx_NativeArray_1_get_IsCreated_mC35443FD8879262C49A5C010C446F1E53D7B035E;
+extern const uint32_t g_rgctx_NativeArray_1_t308483D2E200A7927CD1E5A7DA10EB1BADCE671D;
 extern const uint32_t g_rgctx_NativeArray_1_get_Length_m350BCACABB02F2703C59591A2728A8266C20FB55;
 extern const uint32_t g_rgctx_NativeArray_1__ctor_m965C0442BF0F2C210EC0C0D184000234118EC682;
 extern const uint32_t g_rgctx_NativeArray_1_t308483D2E200A7927CD1E5A7DA10EB1BADCE671D;
 extern const uint32_t g_rgctx_NativeArray_1_Copy_mF91F5AE1E4E27D801BE27F0C8FB3C3C209698922;
-extern const uint32_t g_rgctx_NativeArray_1_t308483D2E200A7927CD1E5A7DA10EB1BADCE671D;
 extern const uint32_t g_rgctx_NativeArray_1_Dispose_mAF6931A70E2F09C188683045086A88BB7E9A5871;
 extern const uint32_t g_rgctx_NativeArray_1_tDC327DCE7E58E5E1EEA23B4AA3F6618ED07ED6B9;
 extern const uint32_t g_rgctx_NativeArray_1_get_IsCreated_m1AAAE7FCED35976F8BF84E2984CD542A5BAB1822;
+extern const uint32_t g_rgctx_NativeArray_1_tDC327DCE7E58E5E1EEA23B4AA3F6618ED07ED6B9;
 extern const uint32_t g_rgctx_NativeArray_1_Dispose_m4D7AB0B6D05292ABF6FA7D8E01409522AFA55DA1;
 extern const uint32_t g_rgctx_NativeCustomSlice_1_t9E18CBC72D9A55530C861D14DAE71CC955F5486B;
 extern const uint32_t g_rgctx_NativeSlice_1_t2F35CCB134EAC30C89DBAE7B11D8C636DEF6811B;
 extern const uint32_t g_rgctx_NativeSliceUnsafeUtility_GetUnsafeReadOnlyPtr_TisT_tD486A2E95D06FDF1696727C5D93E719BA9330ED1_m94D7CBC9099D4A9C2C14634DECDCCE6A55F4A904;
 extern const uint32_t g_rgctx_NativeSlice_1_get_Length_m269F10F8B7540878F5DB6C63C14CAF8FF9F51D5F;
+extern const uint32_t g_rgctx_NativeSlice_1_t2F35CCB134EAC30C89DBAE7B11D8C636DEF6811B;
 extern const uint32_t g_rgctx_NativeSlice_1_get_Stride_mCD9D5C510907EEDB59E9E624A80330A5AD614B64;
 extern const uint32_t g_rgctx_UnsafeUtility_ReadArrayElementWithStride_TisT_tD486A2E95D06FDF1696727C5D93E719BA9330ED1_m6EC1A3754BC3F1F3620A2A57806AEC0A75EDAC05;
 extern const uint32_t g_rgctx_T_tD486A2E95D06FDF1696727C5D93E719BA9330ED1;
@@ -617,9 +638,11 @@ extern const uint32_t g_rgctx_NativeCustomSlice_1_t1D4A84799C24FDDF422579501FA8E
 extern const uint32_t g_rgctx_NativeCustomSlice_1__ctor_m45126DAD04B9D5D81E3FBF2F3A2C5D0B149F8000;
 extern const uint32_t g_rgctx_NativeCustomSliceEnumerator_1_t5CC560EBE295DDF7F57299EAE5A5BEFCAFB48ED6;
 extern const uint32_t g_rgctx_NativeCustomSliceEnumerator_1_Reset_mA16E234FA6829EF1C9DF06F6B5ACBD5990096366;
+extern const uint32_t g_rgctx_NativeCustomSliceEnumerator_1_t5CC560EBE295DDF7F57299EAE5A5BEFCAFB48ED6;
 extern const uint32_t g_rgctx_IEnumerator_1_tB80670A1D47FE01CFFCFD02782F961A02CA76020;
 extern const uint32_t g_rgctx_NativeCustomSliceEnumerator_1_GetEnumerator_m48A35A90A749D996D81341BF9BC25CB1C50B8A0E;
 extern const uint32_t g_rgctx_NativeCustomSlice_1_get_Item_mC6EBAC891726B561F1335A36FE7866E7D1FA6535;
+extern const uint32_t g_rgctx_NativeCustomSlice_1_t1D4A84799C24FDDF422579501FA8E552F55A5510;
 extern const uint32_t g_rgctx_T_tB74E1E04466A9759C60F4CC744B80D88E322203A;
 extern const uint32_t g_rgctx_NativeCustomSliceEnumerator_1_get_Current_m92F631681B1755E0E50198FDA8A9E66E94944635;
 extern const uint32_t g_rgctx_TU5BU5DU26_t10F56A471E7BF8A60F540733ACEC2B8D937E3A2B;
@@ -632,29 +655,32 @@ extern const uint32_t g_rgctx_IEnumerable_1_tBA394427821AEF55E1F660F0F2BB14997BC
 extern const uint32_t g_rgctx_List_1_RemoveAt_mE965464A24A1CF287722D0D16A2389B917BD7B54;
 extern const uint32_t g_rgctx_List_1_ToArray_mEE3F810534DDDB0A2EBF18224B4C51C4B7833E4A;
 extern const uint32_t g_rgctx_TU5BU5D_t6A9C5D92D962A66027AE03356E168ED6CDEBC645;
-static const Il2CppRGCTXDefinition s_rgctxValues[43] = 
+static const Il2CppRGCTXDefinition s_rgctxValues[48] = 
 {
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_NativeArray_1U26_tCF66F0736E54CFB857B555009C8668F1C575EE5C },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_NativeArray_1_get_IsCreated_mA908D3026F33807DEE3F56F6B270A1F81C60B066 },
+	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_NativeArray_1_t18C719B16A768BD9B6F72CFE5A6BBE572390D2C3 },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_NativeArray_1_get_Length_m649FB6F6D64462DDDB1E038B5A1082AA56171E01 },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_NativeArray_1_Dispose_m8F08DD7AD4122E49DF943CE65E023B7DBEE3204F },
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_NativeArray_1_t18C719B16A768BD9B6F72CFE5A6BBE572390D2C3 },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_NativeArray_1__ctor_mDCB274EE8731EE527186453D0704DABDAFFE79B8 },
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_NativeArray_1U26_t0FFD8A50C15BDA6859516A57052ED5BFFEC0CEE9 },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_NativeArray_1_get_IsCreated_mC35443FD8879262C49A5C010C446F1E53D7B035E },
+	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_NativeArray_1_t308483D2E200A7927CD1E5A7DA10EB1BADCE671D },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_NativeArray_1_get_Length_m350BCACABB02F2703C59591A2728A8266C20FB55 },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_NativeArray_1__ctor_m965C0442BF0F2C210EC0C0D184000234118EC682 },
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_NativeArray_1_t308483D2E200A7927CD1E5A7DA10EB1BADCE671D },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_NativeArray_1_Copy_mF91F5AE1E4E27D801BE27F0C8FB3C3C209698922 },
-	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_NativeArray_1_t308483D2E200A7927CD1E5A7DA10EB1BADCE671D },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_NativeArray_1_Dispose_mAF6931A70E2F09C188683045086A88BB7E9A5871 },
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_NativeArray_1_tDC327DCE7E58E5E1EEA23B4AA3F6618ED07ED6B9 },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_NativeArray_1_get_IsCreated_m1AAAE7FCED35976F8BF84E2984CD542A5BAB1822 },
+	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_NativeArray_1_tDC327DCE7E58E5E1EEA23B4AA3F6618ED07ED6B9 },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_NativeArray_1_Dispose_m4D7AB0B6D05292ABF6FA7D8E01409522AFA55DA1 },
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_NativeCustomSlice_1_t9E18CBC72D9A55530C861D14DAE71CC955F5486B },
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_NativeSlice_1_t2F35CCB134EAC30C89DBAE7B11D8C636DEF6811B },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_NativeSliceUnsafeUtility_GetUnsafeReadOnlyPtr_TisT_tD486A2E95D06FDF1696727C5D93E719BA9330ED1_m94D7CBC9099D4A9C2C14634DECDCCE6A55F4A904 },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_NativeSlice_1_get_Length_m269F10F8B7540878F5DB6C63C14CAF8FF9F51D5F },
+	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_NativeSlice_1_t2F35CCB134EAC30C89DBAE7B11D8C636DEF6811B },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_NativeSlice_1_get_Stride_mCD9D5C510907EEDB59E9E624A80330A5AD614B64 },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_UnsafeUtility_ReadArrayElementWithStride_TisT_tD486A2E95D06FDF1696727C5D93E719BA9330ED1_m6EC1A3754BC3F1F3620A2A57806AEC0A75EDAC05 },
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_T_tD486A2E95D06FDF1696727C5D93E719BA9330ED1 },
@@ -662,9 +688,11 @@ static const Il2CppRGCTXDefinition s_rgctxValues[43] =
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_NativeCustomSlice_1__ctor_m45126DAD04B9D5D81E3FBF2F3A2C5D0B149F8000 },
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_NativeCustomSliceEnumerator_1_t5CC560EBE295DDF7F57299EAE5A5BEFCAFB48ED6 },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_NativeCustomSliceEnumerator_1_Reset_mA16E234FA6829EF1C9DF06F6B5ACBD5990096366 },
+	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_NativeCustomSliceEnumerator_1_t5CC560EBE295DDF7F57299EAE5A5BEFCAFB48ED6 },
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_IEnumerator_1_tB80670A1D47FE01CFFCFD02782F961A02CA76020 },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_NativeCustomSliceEnumerator_1_GetEnumerator_m48A35A90A749D996D81341BF9BC25CB1C50B8A0E },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_NativeCustomSlice_1_get_Item_mC6EBAC891726B561F1335A36FE7866E7D1FA6535 },
+	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_NativeCustomSlice_1_t1D4A84799C24FDDF422579501FA8E552F55A5510 },
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_T_tB74E1E04466A9759C60F4CC744B80D88E322203A },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_NativeCustomSliceEnumerator_1_get_Current_m92F631681B1755E0E50198FDA8A9E66E94944635 },
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_TU5BU5DU26_t10F56A471E7BF8A60F540733ACEC2B8D937E3A2B },
@@ -682,7 +710,7 @@ IL2CPP_EXTERN_C const Il2CppCodeGenModule g_Unity_2D_Animation_Runtime_CodeGenMo
 const Il2CppCodeGenModule g_Unity_2D_Animation_Runtime_CodeGenModule = 
 {
 	"Unity.2D.Animation.Runtime.dll",
-	186,
+	192,
 	s_methodPointers,
 	9,
 	s_adjustorThunks,
@@ -691,7 +719,7 @@ const Il2CppCodeGenModule g_Unity_2D_Animation_Runtime_CodeGenModule =
 	NULL,
 	7,
 	s_rgctxIndices,
-	43,
+	48,
 	s_rgctxValues,
 	NULL,
 	NULL,

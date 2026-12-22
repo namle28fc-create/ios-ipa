@@ -1438,6 +1438,15 @@ struct EffectAuto_t4A942CFD9716D321F0DFCC4303234F7939E309A8  : public Effect2_t2
 	int64_t ___endTime;
 	bool ___isInfinite_loop;
 };
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2  : public ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F
+{
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_marshaled_pinvoke
+{
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_marshaled_com
+{
+};
 struct GameScr_t7DBA24E06D787249E531A43317C4E2403E4AF7F6  : public mScreen_tEDD089CBB83B4F3A2F7891873EB18A6C5E999F54
 {
 	Command_tC5575D51036CBC79804FB725177C7C6CC3F8C8A1* ___cmdback;
@@ -1917,6 +1926,10 @@ struct RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5
 struct RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B 
 {
 	intptr_t ___value;
+};
+struct TabType_tC26CD01E2C514005ABED63AD4D1E77E651636998 
+{
+	int32_t ___value__;
 };
 struct mFont_tACAC801D855571BA75D16FF2511EB748DFEA9BE7  : public RuntimeObject
 {
@@ -5632,7 +5645,8 @@ IL_00a3_1:
 
 CATCH_00a5:
 	{
-		IL2CPP_POP_ACTIVE_EXCEPTION();
+		Exception_t* L_29 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_00a8;
 	}
 
@@ -5719,7 +5733,8 @@ FINALLY_05e4:
 
 CATCH_05ed:
 				{
-					IL2CPP_POP_ACTIVE_EXCEPTION();
+					Exception_t* L_2 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+					IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 					goto IL_05f0;
 				}
 
@@ -5735,266 +5750,266 @@ IL_05f0:
 			{
 				{
 					V_1 = (bool)1;
-					MyVector_t5E551DE127AB217F3BF51644B186993381C11E30* L_2 = __this->___listFrame;
-					NullCheck(L_2);
-					MyVector_removeAllElements_mF2D6466281DBBB597BBEDED74C9214256D0CE7D1(L_2, NULL);
+					MyVector_t5E551DE127AB217F3BF51644B186993381C11E30* L_3 = __this->___listFrame;
+					NullCheck(L_3);
+					MyVector_removeAllElements_mF2D6466281DBBB597BBEDED74C9214256D0CE7D1(L_3, NULL);
 					__this->___smallImage = (SmallImageU5BU5D_tC5EB782DBD672E9B5F679A94FC60F1916E375376*)NULL;
 					Il2CppCodeGenWriteBarrier((void**)(&__this->___smallImage), (void*)(SmallImageU5BU5D_tC5EB782DBD672E9B5F679A94FC60F1916E375376*)NULL);
-					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_3 = ___0_array;
-					DataInputStream_t5BE6AD55145A3D280F94B2DC1EAE4EBCD8F2F9AE* L_4 = (DataInputStream_t5BE6AD55145A3D280F94B2DC1EAE4EBCD8F2F9AE*)il2cpp_codegen_object_new(DataInputStream_t5BE6AD55145A3D280F94B2DC1EAE4EBCD8F2F9AE_il2cpp_TypeInfo_var);
-					DataInputStream__ctor_m1808A69F7798F0F7739F0892534292A768FE8036(L_4, L_3, NULL);
-					V_0 = L_4;
-					DataInputStream_t5BE6AD55145A3D280F94B2DC1EAE4EBCD8F2F9AE* L_5 = V_0;
-					NullCheck(L_5);
-					int8_t L_6;
-					L_6 = DataInputStream_readByte_m227ADF57CB0F46C874C22CE3DC09FA29078AA9EC(L_5, NULL);
-					V_2 = L_6;
-					int32_t L_7 = V_2;
-					SmallImageU5BU5D_tC5EB782DBD672E9B5F679A94FC60F1916E375376* L_8 = (SmallImageU5BU5D_tC5EB782DBD672E9B5F679A94FC60F1916E375376*)(SmallImageU5BU5D_tC5EB782DBD672E9B5F679A94FC60F1916E375376*)SZArrayNew(SmallImageU5BU5D_tC5EB782DBD672E9B5F679A94FC60F1916E375376_il2cpp_TypeInfo_var, (uint32_t)L_7);
-					__this->___smallImage = L_8;
-					Il2CppCodeGenWriteBarrier((void**)(&__this->___smallImage), (void*)L_8);
+					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_4 = ___0_array;
+					DataInputStream_t5BE6AD55145A3D280F94B2DC1EAE4EBCD8F2F9AE* L_5 = (DataInputStream_t5BE6AD55145A3D280F94B2DC1EAE4EBCD8F2F9AE*)il2cpp_codegen_object_new(DataInputStream_t5BE6AD55145A3D280F94B2DC1EAE4EBCD8F2F9AE_il2cpp_TypeInfo_var);
+					DataInputStream__ctor_m1808A69F7798F0F7739F0892534292A768FE8036(L_5, L_4, NULL);
+					V_0 = L_5;
+					DataInputStream_t5BE6AD55145A3D280F94B2DC1EAE4EBCD8F2F9AE* L_6 = V_0;
+					NullCheck(L_6);
+					int8_t L_7;
+					L_7 = DataInputStream_readByte_m227ADF57CB0F46C874C22CE3DC09FA29078AA9EC(L_6, NULL);
+					V_2 = L_7;
+					int32_t L_8 = V_2;
+					SmallImageU5BU5D_tC5EB782DBD672E9B5F679A94FC60F1916E375376* L_9 = (SmallImageU5BU5D_tC5EB782DBD672E9B5F679A94FC60F1916E375376*)(SmallImageU5BU5D_tC5EB782DBD672E9B5F679A94FC60F1916E375376*)SZArrayNew(SmallImageU5BU5D_tC5EB782DBD672E9B5F679A94FC60F1916E375376_il2cpp_TypeInfo_var, (uint32_t)L_8);
+					__this->___smallImage = L_9;
+					Il2CppCodeGenWriteBarrier((void**)(&__this->___smallImage), (void*)L_9);
 					V_7 = 0;
 					goto IL_006b_2;
 				}
 
 IL_0039_2:
 				{
-					SmallImageU5BU5D_tC5EB782DBD672E9B5F679A94FC60F1916E375376* L_9 = __this->___smallImage;
-					int32_t L_10 = V_7;
-					DataInputStream_t5BE6AD55145A3D280F94B2DC1EAE4EBCD8F2F9AE* L_11 = V_0;
-					NullCheck(L_11);
-					int32_t L_12;
-					L_12 = DataInputStream_readUnsignedByte_m11A9F642C1B81FD1E66F4E877B673620CC8FEA16(L_11, NULL);
-					DataInputStream_t5BE6AD55145A3D280F94B2DC1EAE4EBCD8F2F9AE* L_13 = V_0;
-					NullCheck(L_13);
-					int32_t L_14;
-					L_14 = DataInputStream_readUnsignedByte_m11A9F642C1B81FD1E66F4E877B673620CC8FEA16(L_13, NULL);
-					DataInputStream_t5BE6AD55145A3D280F94B2DC1EAE4EBCD8F2F9AE* L_15 = V_0;
-					NullCheck(L_15);
-					int32_t L_16;
-					L_16 = DataInputStream_readUnsignedByte_m11A9F642C1B81FD1E66F4E877B673620CC8FEA16(L_15, NULL);
-					DataInputStream_t5BE6AD55145A3D280F94B2DC1EAE4EBCD8F2F9AE* L_17 = V_0;
-					NullCheck(L_17);
-					int32_t L_18;
-					L_18 = DataInputStream_readUnsignedByte_m11A9F642C1B81FD1E66F4E877B673620CC8FEA16(L_17, NULL);
-					DataInputStream_t5BE6AD55145A3D280F94B2DC1EAE4EBCD8F2F9AE* L_19 = V_0;
-					NullCheck(L_19);
-					int32_t L_20;
-					L_20 = DataInputStream_readUnsignedByte_m11A9F642C1B81FD1E66F4E877B673620CC8FEA16(L_19, NULL);
-					SmallImage_tF792A43A543EDAADA02E96089CBAA7938E1F4742* L_21 = (SmallImage_tF792A43A543EDAADA02E96089CBAA7938E1F4742*)il2cpp_codegen_object_new(SmallImage_tF792A43A543EDAADA02E96089CBAA7938E1F4742_il2cpp_TypeInfo_var);
-					SmallImage__ctor_mF2DBBAEBD94F15E2EFF94CDDFB180FEE7F6BC5EB(L_21, L_12, L_14, L_16, L_18, L_20, NULL);
-					NullCheck(L_9);
-					ArrayElementTypeCheck (L_9, L_21);
-					(L_9)->SetAt(static_cast<il2cpp_array_size_t>(L_10), (SmallImage_tF792A43A543EDAADA02E96089CBAA7938E1F4742*)L_21);
-					int32_t L_22 = V_7;
-					V_7 = ((int32_t)il2cpp_codegen_add(L_22, 1));
+					SmallImageU5BU5D_tC5EB782DBD672E9B5F679A94FC60F1916E375376* L_10 = __this->___smallImage;
+					int32_t L_11 = V_7;
+					DataInputStream_t5BE6AD55145A3D280F94B2DC1EAE4EBCD8F2F9AE* L_12 = V_0;
+					NullCheck(L_12);
+					int32_t L_13;
+					L_13 = DataInputStream_readUnsignedByte_m11A9F642C1B81FD1E66F4E877B673620CC8FEA16(L_12, NULL);
+					DataInputStream_t5BE6AD55145A3D280F94B2DC1EAE4EBCD8F2F9AE* L_14 = V_0;
+					NullCheck(L_14);
+					int32_t L_15;
+					L_15 = DataInputStream_readUnsignedByte_m11A9F642C1B81FD1E66F4E877B673620CC8FEA16(L_14, NULL);
+					DataInputStream_t5BE6AD55145A3D280F94B2DC1EAE4EBCD8F2F9AE* L_16 = V_0;
+					NullCheck(L_16);
+					int32_t L_17;
+					L_17 = DataInputStream_readUnsignedByte_m11A9F642C1B81FD1E66F4E877B673620CC8FEA16(L_16, NULL);
+					DataInputStream_t5BE6AD55145A3D280F94B2DC1EAE4EBCD8F2F9AE* L_18 = V_0;
+					NullCheck(L_18);
+					int32_t L_19;
+					L_19 = DataInputStream_readUnsignedByte_m11A9F642C1B81FD1E66F4E877B673620CC8FEA16(L_18, NULL);
+					DataInputStream_t5BE6AD55145A3D280F94B2DC1EAE4EBCD8F2F9AE* L_20 = V_0;
+					NullCheck(L_20);
+					int32_t L_21;
+					L_21 = DataInputStream_readUnsignedByte_m11A9F642C1B81FD1E66F4E877B673620CC8FEA16(L_20, NULL);
+					SmallImage_tF792A43A543EDAADA02E96089CBAA7938E1F4742* L_22 = (SmallImage_tF792A43A543EDAADA02E96089CBAA7938E1F4742*)il2cpp_codegen_object_new(SmallImage_tF792A43A543EDAADA02E96089CBAA7938E1F4742_il2cpp_TypeInfo_var);
+					SmallImage__ctor_mF2DBBAEBD94F15E2EFF94CDDFB180FEE7F6BC5EB(L_22, L_13, L_15, L_17, L_19, L_21, NULL);
+					NullCheck(L_10);
+					ArrayElementTypeCheck (L_10, L_22);
+					(L_10)->SetAt(static_cast<il2cpp_array_size_t>(L_11), (SmallImage_tF792A43A543EDAADA02E96089CBAA7938E1F4742*)L_22);
+					int32_t L_23 = V_7;
+					V_7 = ((int32_t)il2cpp_codegen_add(L_23, 1));
 				}
 
 IL_006b_2:
 				{
-					int32_t L_23 = V_7;
-					int32_t L_24 = V_2;
-					if ((((int32_t)L_23) < ((int32_t)L_24)))
+					int32_t L_24 = V_7;
+					int32_t L_25 = V_2;
+					if ((((int32_t)L_24) < ((int32_t)L_25)))
 					{
 						goto IL_0039_2;
 					}
 				}
 				{
 					V_3 = 0;
-					DataInputStream_t5BE6AD55145A3D280F94B2DC1EAE4EBCD8F2F9AE* L_25 = V_0;
-					NullCheck(L_25);
-					int16_t L_26;
-					L_26 = DataInputStream_readShort_m3A75E62AC6E88F2A7F5353DFB12AF70D9A9F5B14(L_25, NULL);
-					V_4 = L_26;
+					DataInputStream_t5BE6AD55145A3D280F94B2DC1EAE4EBCD8F2F9AE* L_26 = V_0;
+					NullCheck(L_26);
+					int16_t L_27;
+					L_27 = DataInputStream_readShort_m3A75E62AC6E88F2A7F5353DFB12AF70D9A9F5B14(L_26, NULL);
+					V_4 = L_27;
 					V_8 = 0;
 					goto IL_0132_2;
 				}
 
 IL_0082_2:
 				{
-					DataInputStream_t5BE6AD55145A3D280F94B2DC1EAE4EBCD8F2F9AE* L_27 = V_0;
-					NullCheck(L_27);
-					int8_t L_28;
-					L_28 = DataInputStream_readByte_m227ADF57CB0F46C874C22CE3DC09FA29078AA9EC(L_27, NULL);
-					V_9 = L_28;
-					MyVector_t5E551DE127AB217F3BF51644B186993381C11E30* L_29 = (MyVector_t5E551DE127AB217F3BF51644B186993381C11E30*)il2cpp_codegen_object_new(MyVector_t5E551DE127AB217F3BF51644B186993381C11E30_il2cpp_TypeInfo_var);
-					MyVector__ctor_m9CAA74C33B5605E7806E3F1C9E1D78A97AE10692(L_29, NULL);
-					V_10 = L_29;
+					DataInputStream_t5BE6AD55145A3D280F94B2DC1EAE4EBCD8F2F9AE* L_28 = V_0;
+					NullCheck(L_28);
+					int8_t L_29;
+					L_29 = DataInputStream_readByte_m227ADF57CB0F46C874C22CE3DC09FA29078AA9EC(L_28, NULL);
+					V_9 = L_29;
 					MyVector_t5E551DE127AB217F3BF51644B186993381C11E30* L_30 = (MyVector_t5E551DE127AB217F3BF51644B186993381C11E30*)il2cpp_codegen_object_new(MyVector_t5E551DE127AB217F3BF51644B186993381C11E30_il2cpp_TypeInfo_var);
 					MyVector__ctor_m9CAA74C33B5605E7806E3F1C9E1D78A97AE10692(L_30, NULL);
-					V_11 = L_30;
+					V_10 = L_30;
+					MyVector_t5E551DE127AB217F3BF51644B186993381C11E30* L_31 = (MyVector_t5E551DE127AB217F3BF51644B186993381C11E30*)il2cpp_codegen_object_new(MyVector_t5E551DE127AB217F3BF51644B186993381C11E30_il2cpp_TypeInfo_var);
+					MyVector__ctor_m9CAA74C33B5605E7806E3F1C9E1D78A97AE10692(L_31, NULL);
+					V_11 = L_31;
 					V_12 = 0;
 					goto IL_0112_2;
 				}
 
 IL_009d_2:
 				{
-					DataInputStream_t5BE6AD55145A3D280F94B2DC1EAE4EBCD8F2F9AE* L_31 = V_0;
-					NullCheck(L_31);
-					int16_t L_32;
-					L_32 = DataInputStream_readShort_m3A75E62AC6E88F2A7F5353DFB12AF70D9A9F5B14(L_31, NULL);
-					DataInputStream_t5BE6AD55145A3D280F94B2DC1EAE4EBCD8F2F9AE* L_33 = V_0;
-					NullCheck(L_33);
-					int16_t L_34;
-					L_34 = DataInputStream_readShort_m3A75E62AC6E88F2A7F5353DFB12AF70D9A9F5B14(L_33, NULL);
-					DataInputStream_t5BE6AD55145A3D280F94B2DC1EAE4EBCD8F2F9AE* L_35 = V_0;
-					NullCheck(L_35);
-					int8_t L_36;
-					L_36 = DataInputStream_readByte_m227ADF57CB0F46C874C22CE3DC09FA29078AA9EC(L_35, NULL);
-					PartFrame_t86E5CD08D3826D5702F600152520FFD2A2723C53* L_37 = (PartFrame_t86E5CD08D3826D5702F600152520FFD2A2723C53*)il2cpp_codegen_object_new(PartFrame_t86E5CD08D3826D5702F600152520FFD2A2723C53_il2cpp_TypeInfo_var);
-					PartFrame__ctor_m93A02535422245FC0A2245EDE25DD303DB9C8CBC(L_37, L_32, L_34, L_36, NULL);
-					V_13 = L_37;
-					bool L_38 = V_1;
-					if (!L_38)
+					DataInputStream_t5BE6AD55145A3D280F94B2DC1EAE4EBCD8F2F9AE* L_32 = V_0;
+					NullCheck(L_32);
+					int16_t L_33;
+					L_33 = DataInputStream_readShort_m3A75E62AC6E88F2A7F5353DFB12AF70D9A9F5B14(L_32, NULL);
+					DataInputStream_t5BE6AD55145A3D280F94B2DC1EAE4EBCD8F2F9AE* L_34 = V_0;
+					NullCheck(L_34);
+					int16_t L_35;
+					L_35 = DataInputStream_readShort_m3A75E62AC6E88F2A7F5353DFB12AF70D9A9F5B14(L_34, NULL);
+					DataInputStream_t5BE6AD55145A3D280F94B2DC1EAE4EBCD8F2F9AE* L_36 = V_0;
+					NullCheck(L_36);
+					int8_t L_37;
+					L_37 = DataInputStream_readByte_m227ADF57CB0F46C874C22CE3DC09FA29078AA9EC(L_36, NULL);
+					PartFrame_t86E5CD08D3826D5702F600152520FFD2A2723C53* L_38 = (PartFrame_t86E5CD08D3826D5702F600152520FFD2A2723C53*)il2cpp_codegen_object_new(PartFrame_t86E5CD08D3826D5702F600152520FFD2A2723C53_il2cpp_TypeInfo_var);
+					PartFrame__ctor_m93A02535422245FC0A2245EDE25DD303DB9C8CBC(L_38, L_33, L_35, L_37, NULL);
+					V_13 = L_38;
+					bool L_39 = V_1;
+					if (!L_39)
 					{
 						goto IL_00d3_2;
 					}
 				}
 				{
-					PartFrame_t86E5CD08D3826D5702F600152520FFD2A2723C53* L_39 = V_13;
-					DataInputStream_t5BE6AD55145A3D280F94B2DC1EAE4EBCD8F2F9AE* L_40 = V_0;
+					PartFrame_t86E5CD08D3826D5702F600152520FFD2A2723C53* L_40 = V_13;
+					DataInputStream_t5BE6AD55145A3D280F94B2DC1EAE4EBCD8F2F9AE* L_41 = V_0;
+					NullCheck(L_41);
+					int8_t L_42;
+					L_42 = DataInputStream_readByte_m227ADF57CB0F46C874C22CE3DC09FA29078AA9EC(L_41, NULL);
 					NullCheck(L_40);
-					int8_t L_41;
-					L_41 = DataInputStream_readByte_m227ADF57CB0F46C874C22CE3DC09FA29078AA9EC(L_40, NULL);
-					NullCheck(L_39);
-					L_39->___flip = L_41;
-					PartFrame_t86E5CD08D3826D5702F600152520FFD2A2723C53* L_42 = V_13;
-					DataInputStream_t5BE6AD55145A3D280F94B2DC1EAE4EBCD8F2F9AE* L_43 = V_0;
+					L_40->___flip = L_42;
+					PartFrame_t86E5CD08D3826D5702F600152520FFD2A2723C53* L_43 = V_13;
+					DataInputStream_t5BE6AD55145A3D280F94B2DC1EAE4EBCD8F2F9AE* L_44 = V_0;
+					NullCheck(L_44);
+					int8_t L_45;
+					L_45 = DataInputStream_readByte_m227ADF57CB0F46C874C22CE3DC09FA29078AA9EC(L_44, NULL);
 					NullCheck(L_43);
-					int8_t L_44;
-					L_44 = DataInputStream_readByte_m227ADF57CB0F46C874C22CE3DC09FA29078AA9EC(L_43, NULL);
-					NullCheck(L_42);
-					L_42->___onTop = L_44;
+					L_43->___onTop = L_45;
 				}
 
 IL_00d3_2:
 				{
-					PartFrame_t86E5CD08D3826D5702F600152520FFD2A2723C53* L_45 = V_13;
-					NullCheck(L_45);
-					int8_t L_46 = L_45->___onTop;
-					if (L_46)
+					PartFrame_t86E5CD08D3826D5702F600152520FFD2A2723C53* L_46 = V_13;
+					NullCheck(L_46);
+					int8_t L_47 = L_46->___onTop;
+					if (L_47)
 					{
 						goto IL_00e7_2;
 					}
 				}
 				{
-					MyVector_t5E551DE127AB217F3BF51644B186993381C11E30* L_47 = V_10;
-					PartFrame_t86E5CD08D3826D5702F600152520FFD2A2723C53* L_48 = V_13;
-					NullCheck(L_47);
-					MyVector_addElement_mEAC138D2FA33E278970E8870AF36E6F9B335916E(L_47, L_48, NULL);
+					MyVector_t5E551DE127AB217F3BF51644B186993381C11E30* L_48 = V_10;
+					PartFrame_t86E5CD08D3826D5702F600152520FFD2A2723C53* L_49 = V_13;
+					NullCheck(L_48);
+					MyVector_addElement_mEAC138D2FA33E278970E8870AF36E6F9B335916E(L_48, L_49, NULL);
 					goto IL_00f0_2;
 				}
 
 IL_00e7_2:
 				{
-					MyVector_t5E551DE127AB217F3BF51644B186993381C11E30* L_49 = V_11;
-					PartFrame_t86E5CD08D3826D5702F600152520FFD2A2723C53* L_50 = V_13;
-					NullCheck(L_49);
-					MyVector_addElement_mEAC138D2FA33E278970E8870AF36E6F9B335916E(L_49, L_50, NULL);
+					MyVector_t5E551DE127AB217F3BF51644B186993381C11E30* L_50 = V_11;
+					PartFrame_t86E5CD08D3826D5702F600152520FFD2A2723C53* L_51 = V_13;
+					NullCheck(L_50);
+					MyVector_addElement_mEAC138D2FA33E278970E8870AF36E6F9B335916E(L_50, L_51, NULL);
 				}
 
 IL_00f0_2:
 				{
-					int32_t L_51 = V_3;
-					PartFrame_t86E5CD08D3826D5702F600152520FFD2A2723C53* L_52 = V_13;
-					NullCheck(L_52);
-					int16_t L_53 = L_52->___dy;
+					int32_t L_52 = V_3;
+					PartFrame_t86E5CD08D3826D5702F600152520FFD2A2723C53* L_53 = V_13;
+					NullCheck(L_53);
+					int16_t L_54 = L_53->___dy;
 					il2cpp_codegen_runtime_class_init_inline(Res_t42939C8A70541C5F8BBAC618E2AE68A048453E10_il2cpp_TypeInfo_var);
-					int32_t L_54;
-					L_54 = Res_abs_m613075BC715AB0662EB7A9CD2E58BF5911EFBFF0(L_53, NULL);
-					if ((((int32_t)L_51) >= ((int32_t)L_54)))
+					int32_t L_55;
+					L_55 = Res_abs_m613075BC715AB0662EB7A9CD2E58BF5911EFBFF0(L_54, NULL);
+					if ((((int32_t)L_52) >= ((int32_t)L_55)))
 					{
 						goto IL_010c_2;
 					}
 				}
 				{
-					PartFrame_t86E5CD08D3826D5702F600152520FFD2A2723C53* L_55 = V_13;
-					NullCheck(L_55);
-					int16_t L_56 = L_55->___dy;
+					PartFrame_t86E5CD08D3826D5702F600152520FFD2A2723C53* L_56 = V_13;
+					NullCheck(L_56);
+					int16_t L_57 = L_56->___dy;
 					il2cpp_codegen_runtime_class_init_inline(Res_t42939C8A70541C5F8BBAC618E2AE68A048453E10_il2cpp_TypeInfo_var);
-					int32_t L_57;
-					L_57 = Res_abs_m613075BC715AB0662EB7A9CD2E58BF5911EFBFF0(L_56, NULL);
-					V_3 = L_57;
+					int32_t L_58;
+					L_58 = Res_abs_m613075BC715AB0662EB7A9CD2E58BF5911EFBFF0(L_57, NULL);
+					V_3 = L_58;
 				}
 
 IL_010c_2:
 				{
-					int32_t L_58 = V_12;
-					V_12 = ((int32_t)il2cpp_codegen_add(L_58, 1));
+					int32_t L_59 = V_12;
+					V_12 = ((int32_t)il2cpp_codegen_add(L_59, 1));
 				}
 
 IL_0112_2:
 				{
-					int32_t L_59 = V_12;
-					int8_t L_60 = V_9;
-					if ((((int32_t)L_59) < ((int32_t)L_60)))
+					int32_t L_60 = V_12;
+					int8_t L_61 = V_9;
+					if ((((int32_t)L_60) < ((int32_t)L_61)))
 					{
 						goto IL_009d_2;
 					}
 				}
 				{
-					MyVector_t5E551DE127AB217F3BF51644B186993381C11E30* L_61 = __this->___listFrame;
-					MyVector_t5E551DE127AB217F3BF51644B186993381C11E30* L_62 = V_10;
-					MyVector_t5E551DE127AB217F3BF51644B186993381C11E30* L_63 = V_11;
-					FrameEff_t8F3B98CE6F077BC56384CB7CECE50771E0BAF34C* L_64 = (FrameEff_t8F3B98CE6F077BC56384CB7CECE50771E0BAF34C*)il2cpp_codegen_object_new(FrameEff_t8F3B98CE6F077BC56384CB7CECE50771E0BAF34C_il2cpp_TypeInfo_var);
-					FrameEff__ctor_m6CB16C249DA228E426B6382238E49F1319D909F3(L_64, L_62, L_63, NULL);
-					NullCheck(L_61);
-					MyVector_addElement_mEAC138D2FA33E278970E8870AF36E6F9B335916E(L_61, L_64, NULL);
-					int32_t L_65 = V_8;
-					V_8 = ((int32_t)il2cpp_codegen_add(L_65, 1));
+					MyVector_t5E551DE127AB217F3BF51644B186993381C11E30* L_62 = __this->___listFrame;
+					MyVector_t5E551DE127AB217F3BF51644B186993381C11E30* L_63 = V_10;
+					MyVector_t5E551DE127AB217F3BF51644B186993381C11E30* L_64 = V_11;
+					FrameEff_t8F3B98CE6F077BC56384CB7CECE50771E0BAF34C* L_65 = (FrameEff_t8F3B98CE6F077BC56384CB7CECE50771E0BAF34C*)il2cpp_codegen_object_new(FrameEff_t8F3B98CE6F077BC56384CB7CECE50771E0BAF34C_il2cpp_TypeInfo_var);
+					FrameEff__ctor_m6CB16C249DA228E426B6382238E49F1319D909F3(L_65, L_63, L_64, NULL);
+					NullCheck(L_62);
+					MyVector_addElement_mEAC138D2FA33E278970E8870AF36E6F9B335916E(L_62, L_65, NULL);
+					int32_t L_66 = V_8;
+					V_8 = ((int32_t)il2cpp_codegen_add(L_66, 1));
 				}
 
 IL_0132_2:
 				{
-					int32_t L_66 = V_8;
-					int32_t L_67 = V_4;
-					if ((((int32_t)L_66) < ((int32_t)L_67)))
+					int32_t L_67 = V_8;
+					int32_t L_68 = V_4;
+					if ((((int32_t)L_67) < ((int32_t)L_68)))
 					{
 						goto IL_0082_2;
 					}
 				}
 				{
-					SmallImageU5BU5D_tC5EB782DBD672E9B5F679A94FC60F1916E375376* L_68 = __this->___smallImage;
-					NullCheck(L_68);
-					int32_t L_69 = 0;
-					SmallImage_tF792A43A543EDAADA02E96089CBAA7938E1F4742* L_70 = (L_68)->GetAt(static_cast<il2cpp_array_size_t>(L_69));
-					NullCheck(L_70);
-					int16_t L_71 = L_70->___w;
-					__this->___fw = L_71;
-					int32_t L_72 = V_3;
-					__this->___fh = ((int16_t)L_72);
+					SmallImageU5BU5D_tC5EB782DBD672E9B5F679A94FC60F1916E375376* L_69 = __this->___smallImage;
+					NullCheck(L_69);
+					int32_t L_70 = 0;
+					SmallImage_tF792A43A543EDAADA02E96089CBAA7938E1F4742* L_71 = (L_69)->GetAt(static_cast<il2cpp_array_size_t>(L_70));
+					NullCheck(L_71);
+					int16_t L_72 = L_71->___w;
+					__this->___fw = L_72;
+					int32_t L_73 = V_3;
+					__this->___fh = ((int16_t)L_73);
 					V_5 = (int16_t)0;
-					bool L_73 = V_1;
-					if (!L_73)
+					bool L_74 = V_1;
+					if (!L_74)
 					{
 						goto IL_0165_2;
 					}
 				}
 				{
-					DataInputStream_t5BE6AD55145A3D280F94B2DC1EAE4EBCD8F2F9AE* L_74 = V_0;
-					NullCheck(L_74);
-					int32_t L_75;
-					L_75 = DataInputStream_readUnsignedByte_m11A9F642C1B81FD1E66F4E877B673620CC8FEA16(L_74, NULL);
-					G_B22_0 = ((int32_t)(((int16_t)L_75)));
+					DataInputStream_t5BE6AD55145A3D280F94B2DC1EAE4EBCD8F2F9AE* L_75 = V_0;
+					NullCheck(L_75);
+					int32_t L_76;
+					L_76 = DataInputStream_readUnsignedByte_m11A9F642C1B81FD1E66F4E877B673620CC8FEA16(L_75, NULL);
+					G_B22_0 = ((int32_t)(((int16_t)L_76)));
 					goto IL_016b_2;
 				}
 
 IL_0165_2:
 				{
-					DataInputStream_t5BE6AD55145A3D280F94B2DC1EAE4EBCD8F2F9AE* L_76 = V_0;
-					NullCheck(L_76);
-					int16_t L_77;
-					L_77 = DataInputStream_readShort_m3A75E62AC6E88F2A7F5353DFB12AF70D9A9F5B14(L_76, NULL);
-					G_B22_0 = ((int32_t)(L_77));
+					DataInputStream_t5BE6AD55145A3D280F94B2DC1EAE4EBCD8F2F9AE* L_77 = V_0;
+					NullCheck(L_77);
+					int16_t L_78;
+					L_78 = DataInputStream_readShort_m3A75E62AC6E88F2A7F5353DFB12AF70D9A9F5B14(L_77, NULL);
+					G_B22_0 = ((int32_t)(L_78));
 				}
 
 IL_016b_2:
 				{
 					V_5 = (int16_t)G_B22_0;
-					int16_t L_78 = V_5;
-					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_79 = (SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913*)(SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913*)SZArrayNew(SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913_il2cpp_TypeInfo_var, (uint32_t)L_78);
-					__this->___sequence = L_79;
-					Il2CppCodeGenWriteBarrier((void**)(&__this->___sequence), (void*)L_79);
+					int16_t L_79 = V_5;
+					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_80 = (SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913*)(SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913*)SZArrayNew(SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913_il2cpp_TypeInfo_var, (uint32_t)L_79);
+					__this->___sequence = L_80;
+					Il2CppCodeGenWriteBarrier((void**)(&__this->___sequence), (void*)L_80);
 					V_6 = 0;
 					V_14 = 0;
 					goto IL_0340_2;
@@ -6002,345 +6017,345 @@ IL_016b_2:
 
 IL_0185_2:
 				{
-					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_80 = __this->___sequence;
-					int32_t L_81 = V_14;
-					DataInputStream_t5BE6AD55145A3D280F94B2DC1EAE4EBCD8F2F9AE* L_82 = V_0;
-					NullCheck(L_82);
-					int16_t L_83;
-					L_83 = DataInputStream_readShort_m3A75E62AC6E88F2A7F5353DFB12AF70D9A9F5B14(L_82, NULL);
-					NullCheck(L_80);
-					(L_80)->SetAt(static_cast<il2cpp_array_size_t>(L_81), (int8_t)((int8_t)L_83));
-					bool L_84 = __this->___isHorse;
-					if (!L_84)
+					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_81 = __this->___sequence;
+					int32_t L_82 = V_14;
+					DataInputStream_t5BE6AD55145A3D280F94B2DC1EAE4EBCD8F2F9AE* L_83 = V_0;
+					NullCheck(L_83);
+					int16_t L_84;
+					L_84 = DataInputStream_readShort_m3A75E62AC6E88F2A7F5353DFB12AF70D9A9F5B14(L_83, NULL);
+					NullCheck(L_81);
+					(L_81)->SetAt(static_cast<il2cpp_array_size_t>(L_82), (int8_t)((int8_t)L_84));
+					bool L_85 = __this->___isHorse;
+					if (!L_85)
 					{
 						goto IL_033a_2;
 					}
 				}
 				{
-					int32_t L_85 = V_6;
-					if ((!(((uint32_t)L_85) == ((uint32_t)2))))
+					int32_t L_86 = V_6;
+					if ((!(((uint32_t)L_86) == ((uint32_t)2))))
 					{
 						goto IL_01d8_2;
 					}
 				}
 				{
-					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_86 = __this->___sequence;
-					int32_t L_87 = V_14;
-					NullCheck(L_86);
-					int32_t L_88 = L_87;
-					int8_t L_89 = (L_86)->GetAt(static_cast<il2cpp_array_size_t>(L_88));
-					if ((((int32_t)L_89) == ((int32_t)(-1))))
+					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_87 = __this->___sequence;
+					int32_t L_88 = V_14;
+					NullCheck(L_87);
+					int32_t L_89 = L_88;
+					int8_t L_90 = (L_87)->GetAt(static_cast<il2cpp_array_size_t>(L_89));
+					if ((((int32_t)L_90) == ((int32_t)(-1))))
 					{
 						goto IL_01d8_2;
 					}
 				}
 				{
-					MyVector_t5E551DE127AB217F3BF51644B186993381C11E30* L_90 = __this->___v1;
-					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_91 = __this->___sequence;
-					int32_t L_92 = V_14;
+					MyVector_t5E551DE127AB217F3BF51644B186993381C11E30* L_91 = __this->___v1;
+					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_92 = __this->___sequence;
+					int32_t L_93 = V_14;
+					NullCheck(L_92);
+					String_t* L_94;
+					L_94 = SByte_ToString_mAA885F58F9F739E25623423A059C735017A92708(((L_92)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_93))), NULL);
+					String_t* L_95 = ((String_t_StaticFields*)il2cpp_codegen_static_fields_for(String_t_il2cpp_TypeInfo_var))->___Empty;
+					String_t* L_96;
+					L_96 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(L_94, L_95, NULL);
 					NullCheck(L_91);
-					String_t* L_93;
-					L_93 = SByte_ToString_mAA885F58F9F739E25623423A059C735017A92708(((L_91)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_92))), NULL);
-					String_t* L_94 = ((String_t_StaticFields*)il2cpp_codegen_static_fields_for(String_t_il2cpp_TypeInfo_var))->___Empty;
-					String_t* L_95;
-					L_95 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(L_93, L_94, NULL);
-					NullCheck(L_90);
-					MyVector_addElement_mEAC138D2FA33E278970E8870AF36E6F9B335916E(L_90, L_95, NULL);
+					MyVector_addElement_mEAC138D2FA33E278970E8870AF36E6F9B335916E(L_91, L_96, NULL);
 				}
 
 IL_01d8_2:
 				{
-					int32_t L_96 = V_6;
-					if ((!(((uint32_t)L_96) == ((uint32_t)3))))
+					int32_t L_97 = V_6;
+					if ((!(((uint32_t)L_97) == ((uint32_t)3))))
 					{
 						goto IL_0210_2;
 					}
 				}
 				{
-					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_97 = __this->___sequence;
-					int32_t L_98 = V_14;
-					NullCheck(L_97);
-					int32_t L_99 = L_98;
-					int8_t L_100 = (L_97)->GetAt(static_cast<il2cpp_array_size_t>(L_99));
-					if ((((int32_t)L_100) == ((int32_t)(-1))))
+					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_98 = __this->___sequence;
+					int32_t L_99 = V_14;
+					NullCheck(L_98);
+					int32_t L_100 = L_99;
+					int8_t L_101 = (L_98)->GetAt(static_cast<il2cpp_array_size_t>(L_100));
+					if ((((int32_t)L_101) == ((int32_t)(-1))))
 					{
 						goto IL_0210_2;
 					}
 				}
 				{
-					MyVector_t5E551DE127AB217F3BF51644B186993381C11E30* L_101 = __this->___v2;
-					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_102 = __this->___sequence;
-					int32_t L_103 = V_14;
+					MyVector_t5E551DE127AB217F3BF51644B186993381C11E30* L_102 = __this->___v2;
+					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_103 = __this->___sequence;
+					int32_t L_104 = V_14;
+					NullCheck(L_103);
+					String_t* L_105;
+					L_105 = SByte_ToString_mAA885F58F9F739E25623423A059C735017A92708(((L_103)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_104))), NULL);
+					String_t* L_106 = ((String_t_StaticFields*)il2cpp_codegen_static_fields_for(String_t_il2cpp_TypeInfo_var))->___Empty;
+					String_t* L_107;
+					L_107 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(L_105, L_106, NULL);
 					NullCheck(L_102);
-					String_t* L_104;
-					L_104 = SByte_ToString_mAA885F58F9F739E25623423A059C735017A92708(((L_102)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_103))), NULL);
-					String_t* L_105 = ((String_t_StaticFields*)il2cpp_codegen_static_fields_for(String_t_il2cpp_TypeInfo_var))->___Empty;
-					String_t* L_106;
-					L_106 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(L_104, L_105, NULL);
-					NullCheck(L_101);
-					MyVector_addElement_mEAC138D2FA33E278970E8870AF36E6F9B335916E(L_101, L_106, NULL);
+					MyVector_addElement_mEAC138D2FA33E278970E8870AF36E6F9B335916E(L_102, L_107, NULL);
 				}
 
 IL_0210_2:
 				{
-					int32_t L_107 = V_6;
-					if ((!(((uint32_t)L_107) == ((uint32_t)4))))
+					int32_t L_108 = V_6;
+					if ((!(((uint32_t)L_108) == ((uint32_t)4))))
 					{
 						goto IL_0248_2;
 					}
 				}
 				{
-					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_108 = __this->___sequence;
-					int32_t L_109 = V_14;
-					NullCheck(L_108);
-					int32_t L_110 = L_109;
-					int8_t L_111 = (L_108)->GetAt(static_cast<il2cpp_array_size_t>(L_110));
-					if ((((int32_t)L_111) == ((int32_t)(-1))))
+					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_109 = __this->___sequence;
+					int32_t L_110 = V_14;
+					NullCheck(L_109);
+					int32_t L_111 = L_110;
+					int8_t L_112 = (L_109)->GetAt(static_cast<il2cpp_array_size_t>(L_111));
+					if ((((int32_t)L_112) == ((int32_t)(-1))))
 					{
 						goto IL_0248_2;
 					}
 				}
 				{
-					MyVector_t5E551DE127AB217F3BF51644B186993381C11E30* L_112 = __this->___v3;
-					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_113 = __this->___sequence;
-					int32_t L_114 = V_14;
+					MyVector_t5E551DE127AB217F3BF51644B186993381C11E30* L_113 = __this->___v3;
+					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_114 = __this->___sequence;
+					int32_t L_115 = V_14;
+					NullCheck(L_114);
+					String_t* L_116;
+					L_116 = SByte_ToString_mAA885F58F9F739E25623423A059C735017A92708(((L_114)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_115))), NULL);
+					String_t* L_117 = ((String_t_StaticFields*)il2cpp_codegen_static_fields_for(String_t_il2cpp_TypeInfo_var))->___Empty;
+					String_t* L_118;
+					L_118 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(L_116, L_117, NULL);
 					NullCheck(L_113);
-					String_t* L_115;
-					L_115 = SByte_ToString_mAA885F58F9F739E25623423A059C735017A92708(((L_113)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_114))), NULL);
-					String_t* L_116 = ((String_t_StaticFields*)il2cpp_codegen_static_fields_for(String_t_il2cpp_TypeInfo_var))->___Empty;
-					String_t* L_117;
-					L_117 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(L_115, L_116, NULL);
-					NullCheck(L_112);
-					MyVector_addElement_mEAC138D2FA33E278970E8870AF36E6F9B335916E(L_112, L_117, NULL);
+					MyVector_addElement_mEAC138D2FA33E278970E8870AF36E6F9B335916E(L_113, L_118, NULL);
 				}
 
 IL_0248_2:
 				{
-					int32_t L_118 = V_6;
-					if ((!(((uint32_t)L_118) == ((uint32_t)5))))
+					int32_t L_119 = V_6;
+					if ((!(((uint32_t)L_119) == ((uint32_t)5))))
 					{
 						goto IL_0280_2;
 					}
 				}
 				{
-					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_119 = __this->___sequence;
-					int32_t L_120 = V_14;
-					NullCheck(L_119);
-					int32_t L_121 = L_120;
-					int8_t L_122 = (L_119)->GetAt(static_cast<il2cpp_array_size_t>(L_121));
-					if ((((int32_t)L_122) == ((int32_t)(-1))))
+					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_120 = __this->___sequence;
+					int32_t L_121 = V_14;
+					NullCheck(L_120);
+					int32_t L_122 = L_121;
+					int8_t L_123 = (L_120)->GetAt(static_cast<il2cpp_array_size_t>(L_122));
+					if ((((int32_t)L_123) == ((int32_t)(-1))))
 					{
 						goto IL_0280_2;
 					}
 				}
 				{
-					MyVector_t5E551DE127AB217F3BF51644B186993381C11E30* L_123 = __this->___v4;
-					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_124 = __this->___sequence;
-					int32_t L_125 = V_14;
+					MyVector_t5E551DE127AB217F3BF51644B186993381C11E30* L_124 = __this->___v4;
+					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_125 = __this->___sequence;
+					int32_t L_126 = V_14;
+					NullCheck(L_125);
+					String_t* L_127;
+					L_127 = SByte_ToString_mAA885F58F9F739E25623423A059C735017A92708(((L_125)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_126))), NULL);
+					String_t* L_128 = ((String_t_StaticFields*)il2cpp_codegen_static_fields_for(String_t_il2cpp_TypeInfo_var))->___Empty;
+					String_t* L_129;
+					L_129 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(L_127, L_128, NULL);
 					NullCheck(L_124);
-					String_t* L_126;
-					L_126 = SByte_ToString_mAA885F58F9F739E25623423A059C735017A92708(((L_124)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_125))), NULL);
-					String_t* L_127 = ((String_t_StaticFields*)il2cpp_codegen_static_fields_for(String_t_il2cpp_TypeInfo_var))->___Empty;
-					String_t* L_128;
-					L_128 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(L_126, L_127, NULL);
-					NullCheck(L_123);
-					MyVector_addElement_mEAC138D2FA33E278970E8870AF36E6F9B335916E(L_123, L_128, NULL);
+					MyVector_addElement_mEAC138D2FA33E278970E8870AF36E6F9B335916E(L_124, L_129, NULL);
 				}
 
 IL_0280_2:
 				{
-					int32_t L_129 = V_6;
-					if ((!(((uint32_t)L_129) == ((uint32_t)6))))
+					int32_t L_130 = V_6;
+					if ((!(((uint32_t)L_130) == ((uint32_t)6))))
 					{
 						goto IL_02b8_2;
 					}
 				}
 				{
-					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_130 = __this->___sequence;
-					int32_t L_131 = V_14;
-					NullCheck(L_130);
-					int32_t L_132 = L_131;
-					int8_t L_133 = (L_130)->GetAt(static_cast<il2cpp_array_size_t>(L_132));
-					if ((((int32_t)L_133) == ((int32_t)(-1))))
+					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_131 = __this->___sequence;
+					int32_t L_132 = V_14;
+					NullCheck(L_131);
+					int32_t L_133 = L_132;
+					int8_t L_134 = (L_131)->GetAt(static_cast<il2cpp_array_size_t>(L_133));
+					if ((((int32_t)L_134) == ((int32_t)(-1))))
 					{
 						goto IL_02b8_2;
 					}
 				}
 				{
-					MyVector_t5E551DE127AB217F3BF51644B186993381C11E30* L_134 = __this->___v5;
-					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_135 = __this->___sequence;
-					int32_t L_136 = V_14;
+					MyVector_t5E551DE127AB217F3BF51644B186993381C11E30* L_135 = __this->___v5;
+					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_136 = __this->___sequence;
+					int32_t L_137 = V_14;
+					NullCheck(L_136);
+					String_t* L_138;
+					L_138 = SByte_ToString_mAA885F58F9F739E25623423A059C735017A92708(((L_136)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_137))), NULL);
+					String_t* L_139 = ((String_t_StaticFields*)il2cpp_codegen_static_fields_for(String_t_il2cpp_TypeInfo_var))->___Empty;
+					String_t* L_140;
+					L_140 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(L_138, L_139, NULL);
 					NullCheck(L_135);
-					String_t* L_137;
-					L_137 = SByte_ToString_mAA885F58F9F739E25623423A059C735017A92708(((L_135)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_136))), NULL);
-					String_t* L_138 = ((String_t_StaticFields*)il2cpp_codegen_static_fields_for(String_t_il2cpp_TypeInfo_var))->___Empty;
-					String_t* L_139;
-					L_139 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(L_137, L_138, NULL);
-					NullCheck(L_134);
-					MyVector_addElement_mEAC138D2FA33E278970E8870AF36E6F9B335916E(L_134, L_139, NULL);
+					MyVector_addElement_mEAC138D2FA33E278970E8870AF36E6F9B335916E(L_135, L_140, NULL);
 				}
 
 IL_02b8_2:
 				{
-					int32_t L_140 = V_6;
-					if ((!(((uint32_t)L_140) == ((uint32_t)7))))
+					int32_t L_141 = V_6;
+					if ((!(((uint32_t)L_141) == ((uint32_t)7))))
 					{
 						goto IL_02f0_2;
 					}
 				}
 				{
-					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_141 = __this->___sequence;
-					int32_t L_142 = V_14;
-					NullCheck(L_141);
-					int32_t L_143 = L_142;
-					int8_t L_144 = (L_141)->GetAt(static_cast<il2cpp_array_size_t>(L_143));
-					if ((((int32_t)L_144) == ((int32_t)(-1))))
+					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_142 = __this->___sequence;
+					int32_t L_143 = V_14;
+					NullCheck(L_142);
+					int32_t L_144 = L_143;
+					int8_t L_145 = (L_142)->GetAt(static_cast<il2cpp_array_size_t>(L_144));
+					if ((((int32_t)L_145) == ((int32_t)(-1))))
 					{
 						goto IL_02f0_2;
 					}
 				}
 				{
-					MyVector_t5E551DE127AB217F3BF51644B186993381C11E30* L_145 = __this->___v6;
-					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_146 = __this->___sequence;
-					int32_t L_147 = V_14;
+					MyVector_t5E551DE127AB217F3BF51644B186993381C11E30* L_146 = __this->___v6;
+					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_147 = __this->___sequence;
+					int32_t L_148 = V_14;
+					NullCheck(L_147);
+					String_t* L_149;
+					L_149 = SByte_ToString_mAA885F58F9F739E25623423A059C735017A92708(((L_147)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_148))), NULL);
+					String_t* L_150 = ((String_t_StaticFields*)il2cpp_codegen_static_fields_for(String_t_il2cpp_TypeInfo_var))->___Empty;
+					String_t* L_151;
+					L_151 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(L_149, L_150, NULL);
 					NullCheck(L_146);
-					String_t* L_148;
-					L_148 = SByte_ToString_mAA885F58F9F739E25623423A059C735017A92708(((L_146)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_147))), NULL);
-					String_t* L_149 = ((String_t_StaticFields*)il2cpp_codegen_static_fields_for(String_t_il2cpp_TypeInfo_var))->___Empty;
-					String_t* L_150;
-					L_150 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(L_148, L_149, NULL);
-					NullCheck(L_145);
-					MyVector_addElement_mEAC138D2FA33E278970E8870AF36E6F9B335916E(L_145, L_150, NULL);
+					MyVector_addElement_mEAC138D2FA33E278970E8870AF36E6F9B335916E(L_146, L_151, NULL);
 				}
 
 IL_02f0_2:
 				{
-					int32_t L_151 = V_6;
-					if ((!(((uint32_t)L_151) == ((uint32_t)8))))
+					int32_t L_152 = V_6;
+					if ((!(((uint32_t)L_152) == ((uint32_t)8))))
 					{
 						goto IL_0328_2;
 					}
 				}
 				{
-					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_152 = __this->___sequence;
-					int32_t L_153 = V_14;
-					NullCheck(L_152);
-					int32_t L_154 = L_153;
-					int8_t L_155 = (L_152)->GetAt(static_cast<il2cpp_array_size_t>(L_154));
-					if ((((int32_t)L_155) == ((int32_t)(-1))))
+					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_153 = __this->___sequence;
+					int32_t L_154 = V_14;
+					NullCheck(L_153);
+					int32_t L_155 = L_154;
+					int8_t L_156 = (L_153)->GetAt(static_cast<il2cpp_array_size_t>(L_155));
+					if ((((int32_t)L_156) == ((int32_t)(-1))))
 					{
 						goto IL_0328_2;
 					}
 				}
 				{
-					MyVector_t5E551DE127AB217F3BF51644B186993381C11E30* L_156 = __this->___v7;
-					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_157 = __this->___sequence;
-					int32_t L_158 = V_14;
+					MyVector_t5E551DE127AB217F3BF51644B186993381C11E30* L_157 = __this->___v7;
+					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_158 = __this->___sequence;
+					int32_t L_159 = V_14;
+					NullCheck(L_158);
+					String_t* L_160;
+					L_160 = SByte_ToString_mAA885F58F9F739E25623423A059C735017A92708(((L_158)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_159))), NULL);
+					String_t* L_161 = ((String_t_StaticFields*)il2cpp_codegen_static_fields_for(String_t_il2cpp_TypeInfo_var))->___Empty;
+					String_t* L_162;
+					L_162 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(L_160, L_161, NULL);
 					NullCheck(L_157);
-					String_t* L_159;
-					L_159 = SByte_ToString_mAA885F58F9F739E25623423A059C735017A92708(((L_157)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_158))), NULL);
-					String_t* L_160 = ((String_t_StaticFields*)il2cpp_codegen_static_fields_for(String_t_il2cpp_TypeInfo_var))->___Empty;
-					String_t* L_161;
-					L_161 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(L_159, L_160, NULL);
-					NullCheck(L_156);
-					MyVector_addElement_mEAC138D2FA33E278970E8870AF36E6F9B335916E(L_156, L_161, NULL);
+					MyVector_addElement_mEAC138D2FA33E278970E8870AF36E6F9B335916E(L_157, L_162, NULL);
 				}
 
 IL_0328_2:
 				{
-					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_162 = __this->___sequence;
-					int32_t L_163 = V_14;
-					NullCheck(L_162);
-					int32_t L_164 = L_163;
-					int8_t L_165 = (L_162)->GetAt(static_cast<il2cpp_array_size_t>(L_164));
-					if ((!(((uint32_t)L_165) == ((uint32_t)(-1)))))
+					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_163 = __this->___sequence;
+					int32_t L_164 = V_14;
+					NullCheck(L_163);
+					int32_t L_165 = L_164;
+					int8_t L_166 = (L_163)->GetAt(static_cast<il2cpp_array_size_t>(L_165));
+					if ((!(((uint32_t)L_166) == ((uint32_t)(-1)))))
 					{
 						goto IL_033a_2;
 					}
 				}
 				{
-					int32_t L_166 = V_6;
-					V_6 = ((int32_t)il2cpp_codegen_add(L_166, 1));
+					int32_t L_167 = V_6;
+					V_6 = ((int32_t)il2cpp_codegen_add(L_167, 1));
 				}
 
 IL_033a_2:
 				{
-					int32_t L_167 = V_14;
-					V_14 = ((int32_t)il2cpp_codegen_add(L_167, 1));
+					int32_t L_168 = V_14;
+					V_14 = ((int32_t)il2cpp_codegen_add(L_168, 1));
 				}
 
 IL_0340_2:
 				{
-					int32_t L_168 = V_14;
-					int16_t L_169 = V_5;
-					if ((((int32_t)L_168) < ((int32_t)L_169)))
+					int32_t L_169 = V_14;
+					int16_t L_170 = V_5;
+					if ((((int32_t)L_169) < ((int32_t)L_170)))
 					{
 						goto IL_0185_2;
 					}
 				}
 				{
-					bool L_170 = __this->___isHorse;
-					if (!L_170)
+					bool L_171 = __this->___isHorse;
+					if (!L_171)
 					{
 						goto IL_048d_2;
 					}
 				}
 				{
-					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_171 = __this->___sequence;
-					NullCheck(L_171);
-					int32_t L_172 = 0;
-					int8_t L_173 = (L_171)->GetAt(static_cast<il2cpp_array_size_t>(L_172));
-					__this->___nHorseFrame = L_173;
-					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_174 = __this->___sequence;
-					NullCheck(L_174);
-					int32_t L_175 = 2;
-					int8_t L_176 = (L_174)->GetAt(static_cast<il2cpp_array_size_t>(L_175));
-					__this->___dxHorse = L_176;
-					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_177 = __this->___sequence;
-					NullCheck(L_177);
-					int32_t L_178 = 3;
-					int8_t L_179 = (L_177)->GetAt(static_cast<il2cpp_array_size_t>(L_178));
-					__this->___dyHorse = L_179;
-					MyVector_t5E551DE127AB217F3BF51644B186993381C11E30* L_180 = __this->___v1;
-					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_181;
-					L_181 = DataSkillEff_vector2arr_m391F9A89A8403398E625A13458DECD091AA45681(__this, L_180, NULL);
-					__this->___FrameChar = L_181;
-					Il2CppCodeGenWriteBarrier((void**)(&__this->___FrameChar), (void*)L_181);
-					MyVector_t5E551DE127AB217F3BF51644B186993381C11E30* L_182 = __this->___v2;
-					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_183;
-					L_183 = DataSkillEff_vector2arr_m391F9A89A8403398E625A13458DECD091AA45681(__this, L_182, NULL);
-					__this->___ActionStand = L_183;
-					Il2CppCodeGenWriteBarrier((void**)(&__this->___ActionStand), (void*)L_183);
-					MyVector_t5E551DE127AB217F3BF51644B186993381C11E30* L_184 = __this->___v3;
-					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_185;
-					L_185 = DataSkillEff_vector2arr_m391F9A89A8403398E625A13458DECD091AA45681(__this, L_184, NULL);
-					__this->___ActionMove = L_185;
-					Il2CppCodeGenWriteBarrier((void**)(&__this->___ActionMove), (void*)L_185);
-					MyVector_t5E551DE127AB217F3BF51644B186993381C11E30* L_186 = __this->___v4;
-					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_187;
-					L_187 = DataSkillEff_vector2arr_m391F9A89A8403398E625A13458DECD091AA45681(__this, L_186, NULL);
-					__this->___ActionJum = L_187;
-					Il2CppCodeGenWriteBarrier((void**)(&__this->___ActionJum), (void*)L_187);
-					MyVector_t5E551DE127AB217F3BF51644B186993381C11E30* L_188 = __this->___v5;
-					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_189;
-					L_189 = DataSkillEff_vector2arr_m391F9A89A8403398E625A13458DECD091AA45681(__this, L_188, NULL);
-					__this->___ActionFall = L_189;
-					Il2CppCodeGenWriteBarrier((void**)(&__this->___ActionFall), (void*)L_189);
-					MyVector_t5E551DE127AB217F3BF51644B186993381C11E30* L_190 = __this->___v6;
-					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_191;
-					L_191 = DataSkillEff_vector2arr_m391F9A89A8403398E625A13458DECD091AA45681(__this, L_190, NULL);
-					__this->___Dx_Char = L_191;
-					Il2CppCodeGenWriteBarrier((void**)(&__this->___Dx_Char), (void*)L_191);
-					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_192 = __this->___Dx_Char;
-					if (!L_192)
+					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_172 = __this->___sequence;
+					NullCheck(L_172);
+					int32_t L_173 = 0;
+					int8_t L_174 = (L_172)->GetAt(static_cast<il2cpp_array_size_t>(L_173));
+					__this->___nHorseFrame = L_174;
+					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_175 = __this->___sequence;
+					NullCheck(L_175);
+					int32_t L_176 = 2;
+					int8_t L_177 = (L_175)->GetAt(static_cast<il2cpp_array_size_t>(L_176));
+					__this->___dxHorse = L_177;
+					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_178 = __this->___sequence;
+					NullCheck(L_178);
+					int32_t L_179 = 3;
+					int8_t L_180 = (L_178)->GetAt(static_cast<il2cpp_array_size_t>(L_179));
+					__this->___dyHorse = L_180;
+					MyVector_t5E551DE127AB217F3BF51644B186993381C11E30* L_181 = __this->___v1;
+					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_182;
+					L_182 = DataSkillEff_vector2arr_m391F9A89A8403398E625A13458DECD091AA45681(__this, L_181, NULL);
+					__this->___FrameChar = L_182;
+					Il2CppCodeGenWriteBarrier((void**)(&__this->___FrameChar), (void*)L_182);
+					MyVector_t5E551DE127AB217F3BF51644B186993381C11E30* L_183 = __this->___v2;
+					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_184;
+					L_184 = DataSkillEff_vector2arr_m391F9A89A8403398E625A13458DECD091AA45681(__this, L_183, NULL);
+					__this->___ActionStand = L_184;
+					Il2CppCodeGenWriteBarrier((void**)(&__this->___ActionStand), (void*)L_184);
+					MyVector_t5E551DE127AB217F3BF51644B186993381C11E30* L_185 = __this->___v3;
+					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_186;
+					L_186 = DataSkillEff_vector2arr_m391F9A89A8403398E625A13458DECD091AA45681(__this, L_185, NULL);
+					__this->___ActionMove = L_186;
+					Il2CppCodeGenWriteBarrier((void**)(&__this->___ActionMove), (void*)L_186);
+					MyVector_t5E551DE127AB217F3BF51644B186993381C11E30* L_187 = __this->___v4;
+					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_188;
+					L_188 = DataSkillEff_vector2arr_m391F9A89A8403398E625A13458DECD091AA45681(__this, L_187, NULL);
+					__this->___ActionJum = L_188;
+					Il2CppCodeGenWriteBarrier((void**)(&__this->___ActionJum), (void*)L_188);
+					MyVector_t5E551DE127AB217F3BF51644B186993381C11E30* L_189 = __this->___v5;
+					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_190;
+					L_190 = DataSkillEff_vector2arr_m391F9A89A8403398E625A13458DECD091AA45681(__this, L_189, NULL);
+					__this->___ActionFall = L_190;
+					Il2CppCodeGenWriteBarrier((void**)(&__this->___ActionFall), (void*)L_190);
+					MyVector_t5E551DE127AB217F3BF51644B186993381C11E30* L_191 = __this->___v6;
+					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_192;
+					L_192 = DataSkillEff_vector2arr_m391F9A89A8403398E625A13458DECD091AA45681(__this, L_191, NULL);
+					__this->___Dx_Char = L_192;
+					Il2CppCodeGenWriteBarrier((void**)(&__this->___Dx_Char), (void*)L_192);
+					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_193 = __this->___Dx_Char;
+					if (!L_193)
 					{
 						goto IL_03fb_2;
 					}
 				}
 				{
-					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_193 = __this->___Dx_Char;
-					NullCheck(L_193);
-					if ((((RuntimeArray*)L_193)->max_length))
+					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_194 = __this->___Dx_Char;
+					NullCheck(L_194);
+					if ((((RuntimeArray*)L_194)->max_length))
 					{
 						goto IL_040c_2;
 					}
@@ -6348,29 +6363,29 @@ IL_0340_2:
 
 IL_03fb_2:
 				{
-					int8_t L_194 = __this->___nHorseFrame;
-					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_195 = (SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913*)(SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913*)SZArrayNew(SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913_il2cpp_TypeInfo_var, (uint32_t)L_194);
-					__this->___Dx_Char = L_195;
-					Il2CppCodeGenWriteBarrier((void**)(&__this->___Dx_Char), (void*)L_195);
+					int8_t L_195 = __this->___nHorseFrame;
+					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_196 = (SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913*)(SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913*)SZArrayNew(SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913_il2cpp_TypeInfo_var, (uint32_t)L_195);
+					__this->___Dx_Char = L_196;
+					Il2CppCodeGenWriteBarrier((void**)(&__this->___Dx_Char), (void*)L_196);
 				}
 
 IL_040c_2:
 				{
-					MyVector_t5E551DE127AB217F3BF51644B186993381C11E30* L_196 = __this->___v7;
-					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_197;
-					L_197 = DataSkillEff_vector2arr_m391F9A89A8403398E625A13458DECD091AA45681(__this, L_196, NULL);
-					__this->___Dy_Char = L_197;
-					Il2CppCodeGenWriteBarrier((void**)(&__this->___Dy_Char), (void*)L_197);
-					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_198 = __this->___Dy_Char;
-					if (!L_198)
+					MyVector_t5E551DE127AB217F3BF51644B186993381C11E30* L_197 = __this->___v7;
+					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_198;
+					L_198 = DataSkillEff_vector2arr_m391F9A89A8403398E625A13458DECD091AA45681(__this, L_197, NULL);
+					__this->___Dy_Char = L_198;
+					Il2CppCodeGenWriteBarrier((void**)(&__this->___Dy_Char), (void*)L_198);
+					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_199 = __this->___Dy_Char;
+					if (!L_199)
 					{
 						goto IL_042f_2;
 					}
 				}
 				{
-					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_199 = __this->___Dy_Char;
-					NullCheck(L_199);
-					if ((((RuntimeArray*)L_199)->max_length))
+					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_200 = __this->___Dy_Char;
+					NullCheck(L_200);
+					if ((((RuntimeArray*)L_200)->max_length))
 					{
 						goto IL_0440_2;
 					}
@@ -6378,168 +6393,168 @@ IL_040c_2:
 
 IL_042f_2:
 				{
-					int8_t L_200 = __this->___nHorseFrame;
-					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_201 = (SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913*)(SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913*)SZArrayNew(SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913_il2cpp_TypeInfo_var, (uint32_t)L_200);
-					__this->___Dy_Char = L_201;
-					Il2CppCodeGenWriteBarrier((void**)(&__this->___Dy_Char), (void*)L_201);
+					int8_t L_201 = __this->___nHorseFrame;
+					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_202 = (SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913*)(SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913*)SZArrayNew(SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913_il2cpp_TypeInfo_var, (uint32_t)L_201);
+					__this->___Dy_Char = L_202;
+					Il2CppCodeGenWriteBarrier((void**)(&__this->___Dy_Char), (void*)L_202);
 				}
 
 IL_0440_2:
 				{
-					MyVector_t5E551DE127AB217F3BF51644B186993381C11E30* L_202 = __this->___v1;
-					NullCheck(L_202);
-					MyVector_removeAllElements_mF2D6466281DBBB597BBEDED74C9214256D0CE7D1(L_202, NULL);
-					MyVector_t5E551DE127AB217F3BF51644B186993381C11E30* L_203 = __this->___v2;
+					MyVector_t5E551DE127AB217F3BF51644B186993381C11E30* L_203 = __this->___v1;
 					NullCheck(L_203);
 					MyVector_removeAllElements_mF2D6466281DBBB597BBEDED74C9214256D0CE7D1(L_203, NULL);
-					MyVector_t5E551DE127AB217F3BF51644B186993381C11E30* L_204 = __this->___v3;
+					MyVector_t5E551DE127AB217F3BF51644B186993381C11E30* L_204 = __this->___v2;
 					NullCheck(L_204);
 					MyVector_removeAllElements_mF2D6466281DBBB597BBEDED74C9214256D0CE7D1(L_204, NULL);
-					MyVector_t5E551DE127AB217F3BF51644B186993381C11E30* L_205 = __this->___v4;
+					MyVector_t5E551DE127AB217F3BF51644B186993381C11E30* L_205 = __this->___v3;
 					NullCheck(L_205);
 					MyVector_removeAllElements_mF2D6466281DBBB597BBEDED74C9214256D0CE7D1(L_205, NULL);
-					MyVector_t5E551DE127AB217F3BF51644B186993381C11E30* L_206 = __this->___v5;
+					MyVector_t5E551DE127AB217F3BF51644B186993381C11E30* L_206 = __this->___v4;
 					NullCheck(L_206);
 					MyVector_removeAllElements_mF2D6466281DBBB597BBEDED74C9214256D0CE7D1(L_206, NULL);
-					MyVector_t5E551DE127AB217F3BF51644B186993381C11E30* L_207 = __this->___v6;
+					MyVector_t5E551DE127AB217F3BF51644B186993381C11E30* L_207 = __this->___v5;
 					NullCheck(L_207);
 					MyVector_removeAllElements_mF2D6466281DBBB597BBEDED74C9214256D0CE7D1(L_207, NULL);
-					MyVector_t5E551DE127AB217F3BF51644B186993381C11E30* L_208 = __this->___v7;
+					MyVector_t5E551DE127AB217F3BF51644B186993381C11E30* L_208 = __this->___v6;
 					NullCheck(L_208);
 					MyVector_removeAllElements_mF2D6466281DBBB597BBEDED74C9214256D0CE7D1(L_208, NULL);
+					MyVector_t5E551DE127AB217F3BF51644B186993381C11E30* L_209 = __this->___v7;
+					NullCheck(L_209);
+					MyVector_removeAllElements_mF2D6466281DBBB597BBEDED74C9214256D0CE7D1(L_209, NULL);
 				}
 
 IL_048d_2:
 				{
-					bool L_209 = V_1;
-					if (!L_209)
+					bool L_210 = V_1;
+					if (!L_210)
 					{
 						goto IL_0545_2;
 					}
 				}
 				{
-					DataInputStream_t5BE6AD55145A3D280F94B2DC1EAE4EBCD8F2F9AE* L_210 = V_0;
-					NullCheck(L_210);
-					int8_t L_211;
-					L_211 = DataInputStream_readByte_m227ADF57CB0F46C874C22CE3DC09FA29078AA9EC(L_210, NULL);
-					DataInputStream_t5BE6AD55145A3D280F94B2DC1EAE4EBCD8F2F9AE* L_212 = V_0;
-					NullCheck(L_212);
-					int8_t L_213;
-					L_213 = DataInputStream_readByte_m227ADF57CB0F46C874C22CE3DC09FA29078AA9EC(L_212, NULL);
-					V_5 = L_213;
-					SByteU5BU5DU5BU5D_t9042899DE0306D67CDDEDC06C44CEFAD76730699* L_214 = __this->___frameChar;
-					int16_t L_215 = V_5;
-					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_216 = (SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913*)(SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913*)SZArrayNew(SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913_il2cpp_TypeInfo_var, (uint32_t)L_215);
-					NullCheck(L_214);
-					(L_214)->SetAt(static_cast<il2cpp_array_size_t>(0), (SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913*)L_216);
+					DataInputStream_t5BE6AD55145A3D280F94B2DC1EAE4EBCD8F2F9AE* L_211 = V_0;
+					NullCheck(L_211);
+					int8_t L_212;
+					L_212 = DataInputStream_readByte_m227ADF57CB0F46C874C22CE3DC09FA29078AA9EC(L_211, NULL);
+					DataInputStream_t5BE6AD55145A3D280F94B2DC1EAE4EBCD8F2F9AE* L_213 = V_0;
+					NullCheck(L_213);
+					int8_t L_214;
+					L_214 = DataInputStream_readByte_m227ADF57CB0F46C874C22CE3DC09FA29078AA9EC(L_213, NULL);
+					V_5 = L_214;
+					SByteU5BU5DU5BU5D_t9042899DE0306D67CDDEDC06C44CEFAD76730699* L_215 = __this->___frameChar;
+					int16_t L_216 = V_5;
+					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_217 = (SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913*)(SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913*)SZArrayNew(SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913_il2cpp_TypeInfo_var, (uint32_t)L_216);
+					NullCheck(L_215);
+					(L_215)->SetAt(static_cast<il2cpp_array_size_t>(0), (SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913*)L_217);
 					V_15 = 0;
 					goto IL_04cd_2;
 				}
 
 IL_04b6_2:
 				{
-					SByteU5BU5DU5BU5D_t9042899DE0306D67CDDEDC06C44CEFAD76730699* L_217 = __this->___frameChar;
-					NullCheck(L_217);
-					int32_t L_218 = 0;
-					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_219 = (L_217)->GetAt(static_cast<il2cpp_array_size_t>(L_218));
-					int32_t L_220 = V_15;
-					DataInputStream_t5BE6AD55145A3D280F94B2DC1EAE4EBCD8F2F9AE* L_221 = V_0;
-					NullCheck(L_221);
-					int8_t L_222;
-					L_222 = DataInputStream_readByte_m227ADF57CB0F46C874C22CE3DC09FA29078AA9EC(L_221, NULL);
-					NullCheck(L_219);
-					(L_219)->SetAt(static_cast<il2cpp_array_size_t>(L_220), (int8_t)L_222);
-					int32_t L_223 = V_15;
-					V_15 = ((int32_t)il2cpp_codegen_add(L_223, 1));
+					SByteU5BU5DU5BU5D_t9042899DE0306D67CDDEDC06C44CEFAD76730699* L_218 = __this->___frameChar;
+					NullCheck(L_218);
+					int32_t L_219 = 0;
+					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_220 = (L_218)->GetAt(static_cast<il2cpp_array_size_t>(L_219));
+					int32_t L_221 = V_15;
+					DataInputStream_t5BE6AD55145A3D280F94B2DC1EAE4EBCD8F2F9AE* L_222 = V_0;
+					NullCheck(L_222);
+					int8_t L_223;
+					L_223 = DataInputStream_readByte_m227ADF57CB0F46C874C22CE3DC09FA29078AA9EC(L_222, NULL);
+					NullCheck(L_220);
+					(L_220)->SetAt(static_cast<il2cpp_array_size_t>(L_221), (int8_t)L_223);
+					int32_t L_224 = V_15;
+					V_15 = ((int32_t)il2cpp_codegen_add(L_224, 1));
 				}
 
 IL_04cd_2:
 				{
-					int32_t L_224 = V_15;
-					int16_t L_225 = V_5;
-					if ((((int32_t)L_224) < ((int32_t)L_225)))
+					int32_t L_225 = V_15;
+					int16_t L_226 = V_5;
+					if ((((int32_t)L_225) < ((int32_t)L_226)))
 					{
 						goto IL_04b6_2;
 					}
 				}
 				{
-					DataInputStream_t5BE6AD55145A3D280F94B2DC1EAE4EBCD8F2F9AE* L_226 = V_0;
-					NullCheck(L_226);
-					int8_t L_227;
-					L_227 = DataInputStream_readByte_m227ADF57CB0F46C874C22CE3DC09FA29078AA9EC(L_226, NULL);
-					V_5 = L_227;
-					SByteU5BU5DU5BU5D_t9042899DE0306D67CDDEDC06C44CEFAD76730699* L_228 = __this->___frameChar;
-					int16_t L_229 = V_5;
-					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_230 = (SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913*)(SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913*)SZArrayNew(SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913_il2cpp_TypeInfo_var, (uint32_t)L_229);
-					NullCheck(L_228);
-					(L_228)->SetAt(static_cast<il2cpp_array_size_t>(1), (SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913*)L_230);
+					DataInputStream_t5BE6AD55145A3D280F94B2DC1EAE4EBCD8F2F9AE* L_227 = V_0;
+					NullCheck(L_227);
+					int8_t L_228;
+					L_228 = DataInputStream_readByte_m227ADF57CB0F46C874C22CE3DC09FA29078AA9EC(L_227, NULL);
+					V_5 = L_228;
+					SByteU5BU5DU5BU5D_t9042899DE0306D67CDDEDC06C44CEFAD76730699* L_229 = __this->___frameChar;
+					int16_t L_230 = V_5;
+					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_231 = (SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913*)(SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913*)SZArrayNew(SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913_il2cpp_TypeInfo_var, (uint32_t)L_230);
+					NullCheck(L_229);
+					(L_229)->SetAt(static_cast<il2cpp_array_size_t>(1), (SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913*)L_231);
 					V_16 = 0;
 					goto IL_0506_2;
 				}
 
 IL_04ef_2:
 				{
-					SByteU5BU5DU5BU5D_t9042899DE0306D67CDDEDC06C44CEFAD76730699* L_231 = __this->___frameChar;
-					NullCheck(L_231);
-					int32_t L_232 = 1;
-					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_233 = (L_231)->GetAt(static_cast<il2cpp_array_size_t>(L_232));
-					int32_t L_234 = V_16;
-					DataInputStream_t5BE6AD55145A3D280F94B2DC1EAE4EBCD8F2F9AE* L_235 = V_0;
-					NullCheck(L_235);
-					int8_t L_236;
-					L_236 = DataInputStream_readByte_m227ADF57CB0F46C874C22CE3DC09FA29078AA9EC(L_235, NULL);
-					NullCheck(L_233);
-					(L_233)->SetAt(static_cast<il2cpp_array_size_t>(L_234), (int8_t)L_236);
-					int32_t L_237 = V_16;
-					V_16 = ((int32_t)il2cpp_codegen_add(L_237, 1));
+					SByteU5BU5DU5BU5D_t9042899DE0306D67CDDEDC06C44CEFAD76730699* L_232 = __this->___frameChar;
+					NullCheck(L_232);
+					int32_t L_233 = 1;
+					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_234 = (L_232)->GetAt(static_cast<il2cpp_array_size_t>(L_233));
+					int32_t L_235 = V_16;
+					DataInputStream_t5BE6AD55145A3D280F94B2DC1EAE4EBCD8F2F9AE* L_236 = V_0;
+					NullCheck(L_236);
+					int8_t L_237;
+					L_237 = DataInputStream_readByte_m227ADF57CB0F46C874C22CE3DC09FA29078AA9EC(L_236, NULL);
+					NullCheck(L_234);
+					(L_234)->SetAt(static_cast<il2cpp_array_size_t>(L_235), (int8_t)L_237);
+					int32_t L_238 = V_16;
+					V_16 = ((int32_t)il2cpp_codegen_add(L_238, 1));
 				}
 
 IL_0506_2:
 				{
-					int32_t L_238 = V_16;
-					int16_t L_239 = V_5;
-					if ((((int32_t)L_238) < ((int32_t)L_239)))
+					int32_t L_239 = V_16;
+					int16_t L_240 = V_5;
+					if ((((int32_t)L_239) < ((int32_t)L_240)))
 					{
 						goto IL_04ef_2;
 					}
 				}
 				{
-					DataInputStream_t5BE6AD55145A3D280F94B2DC1EAE4EBCD8F2F9AE* L_240 = V_0;
-					NullCheck(L_240);
-					int8_t L_241;
-					L_241 = DataInputStream_readByte_m227ADF57CB0F46C874C22CE3DC09FA29078AA9EC(L_240, NULL);
-					V_5 = L_241;
-					SByteU5BU5DU5BU5D_t9042899DE0306D67CDDEDC06C44CEFAD76730699* L_242 = __this->___frameChar;
-					int16_t L_243 = V_5;
-					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_244 = (SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913*)(SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913*)SZArrayNew(SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913_il2cpp_TypeInfo_var, (uint32_t)L_243);
-					NullCheck(L_242);
-					(L_242)->SetAt(static_cast<il2cpp_array_size_t>(3), (SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913*)L_244);
+					DataInputStream_t5BE6AD55145A3D280F94B2DC1EAE4EBCD8F2F9AE* L_241 = V_0;
+					NullCheck(L_241);
+					int8_t L_242;
+					L_242 = DataInputStream_readByte_m227ADF57CB0F46C874C22CE3DC09FA29078AA9EC(L_241, NULL);
+					V_5 = L_242;
+					SByteU5BU5DU5BU5D_t9042899DE0306D67CDDEDC06C44CEFAD76730699* L_243 = __this->___frameChar;
+					int16_t L_244 = V_5;
+					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_245 = (SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913*)(SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913*)SZArrayNew(SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913_il2cpp_TypeInfo_var, (uint32_t)L_244);
+					NullCheck(L_243);
+					(L_243)->SetAt(static_cast<il2cpp_array_size_t>(3), (SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913*)L_245);
 					V_17 = 0;
 					goto IL_053f_2;
 				}
 
 IL_0528_2:
 				{
-					SByteU5BU5DU5BU5D_t9042899DE0306D67CDDEDC06C44CEFAD76730699* L_245 = __this->___frameChar;
-					NullCheck(L_245);
-					int32_t L_246 = 3;
-					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_247 = (L_245)->GetAt(static_cast<il2cpp_array_size_t>(L_246));
-					int32_t L_248 = V_17;
-					DataInputStream_t5BE6AD55145A3D280F94B2DC1EAE4EBCD8F2F9AE* L_249 = V_0;
-					NullCheck(L_249);
-					int8_t L_250;
-					L_250 = DataInputStream_readByte_m227ADF57CB0F46C874C22CE3DC09FA29078AA9EC(L_249, NULL);
-					NullCheck(L_247);
-					(L_247)->SetAt(static_cast<il2cpp_array_size_t>(L_248), (int8_t)L_250);
-					int32_t L_251 = V_17;
-					V_17 = ((int32_t)il2cpp_codegen_add(L_251, 1));
+					SByteU5BU5DU5BU5D_t9042899DE0306D67CDDEDC06C44CEFAD76730699* L_246 = __this->___frameChar;
+					NullCheck(L_246);
+					int32_t L_247 = 3;
+					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_248 = (L_246)->GetAt(static_cast<il2cpp_array_size_t>(L_247));
+					int32_t L_249 = V_17;
+					DataInputStream_t5BE6AD55145A3D280F94B2DC1EAE4EBCD8F2F9AE* L_250 = V_0;
+					NullCheck(L_250);
+					int8_t L_251;
+					L_251 = DataInputStream_readByte_m227ADF57CB0F46C874C22CE3DC09FA29078AA9EC(L_250, NULL);
+					NullCheck(L_248);
+					(L_248)->SetAt(static_cast<il2cpp_array_size_t>(L_249), (int8_t)L_251);
+					int32_t L_252 = V_17;
+					V_17 = ((int32_t)il2cpp_codegen_add(L_252, 1));
 				}
 
 IL_053f_2:
 				{
-					int32_t L_252 = V_17;
-					int16_t L_253 = V_5;
-					if ((((int32_t)L_252) < ((int32_t)L_253)))
+					int32_t L_253 = V_17;
+					int16_t L_254 = V_5;
+					if ((((int32_t)L_253) < ((int32_t)L_254)))
 					{
 						goto IL_0528_2;
 					}
@@ -6551,38 +6566,38 @@ IL_0545_2:
 				}
 				try
 				{
-					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_254 = __this->___indexSplash;
-					SByteU5BU5DU5BU5D_t9042899DE0306D67CDDEDC06C44CEFAD76730699* L_255 = __this->___frameChar;
-					NullCheck(L_255);
-					int32_t L_256 = 0;
-					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_257 = (L_255)->GetAt(static_cast<il2cpp_array_size_t>(L_256));
-					NullCheck(L_257);
-					NullCheck(L_254);
-					(L_254)->SetAt(static_cast<il2cpp_array_size_t>(0), (int8_t)((int8_t)((int32_t)il2cpp_codegen_subtract(((int32_t)(((RuntimeArray*)L_257)->max_length)), 7))));
-					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_258 = __this->___indexSplash;
-					SByteU5BU5DU5BU5D_t9042899DE0306D67CDDEDC06C44CEFAD76730699* L_259 = __this->___frameChar;
-					NullCheck(L_259);
-					int32_t L_260 = 1;
-					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_261 = (L_259)->GetAt(static_cast<il2cpp_array_size_t>(L_260));
-					NullCheck(L_261);
+					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_255 = __this->___indexSplash;
+					SByteU5BU5DU5BU5D_t9042899DE0306D67CDDEDC06C44CEFAD76730699* L_256 = __this->___frameChar;
+					NullCheck(L_256);
+					int32_t L_257 = 0;
+					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_258 = (L_256)->GetAt(static_cast<il2cpp_array_size_t>(L_257));
 					NullCheck(L_258);
-					(L_258)->SetAt(static_cast<il2cpp_array_size_t>(1), (int8_t)((int8_t)((int32_t)il2cpp_codegen_subtract(((int32_t)(((RuntimeArray*)L_261)->max_length)), 7))));
-					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_262 = __this->___indexSplash;
-					SByteU5BU5DU5BU5D_t9042899DE0306D67CDDEDC06C44CEFAD76730699* L_263 = __this->___frameChar;
-					NullCheck(L_263);
-					int32_t L_264 = 3;
-					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_265 = (L_263)->GetAt(static_cast<il2cpp_array_size_t>(L_264));
-					NullCheck(L_265);
+					NullCheck(L_255);
+					(L_255)->SetAt(static_cast<il2cpp_array_size_t>(0), (int8_t)((int8_t)((int32_t)il2cpp_codegen_subtract(((int32_t)(((RuntimeArray*)L_258)->max_length)), 7))));
+					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_259 = __this->___indexSplash;
+					SByteU5BU5DU5BU5D_t9042899DE0306D67CDDEDC06C44CEFAD76730699* L_260 = __this->___frameChar;
+					NullCheck(L_260);
+					int32_t L_261 = 1;
+					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_262 = (L_260)->GetAt(static_cast<il2cpp_array_size_t>(L_261));
 					NullCheck(L_262);
-					(L_262)->SetAt(static_cast<il2cpp_array_size_t>(2), (int8_t)((int8_t)((int32_t)il2cpp_codegen_subtract(((int32_t)(((RuntimeArray*)L_265)->max_length)), 7))));
-					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_266 = __this->___indexSplash;
-					SByteU5BU5DU5BU5D_t9042899DE0306D67CDDEDC06C44CEFAD76730699* L_267 = __this->___frameChar;
-					NullCheck(L_267);
-					int32_t L_268 = 3;
-					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_269 = (L_267)->GetAt(static_cast<il2cpp_array_size_t>(L_268));
-					NullCheck(L_269);
+					NullCheck(L_259);
+					(L_259)->SetAt(static_cast<il2cpp_array_size_t>(1), (int8_t)((int8_t)((int32_t)il2cpp_codegen_subtract(((int32_t)(((RuntimeArray*)L_262)->max_length)), 7))));
+					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_263 = __this->___indexSplash;
+					SByteU5BU5DU5BU5D_t9042899DE0306D67CDDEDC06C44CEFAD76730699* L_264 = __this->___frameChar;
+					NullCheck(L_264);
+					int32_t L_265 = 3;
+					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_266 = (L_264)->GetAt(static_cast<il2cpp_array_size_t>(L_265));
 					NullCheck(L_266);
-					(L_266)->SetAt(static_cast<il2cpp_array_size_t>(3), (int8_t)((int8_t)((int32_t)il2cpp_codegen_subtract(((int32_t)(((RuntimeArray*)L_269)->max_length)), 7))));
+					NullCheck(L_263);
+					(L_263)->SetAt(static_cast<il2cpp_array_size_t>(2), (int8_t)((int8_t)((int32_t)il2cpp_codegen_subtract(((int32_t)(((RuntimeArray*)L_266)->max_length)), 7))));
+					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_267 = __this->___indexSplash;
+					SByteU5BU5DU5BU5D_t9042899DE0306D67CDDEDC06C44CEFAD76730699* L_268 = __this->___frameChar;
+					NullCheck(L_268);
+					int32_t L_269 = 3;
+					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_270 = (L_268)->GetAt(static_cast<il2cpp_array_size_t>(L_269));
+					NullCheck(L_270);
+					NullCheck(L_267);
+					(L_267)->SetAt(static_cast<il2cpp_array_size_t>(3), (int8_t)((int8_t)((int32_t)il2cpp_codegen_subtract(((int32_t)(((RuntimeArray*)L_270)->max_length)), 7))));
 					goto IL_05a5_2;
 				}
 				catch(Il2CppExceptionWrapper& e)
@@ -6597,40 +6612,41 @@ IL_0545_2:
 
 CATCH_05a2_2:
 				{
-					IL2CPP_POP_ACTIVE_EXCEPTION();
+					Exception_t* L_271 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+					IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 					goto IL_05a5_2;
 				}
 
 IL_05a5_2:
 				{
-					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_270 = __this->___indexSplash;
-					DataInputStream_t5BE6AD55145A3D280F94B2DC1EAE4EBCD8F2F9AE* L_271 = V_0;
-					NullCheck(L_271);
-					int8_t L_272;
-					L_272 = DataInputStream_readByte_m227ADF57CB0F46C874C22CE3DC09FA29078AA9EC(L_271, NULL);
-					NullCheck(L_270);
-					(L_270)->SetAt(static_cast<il2cpp_array_size_t>(0), (int8_t)L_272);
-					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_273 = __this->___indexSplash;
-					DataInputStream_t5BE6AD55145A3D280F94B2DC1EAE4EBCD8F2F9AE* L_274 = V_0;
-					NullCheck(L_274);
-					int8_t L_275;
-					L_275 = DataInputStream_readByte_m227ADF57CB0F46C874C22CE3DC09FA29078AA9EC(L_274, NULL);
+					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_272 = __this->___indexSplash;
+					DataInputStream_t5BE6AD55145A3D280F94B2DC1EAE4EBCD8F2F9AE* L_273 = V_0;
 					NullCheck(L_273);
-					(L_273)->SetAt(static_cast<il2cpp_array_size_t>(1), (int8_t)L_275);
-					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_276 = __this->___indexSplash;
-					DataInputStream_t5BE6AD55145A3D280F94B2DC1EAE4EBCD8F2F9AE* L_277 = V_0;
-					NullCheck(L_277);
-					int8_t L_278;
-					L_278 = DataInputStream_readByte_m227ADF57CB0F46C874C22CE3DC09FA29078AA9EC(L_277, NULL);
+					int8_t L_274;
+					L_274 = DataInputStream_readByte_m227ADF57CB0F46C874C22CE3DC09FA29078AA9EC(L_273, NULL);
+					NullCheck(L_272);
+					(L_272)->SetAt(static_cast<il2cpp_array_size_t>(0), (int8_t)L_274);
+					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_275 = __this->___indexSplash;
+					DataInputStream_t5BE6AD55145A3D280F94B2DC1EAE4EBCD8F2F9AE* L_276 = V_0;
 					NullCheck(L_276);
-					(L_276)->SetAt(static_cast<il2cpp_array_size_t>(2), (int8_t)L_278);
-					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_279 = __this->___indexSplash;
-					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_280 = __this->___indexSplash;
-					NullCheck(L_280);
-					int32_t L_281 = 2;
-					int8_t L_282 = (L_280)->GetAt(static_cast<il2cpp_array_size_t>(L_281));
+					int8_t L_277;
+					L_277 = DataInputStream_readByte_m227ADF57CB0F46C874C22CE3DC09FA29078AA9EC(L_276, NULL);
+					NullCheck(L_275);
+					(L_275)->SetAt(static_cast<il2cpp_array_size_t>(1), (int8_t)L_277);
+					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_278 = __this->___indexSplash;
+					DataInputStream_t5BE6AD55145A3D280F94B2DC1EAE4EBCD8F2F9AE* L_279 = V_0;
 					NullCheck(L_279);
-					(L_279)->SetAt(static_cast<il2cpp_array_size_t>(3), (int8_t)L_282);
+					int8_t L_280;
+					L_280 = DataInputStream_readByte_m227ADF57CB0F46C874C22CE3DC09FA29078AA9EC(L_279, NULL);
+					NullCheck(L_278);
+					(L_278)->SetAt(static_cast<il2cpp_array_size_t>(2), (int8_t)L_280);
+					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_281 = __this->___indexSplash;
+					SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_282 = __this->___indexSplash;
+					NullCheck(L_282);
+					int32_t L_283 = 2;
+					int8_t L_284 = (L_282)->GetAt(static_cast<il2cpp_array_size_t>(L_283));
+					NullCheck(L_281);
+					(L_281)->SetAt(static_cast<il2cpp_array_size_t>(3), (int8_t)L_284);
 					goto IL_05f1;
 				}
 			}
@@ -6646,7 +6662,8 @@ IL_05a5_2:
 
 CATCH_05e1_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_285 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_05f1;
 			}
 		}
@@ -6793,7 +6810,8 @@ IL_007d_1:
 
 CATCH_0089:
 	{
-		IL2CPP_POP_ACTIVE_EXCEPTION();
+		Exception_t* L_25 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_008c;
 	}
 
@@ -7232,7 +7250,8 @@ IL_014a_1:
 
 CATCH_0158:
 	{
-		IL2CPP_POP_ACTIVE_EXCEPTION();
+		Exception_t* L_77 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_015b;
 	}
 
@@ -7559,7 +7578,8 @@ IL_014a_1:
 
 CATCH_0158:
 	{
-		IL2CPP_POP_ACTIVE_EXCEPTION();
+		Exception_t* L_77 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_015b;
 	}
 
@@ -7898,7 +7918,8 @@ IL_0156_1:
 
 CATCH_0164:
 	{
-		IL2CPP_POP_ACTIVE_EXCEPTION();
+		Exception_t* L_77 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_0167;
 	}
 
@@ -8237,7 +8258,8 @@ IL_0156_1:
 
 CATCH_0164:
 	{
-		IL2CPP_POP_ACTIVE_EXCEPTION();
+		Exception_t* L_77 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_0167;
 	}
 
@@ -8522,7 +8544,8 @@ IL_017a_1:
 
 CATCH_017c:
 	{
-		IL2CPP_POP_ACTIVE_EXCEPTION();
+		Exception_t* L_38 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_017f;
 	}
 
@@ -14265,7 +14288,8 @@ IL_0056_1:
 
 CATCH_0068:
 	{
-		IL2CPP_POP_ACTIVE_EXCEPTION();
+		Exception_t* L_21 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_006b;
 	}
 
@@ -14348,7 +14372,8 @@ IL_0024_1:
 
 CATCH_0046:
 	{
-		IL2CPP_POP_ACTIVE_EXCEPTION();
+		Exception_t* L_12 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_0049;
 	}
 
@@ -14438,7 +14463,8 @@ IL_0024_1:
 
 CATCH_0057:
 	{
-		IL2CPP_POP_ACTIVE_EXCEPTION();
+		Exception_t* L_13 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_005a;
 	}
 
@@ -14580,7 +14606,8 @@ IL_008e_1:
 
 CATCH_0096:
 	{
-		IL2CPP_POP_ACTIVE_EXCEPTION();
+		Exception_t* L_32 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_0099;
 	}
 
@@ -14729,7 +14756,8 @@ IL_009a_1:
 
 CATCH_009c:
 	{
-		IL2CPP_POP_ACTIVE_EXCEPTION();
+		Exception_t* L_27 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_009f;
 	}
 
@@ -15551,15 +15579,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DCTK_onBetInput_mB165874772ED230A67F6A78
 
 CATCH_0025:
 	{
-		String_t* L_7 = ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral0B912D5CCB174E67F4392C99F75881C522DAD94C));
+		Exception_t* L_7 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		String_t* L_8 = ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral0B912D5CCB174E67F4392C99F75881C522DAD94C));
 		il2cpp_codegen_runtime_class_init_inline(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&mFont_tACAC801D855571BA75D16FF2511EB748DFEA9BE7_il2cpp_TypeInfo_var)));
-		mFont_tACAC801D855571BA75D16FF2511EB748DFEA9BE7* L_8 = ((mFont_tACAC801D855571BA75D16FF2511EB748DFEA9BE7_StaticFields*)il2cpp_codegen_static_fields_for(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&mFont_tACAC801D855571BA75D16FF2511EB748DFEA9BE7_il2cpp_TypeInfo_var))))->___tahoma_7_red;
+		mFont_tACAC801D855571BA75D16FF2511EB748DFEA9BE7* L_9 = ((mFont_tACAC801D855571BA75D16FF2511EB748DFEA9BE7_StaticFields*)il2cpp_codegen_static_fields_for(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&mFont_tACAC801D855571BA75D16FF2511EB748DFEA9BE7_il2cpp_TypeInfo_var))))->___tahoma_7_red;
 		il2cpp_codegen_runtime_class_init_inline(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&InfoMe_t3EC5B6678C6354BF1BF4C1AAFAE66BB988B428C9_il2cpp_TypeInfo_var)));
-		InfoMe_addInfo_m6DFFE4FB3B7907A44F333F20EDE9A3FDA8D9A9C2(L_7, ((int32_t)30), L_8, NULL);
+		InfoMe_addInfo_m6DFFE4FB3B7907A44F333F20EDE9A3FDA8D9A9C2(L_8, ((int32_t)30), L_9, NULL);
 		il2cpp_codegen_runtime_class_init_inline(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&DCTK_t55C04C37112F10B173BFA9262E27018DD04A2C7D_il2cpp_TypeInfo_var)));
-		((DCTK_t55C04C37112F10B173BFA9262E27018DD04A2C7D_StaticFields*)il2cpp_codegen_static_fields_for(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&DCTK_t55C04C37112F10B173BFA9262E27018DD04A2C7D_il2cpp_TypeInfo_var))))->___notice = L_7;
-		Il2CppCodeGenWriteBarrier((void**)(&((DCTK_t55C04C37112F10B173BFA9262E27018DD04A2C7D_StaticFields*)il2cpp_codegen_static_fields_for(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&DCTK_t55C04C37112F10B173BFA9262E27018DD04A2C7D_il2cpp_TypeInfo_var))))->___notice), (void*)L_7);
-		IL2CPP_POP_ACTIVE_EXCEPTION();
+		((DCTK_t55C04C37112F10B173BFA9262E27018DD04A2C7D_StaticFields*)il2cpp_codegen_static_fields_for(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&DCTK_t55C04C37112F10B173BFA9262E27018DD04A2C7D_il2cpp_TypeInfo_var))))->___notice = L_8;
+		Il2CppCodeGenWriteBarrier((void**)(&((DCTK_t55C04C37112F10B173BFA9262E27018DD04A2C7D_StaticFields*)il2cpp_codegen_static_fields_for(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&DCTK_t55C04C37112F10B173BFA9262E27018DD04A2C7D_il2cpp_TypeInfo_var))))->___notice), (void*)L_8);
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_003f;
 	}
 
@@ -18245,7 +18274,8 @@ IL_01d5_1:
 
 CATCH_01d7:
 	{
-		IL2CPP_POP_ACTIVE_EXCEPTION();
+		Exception_t* L_110 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_01da;
 	}
 
@@ -20159,7 +20189,8 @@ IL_02d3_1:
 
 CATCH_02e5:
 	{
-		IL2CPP_POP_ACTIVE_EXCEPTION();
+		Exception_t* L_97 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_02e8;
 	}
 
@@ -20569,15 +20600,16 @@ IL_019e_1:
 
 CATCH_01a8:
 	{
+		Exception_t* L_126 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
 		V_8 = (EffAtutoTemp_t947C75186F05D4B4A9A8326DB7DBC5D478B67B0A*)NULL;
-		IL2CPP_POP_ACTIVE_EXCEPTION();
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_01ae;
 	}
 
 IL_01ae:
 	{
-		EffAtutoTemp_t947C75186F05D4B4A9A8326DB7DBC5D478B67B0A* L_126 = V_8;
-		return L_126;
+		EffAtutoTemp_t947C75186F05D4B4A9A8326DB7DBC5D478B67B0A* L_127 = V_8;
+		return L_127;
 	}
 }
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EffectAuto_reciveImage_mA85CD4C7848252186313DFEDE56DCF241CFA46FE (int16_t ___0_id, SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* ___1_data, const RuntimeMethod* method) 
@@ -20828,7 +20860,8 @@ IL_00a5_1:
 
 CATCH_00b1:
 	{
-		IL2CPP_POP_ACTIVE_EXCEPTION();
+		Exception_t* L_33 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_00b4;
 	}
 
@@ -20969,7 +21002,8 @@ IL_0079_1:
 
 CATCH_0085:
 	{
-		IL2CPP_POP_ACTIVE_EXCEPTION();
+		Exception_t* L_25 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_0088;
 	}
 
@@ -23000,7 +23034,8 @@ IL_01eb_1:
 
 CATCH_01ed:
 	{
-		IL2CPP_POP_ACTIVE_EXCEPTION();
+		Exception_t* L_39 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_01f0;
 	}
 
@@ -23074,7 +23109,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCanvas_doResetToLoginScr_m17D345B99C
 
 CATCH_0074:
 	{
-		IL2CPP_POP_ACTIVE_EXCEPTION();
+		Exception_t* L_6 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_0077;
 	}
 
@@ -25076,345 +25112,346 @@ IL_02ea_2:
 
 CATCH_02ec_1:
 		{
-			IL2CPP_POP_ACTIVE_EXCEPTION();
+			Exception_t* L_95 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+			IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 			goto IL_02ef_1;
 		}
 
 IL_02ef_1:
 		{
 			il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-			ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_95 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
-			int32_t L_96 = V_5;
-			NullCheck(L_95);
-			int32_t L_97 = L_96;
-			Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_98 = (L_95)->GetAt(static_cast<il2cpp_array_size_t>(L_97));
-			if (!L_98)
+			ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_96 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
+			int32_t L_97 = V_5;
+			NullCheck(L_96);
+			int32_t L_98 = L_97;
+			Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_99 = (L_96)->GetAt(static_cast<il2cpp_array_size_t>(L_98));
+			if (!L_99)
 			{
 				goto IL_030e_1;
 			}
 		}
 		{
 			il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-			Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_99 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBGWidth;
-			int32_t L_100 = V_5;
-			ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_101 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
-			int32_t L_102 = V_5;
-			NullCheck(L_101);
-			int32_t L_103 = L_102;
-			Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_104 = (L_101)->GetAt(static_cast<il2cpp_array_size_t>(L_103));
+			Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_100 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBGWidth;
+			int32_t L_101 = V_5;
+			ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_102 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
+			int32_t L_103 = V_5;
+			NullCheck(L_102);
+			int32_t L_104 = L_103;
+			Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_105 = (L_102)->GetAt(static_cast<il2cpp_array_size_t>(L_104));
 			il2cpp_codegen_runtime_class_init_inline(mGraphics_t1DA407CAFB073F74C5A08C04CEE397C0913A9BBE_il2cpp_TypeInfo_var);
-			int32_t L_105;
-			L_105 = mGraphics_getImageWidth_mA3B8B13BC6B4D4AB97574EE27D4D8BC17C232691(L_104, NULL);
-			NullCheck(L_99);
-			(L_99)->SetAt(static_cast<il2cpp_array_size_t>(L_100), (int32_t)L_105);
+			int32_t L_106;
+			L_106 = mGraphics_getImageWidth_mA3B8B13BC6B4D4AB97574EE27D4D8BC17C232691(L_105, NULL);
+			NullCheck(L_100);
+			(L_100)->SetAt(static_cast<il2cpp_array_size_t>(L_101), (int32_t)L_106);
 		}
 
 IL_030e_1:
 		{
-			int32_t L_106 = V_5;
-			V_5 = ((int32_t)il2cpp_codegen_add(L_106, 1));
+			int32_t L_107 = V_5;
+			V_5 = ((int32_t)il2cpp_codegen_add(L_107, 1));
 		}
 
 IL_0314_1:
 		{
-			int32_t L_107 = V_5;
-			if ((((int32_t)L_107) < ((int32_t)4)))
+			int32_t L_108 = V_5;
+			if ((((int32_t)L_108) < ((int32_t)4)))
 			{
 				goto IL_029e_1;
 			}
 		}
 		{
 			il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-			int32_t L_108 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___typeBg;
-			if ((!(((uint32_t)L_108) == ((uint32_t)((int32_t)10)))))
+			int32_t L_109 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___typeBg;
+			if ((!(((uint32_t)L_109) == ((uint32_t)((int32_t)10)))))
 			{
 				goto IL_0394_1;
 			}
 		}
 		{
 			il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-			ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_109 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
-			NullCheck(L_109);
-			int32_t L_110 = 1;
-			Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_111 = (L_109)->GetAt(static_cast<il2cpp_array_size_t>(L_110));
-			NullCheck(L_111);
-			L_111->___texture = (Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4*)NULL;
-			Il2CppCodeGenWriteBarrier((void**)(&L_111->___texture), (void*)(Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4*)NULL);
-			ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_112 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
+			ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_110 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
+			NullCheck(L_110);
+			int32_t L_111 = 1;
+			Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_112 = (L_110)->GetAt(static_cast<il2cpp_array_size_t>(L_111));
 			NullCheck(L_112);
-			int32_t L_113 = 2;
-			Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_114 = (L_112)->GetAt(static_cast<il2cpp_array_size_t>(L_113));
-			NullCheck(L_114);
-			L_114->___texture = (Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4*)NULL;
-			Il2CppCodeGenWriteBarrier((void**)(&L_114->___texture), (void*)(Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4*)NULL);
-			ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_115 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
+			L_112->___texture = (Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4*)NULL;
+			Il2CppCodeGenWriteBarrier((void**)(&L_112->___texture), (void*)(Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4*)NULL);
+			ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_113 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
+			NullCheck(L_113);
+			int32_t L_114 = 2;
+			Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_115 = (L_113)->GetAt(static_cast<il2cpp_array_size_t>(L_114));
 			NullCheck(L_115);
-			ArrayElementTypeCheck (L_115, NULL);
-			(L_115)->SetAt(static_cast<il2cpp_array_size_t>(1), (Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908*)NULL);
+			L_115->___texture = (Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4*)NULL;
+			Il2CppCodeGenWriteBarrier((void**)(&L_115->___texture), (void*)(Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4*)NULL);
 			ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_116 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
 			NullCheck(L_116);
 			ArrayElementTypeCheck (L_116, NULL);
-			(L_116)->SetAt(static_cast<il2cpp_array_size_t>(2), (Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908*)NULL);
+			(L_116)->SetAt(static_cast<il2cpp_array_size_t>(1), (Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908*)NULL);
 			ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_117 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
-			Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_118;
-			L_118 = GameCanvas_loadImage_m5FB0B2DAEA4E5B20BF9A4650966DB92570DD1AF0(_stringLiteral0863105314CDA5E7772CF9FAFE270EFABD3D5372, NULL);
 			NullCheck(L_117);
-			ArrayElementTypeCheck (L_117, L_118);
-			(L_117)->SetAt(static_cast<il2cpp_array_size_t>(1), (Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908*)L_118);
-			ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_119 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
-			Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_120;
-			L_120 = GameCanvas_loadImage_m5FB0B2DAEA4E5B20BF9A4650966DB92570DD1AF0(_stringLiteral0863105314CDA5E7772CF9FAFE270EFABD3D5372, NULL);
-			NullCheck(L_119);
-			ArrayElementTypeCheck (L_119, L_120);
-			(L_119)->SetAt(static_cast<il2cpp_array_size_t>(2), (Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908*)L_120);
-			Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_121 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBGWidth;
-			ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_122 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
-			NullCheck(L_122);
-			int32_t L_123 = 1;
-			Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_124 = (L_122)->GetAt(static_cast<il2cpp_array_size_t>(L_123));
+			ArrayElementTypeCheck (L_117, NULL);
+			(L_117)->SetAt(static_cast<il2cpp_array_size_t>(2), (Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908*)NULL);
+			ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_118 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
+			Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_119;
+			L_119 = GameCanvas_loadImage_m5FB0B2DAEA4E5B20BF9A4650966DB92570DD1AF0(_stringLiteral0863105314CDA5E7772CF9FAFE270EFABD3D5372, NULL);
+			NullCheck(L_118);
+			ArrayElementTypeCheck (L_118, L_119);
+			(L_118)->SetAt(static_cast<il2cpp_array_size_t>(1), (Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908*)L_119);
+			ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_120 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
+			Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_121;
+			L_121 = GameCanvas_loadImage_m5FB0B2DAEA4E5B20BF9A4650966DB92570DD1AF0(_stringLiteral0863105314CDA5E7772CF9FAFE270EFABD3D5372, NULL);
+			NullCheck(L_120);
+			ArrayElementTypeCheck (L_120, L_121);
+			(L_120)->SetAt(static_cast<il2cpp_array_size_t>(2), (Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908*)L_121);
+			Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_122 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBGWidth;
+			ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_123 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
+			NullCheck(L_123);
+			int32_t L_124 = 1;
+			Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_125 = (L_123)->GetAt(static_cast<il2cpp_array_size_t>(L_124));
 			il2cpp_codegen_runtime_class_init_inline(mGraphics_t1DA407CAFB073F74C5A08C04CEE397C0913A9BBE_il2cpp_TypeInfo_var);
-			int32_t L_125;
-			L_125 = mGraphics_getImageWidth_mA3B8B13BC6B4D4AB97574EE27D4D8BC17C232691(L_124, NULL);
-			NullCheck(L_121);
-			(L_121)->SetAt(static_cast<il2cpp_array_size_t>(1), (int32_t)L_125);
-			Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_126 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBGWidth;
-			ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_127 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
+			int32_t L_126;
+			L_126 = mGraphics_getImageWidth_mA3B8B13BC6B4D4AB97574EE27D4D8BC17C232691(L_125, NULL);
+			NullCheck(L_122);
+			(L_122)->SetAt(static_cast<il2cpp_array_size_t>(1), (int32_t)L_126);
+			Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_127 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBGWidth;
+			ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_128 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
+			NullCheck(L_128);
+			int32_t L_129 = 2;
+			Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_130 = (L_128)->GetAt(static_cast<il2cpp_array_size_t>(L_129));
+			int32_t L_131;
+			L_131 = mGraphics_getImageWidth_mA3B8B13BC6B4D4AB97574EE27D4D8BC17C232691(L_130, NULL);
 			NullCheck(L_127);
-			int32_t L_128 = 2;
-			Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_129 = (L_127)->GetAt(static_cast<il2cpp_array_size_t>(L_128));
-			int32_t L_130;
-			L_130 = mGraphics_getImageWidth_mA3B8B13BC6B4D4AB97574EE27D4D8BC17C232691(L_129, NULL);
-			NullCheck(L_126);
-			(L_126)->SetAt(static_cast<il2cpp_array_size_t>(2), (int32_t)L_130);
+			(L_127)->SetAt(static_cast<il2cpp_array_size_t>(2), (int32_t)L_131);
 		}
 
 IL_0394_1:
 		{
 			il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-			int32_t L_131 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___typeBg;
-			if ((!(((uint32_t)L_131) == ((uint32_t)((int32_t)12)))))
+			int32_t L_132 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___typeBg;
+			if ((!(((uint32_t)L_132) == ((uint32_t)((int32_t)12)))))
 			{
 				goto IL_03d6_1;
 			}
 		}
 		{
 			il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-			ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_132 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
-			NullCheck(L_132);
-			int32_t L_133 = 3;
-			Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_134 = (L_132)->GetAt(static_cast<il2cpp_array_size_t>(L_133));
-			NullCheck(L_134);
-			L_134->___texture = (Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4*)NULL;
-			Il2CppCodeGenWriteBarrier((void**)(&L_134->___texture), (void*)(Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4*)NULL);
-			ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_135 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
+			ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_133 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
+			NullCheck(L_133);
+			int32_t L_134 = 3;
+			Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_135 = (L_133)->GetAt(static_cast<il2cpp_array_size_t>(L_134));
 			NullCheck(L_135);
-			ArrayElementTypeCheck (L_135, NULL);
-			(L_135)->SetAt(static_cast<il2cpp_array_size_t>(3), (Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908*)NULL);
+			L_135->___texture = (Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4*)NULL;
+			Il2CppCodeGenWriteBarrier((void**)(&L_135->___texture), (void*)(Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4*)NULL);
 			ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_136 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
-			Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_137;
-			L_137 = GameCanvas_loadImage_m5FB0B2DAEA4E5B20BF9A4650966DB92570DD1AF0(_stringLiteral80B0A5A74ADBEDFD39F36EF05D7DEE7CC3349B89, NULL);
 			NullCheck(L_136);
-			ArrayElementTypeCheck (L_136, L_137);
-			(L_136)->SetAt(static_cast<il2cpp_array_size_t>(3), (Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908*)L_137);
-			Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_138 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBGWidth;
-			ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_139 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
-			NullCheck(L_139);
-			int32_t L_140 = 3;
-			Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_141 = (L_139)->GetAt(static_cast<il2cpp_array_size_t>(L_140));
+			ArrayElementTypeCheck (L_136, NULL);
+			(L_136)->SetAt(static_cast<il2cpp_array_size_t>(3), (Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908*)NULL);
+			ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_137 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
+			Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_138;
+			L_138 = GameCanvas_loadImage_m5FB0B2DAEA4E5B20BF9A4650966DB92570DD1AF0(_stringLiteral80B0A5A74ADBEDFD39F36EF05D7DEE7CC3349B89, NULL);
+			NullCheck(L_137);
+			ArrayElementTypeCheck (L_137, L_138);
+			(L_137)->SetAt(static_cast<il2cpp_array_size_t>(3), (Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908*)L_138);
+			Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_139 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBGWidth;
+			ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_140 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
+			NullCheck(L_140);
+			int32_t L_141 = 3;
+			Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_142 = (L_140)->GetAt(static_cast<il2cpp_array_size_t>(L_141));
 			il2cpp_codegen_runtime_class_init_inline(mGraphics_t1DA407CAFB073F74C5A08C04CEE397C0913A9BBE_il2cpp_TypeInfo_var);
-			int32_t L_142;
-			L_142 = mGraphics_getImageWidth_mA3B8B13BC6B4D4AB97574EE27D4D8BC17C232691(L_141, NULL);
-			NullCheck(L_138);
-			(L_138)->SetAt(static_cast<il2cpp_array_size_t>(3), (int32_t)L_142);
+			int32_t L_143;
+			L_143 = mGraphics_getImageWidth_mA3B8B13BC6B4D4AB97574EE27D4D8BC17C232691(L_142, NULL);
+			NullCheck(L_139);
+			(L_139)->SetAt(static_cast<il2cpp_array_size_t>(3), (int32_t)L_143);
 		}
 
 IL_03d6_1:
 		{
 			il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-			int32_t L_143 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___typeBg;
-			if ((!(((uint32_t)L_143) == ((uint32_t)((int32_t)14)))))
+			int32_t L_144 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___typeBg;
+			if ((!(((uint32_t)L_144) == ((uint32_t)((int32_t)14)))))
 			{
 				goto IL_0447_1;
 			}
 		}
 		{
 			il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-			bool L_144 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___isTouch;
-			if (!L_144)
+			bool L_145 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___isTouch;
+			if (!L_145)
 			{
 				goto IL_0416_1;
 			}
 		}
 		{
 			il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-			int32_t L_145 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___h;
-			ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_146 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
-			NullCheck(L_146);
-			int32_t L_147 = 0;
-			Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_148 = (L_146)->GetAt(static_cast<il2cpp_array_size_t>(L_147));
+			int32_t L_146 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___h;
+			ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_147 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
+			NullCheck(L_147);
+			int32_t L_148 = 0;
+			Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_149 = (L_147)->GetAt(static_cast<il2cpp_array_size_t>(L_148));
 			il2cpp_codegen_runtime_class_init_inline(mGraphics_t1DA407CAFB073F74C5A08C04CEE397C0913A9BBE_il2cpp_TypeInfo_var);
-			int32_t L_149;
-			L_149 = mGraphics_getImageHeight_mED3A11F0A5DD9EF3C75007686780CB5B78669773(L_148, NULL);
-			((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___bgLayer0y = ((int32_t)il2cpp_codegen_subtract(L_145, L_149));
-			int32_t L_150 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___bgLayer0y;
-			ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_151 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
-			NullCheck(L_151);
-			int32_t L_152 = 1;
-			Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_153 = (L_151)->GetAt(static_cast<il2cpp_array_size_t>(L_152));
-			int32_t L_154;
-			L_154 = mGraphics_getImageHeight_mED3A11F0A5DD9EF3C75007686780CB5B78669773(L_153, NULL);
-			((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___bgLayer1y = ((int32_t)il2cpp_codegen_subtract(L_150, L_154));
+			int32_t L_150;
+			L_150 = mGraphics_getImageHeight_mED3A11F0A5DD9EF3C75007686780CB5B78669773(L_149, NULL);
+			((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___bgLayer0y = ((int32_t)il2cpp_codegen_subtract(L_146, L_150));
+			int32_t L_151 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___bgLayer0y;
+			ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_152 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
+			NullCheck(L_152);
+			int32_t L_153 = 1;
+			Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_154 = (L_152)->GetAt(static_cast<il2cpp_array_size_t>(L_153));
+			int32_t L_155;
+			L_155 = mGraphics_getImageHeight_mED3A11F0A5DD9EF3C75007686780CB5B78669773(L_154, NULL);
+			((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___bgLayer1y = ((int32_t)il2cpp_codegen_subtract(L_151, L_155));
 			goto IL_0447_1;
 		}
 
 IL_0416_1:
 		{
 			il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-			int32_t L_155 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___h;
-			ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_156 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
-			NullCheck(L_156);
-			int32_t L_157 = 0;
-			Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_158 = (L_156)->GetAt(static_cast<il2cpp_array_size_t>(L_157));
+			int32_t L_156 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___h;
+			ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_157 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
+			NullCheck(L_157);
+			int32_t L_158 = 0;
+			Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_159 = (L_157)->GetAt(static_cast<il2cpp_array_size_t>(L_158));
 			il2cpp_codegen_runtime_class_init_inline(mGraphics_t1DA407CAFB073F74C5A08C04CEE397C0913A9BBE_il2cpp_TypeInfo_var);
-			int32_t L_159;
-			L_159 = mGraphics_getImageHeight_mED3A11F0A5DD9EF3C75007686780CB5B78669773(L_158, NULL);
-			((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___bgLayer0y = ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_subtract(L_155, L_159)), ((int32_t)45)));
-			int32_t L_160 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___bgLayer0y;
-			ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_161 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
-			NullCheck(L_161);
-			int32_t L_162 = 1;
-			Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_163 = (L_161)->GetAt(static_cast<il2cpp_array_size_t>(L_162));
-			int32_t L_164;
-			L_164 = mGraphics_getImageHeight_mED3A11F0A5DD9EF3C75007686780CB5B78669773(L_163, NULL);
-			((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___bgLayer1y = ((int32_t)il2cpp_codegen_subtract(L_160, L_164));
+			int32_t L_160;
+			L_160 = mGraphics_getImageHeight_mED3A11F0A5DD9EF3C75007686780CB5B78669773(L_159, NULL);
+			((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___bgLayer0y = ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_subtract(L_156, L_160)), ((int32_t)45)));
+			int32_t L_161 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___bgLayer0y;
+			ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_162 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
+			NullCheck(L_162);
+			int32_t L_163 = 1;
+			Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_164 = (L_162)->GetAt(static_cast<il2cpp_array_size_t>(L_163));
+			int32_t L_165;
+			L_165 = mGraphics_getImageHeight_mED3A11F0A5DD9EF3C75007686780CB5B78669773(L_164, NULL);
+			((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___bgLayer1y = ((int32_t)il2cpp_codegen_subtract(L_161, L_165));
 		}
 
 IL_0447_1:
 		{
 			il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-			int32_t L_165 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___typeBg;
-			if ((!(((uint32_t)L_165) == ((uint32_t)((int32_t)15)))))
+			int32_t L_166 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___typeBg;
+			if ((!(((uint32_t)L_166) == ((uint32_t)((int32_t)15)))))
 			{
 				goto IL_0488_1;
 			}
 		}
 		{
 			il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-			bool L_166 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___isTouch;
-			if (!L_166)
+			bool L_167 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___isTouch;
+			if (!L_167)
 			{
 				goto IL_0488_1;
 			}
 		}
 		{
 			il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-			int32_t L_167 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___h;
-			ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_168 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
-			NullCheck(L_168);
-			int32_t L_169 = 0;
-			Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_170 = (L_168)->GetAt(static_cast<il2cpp_array_size_t>(L_169));
+			int32_t L_168 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___h;
+			ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_169 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
+			NullCheck(L_169);
+			int32_t L_170 = 0;
+			Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_171 = (L_169)->GetAt(static_cast<il2cpp_array_size_t>(L_170));
 			il2cpp_codegen_runtime_class_init_inline(mGraphics_t1DA407CAFB073F74C5A08C04CEE397C0913A9BBE_il2cpp_TypeInfo_var);
-			int32_t L_171;
-			L_171 = mGraphics_getImageHeight_mED3A11F0A5DD9EF3C75007686780CB5B78669773(L_170, NULL);
-			((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___bgLayer0y = ((int32_t)il2cpp_codegen_subtract(L_167, L_171));
-			int32_t L_172 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___bgLayer0y;
-			ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_173 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
-			NullCheck(L_173);
-			int32_t L_174 = 1;
-			Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_175 = (L_173)->GetAt(static_cast<il2cpp_array_size_t>(L_174));
-			int32_t L_176;
-			L_176 = mGraphics_getImageHeight_mED3A11F0A5DD9EF3C75007686780CB5B78669773(L_175, NULL);
-			((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___bgLayer1y = ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_subtract(L_172, L_176)), ((int32_t)100)));
+			int32_t L_172;
+			L_172 = mGraphics_getImageHeight_mED3A11F0A5DD9EF3C75007686780CB5B78669773(L_171, NULL);
+			((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___bgLayer0y = ((int32_t)il2cpp_codegen_subtract(L_168, L_172));
+			int32_t L_173 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___bgLayer0y;
+			ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_174 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
+			NullCheck(L_174);
+			int32_t L_175 = 1;
+			Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_176 = (L_174)->GetAt(static_cast<il2cpp_array_size_t>(L_175));
+			int32_t L_177;
+			L_177 = mGraphics_getImageHeight_mED3A11F0A5DD9EF3C75007686780CB5B78669773(L_176, NULL);
+			((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___bgLayer1y = ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_subtract(L_173, L_177)), ((int32_t)100)));
 		}
 
 IL_0488_1:
 		{
 			il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-			int32_t L_177 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___typeBg;
-			if ((!(((uint32_t)L_177) == ((uint32_t)((int32_t)16)))))
+			int32_t L_178 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___typeBg;
+			if ((!(((uint32_t)L_178) == ((uint32_t)((int32_t)16)))))
 			{
 				goto IL_04ff_1;
 			}
 		}
 		{
 			il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-			bool L_178 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___isTouch;
-			if (!L_178)
+			bool L_179 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___isTouch;
+			if (!L_179)
 			{
 				goto IL_04cb_1;
 			}
 		}
 		{
 			il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-			int32_t L_179 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___h;
-			ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_180 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
-			NullCheck(L_180);
-			int32_t L_181 = 0;
-			Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_182 = (L_180)->GetAt(static_cast<il2cpp_array_size_t>(L_181));
+			int32_t L_180 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___h;
+			ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_181 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
+			NullCheck(L_181);
+			int32_t L_182 = 0;
+			Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_183 = (L_181)->GetAt(static_cast<il2cpp_array_size_t>(L_182));
 			il2cpp_codegen_runtime_class_init_inline(mGraphics_t1DA407CAFB073F74C5A08C04CEE397C0913A9BBE_il2cpp_TypeInfo_var);
-			int32_t L_183;
-			L_183 = mGraphics_getImageHeight_mED3A11F0A5DD9EF3C75007686780CB5B78669773(L_182, NULL);
-			((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___bgLayer0y = ((int32_t)il2cpp_codegen_subtract(L_179, L_183));
-			int32_t L_184 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___bgLayer0y;
-			ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_185 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
-			NullCheck(L_185);
-			int32_t L_186 = 1;
-			Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_187 = (L_185)->GetAt(static_cast<il2cpp_array_size_t>(L_186));
-			int32_t L_188;
-			L_188 = mGraphics_getImageHeight_mED3A11F0A5DD9EF3C75007686780CB5B78669773(L_187, NULL);
-			((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___bgLayer1y = ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_subtract(L_184, L_188)), ((int32_t)100)));
+			int32_t L_184;
+			L_184 = mGraphics_getImageHeight_mED3A11F0A5DD9EF3C75007686780CB5B78669773(L_183, NULL);
+			((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___bgLayer0y = ((int32_t)il2cpp_codegen_subtract(L_180, L_184));
+			int32_t L_185 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___bgLayer0y;
+			ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_186 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
+			NullCheck(L_186);
+			int32_t L_187 = 1;
+			Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_188 = (L_186)->GetAt(static_cast<il2cpp_array_size_t>(L_187));
+			int32_t L_189;
+			L_189 = mGraphics_getImageHeight_mED3A11F0A5DD9EF3C75007686780CB5B78669773(L_188, NULL);
+			((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___bgLayer1y = ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_subtract(L_185, L_189)), ((int32_t)100)));
 			goto IL_04ff_1;
 		}
 
 IL_04cb_1:
 		{
 			il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-			int32_t L_189 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___h;
-			ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_190 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
-			NullCheck(L_190);
-			int32_t L_191 = 0;
-			Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_192 = (L_190)->GetAt(static_cast<il2cpp_array_size_t>(L_191));
+			int32_t L_190 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___h;
+			ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_191 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
+			NullCheck(L_191);
+			int32_t L_192 = 0;
+			Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_193 = (L_191)->GetAt(static_cast<il2cpp_array_size_t>(L_192));
 			il2cpp_codegen_runtime_class_init_inline(mGraphics_t1DA407CAFB073F74C5A08C04CEE397C0913A9BBE_il2cpp_TypeInfo_var);
-			int32_t L_193;
-			L_193 = mGraphics_getImageHeight_mED3A11F0A5DD9EF3C75007686780CB5B78669773(L_192, NULL);
-			((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___bgLayer0y = ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_subtract(L_189, L_193)), ((int32_t)40)));
-			int32_t L_194 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___bgLayer0y;
-			ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_195 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
-			NullCheck(L_195);
-			int32_t L_196 = 1;
-			Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_197 = (L_195)->GetAt(static_cast<il2cpp_array_size_t>(L_196));
-			int32_t L_198;
-			L_198 = mGraphics_getImageHeight_mED3A11F0A5DD9EF3C75007686780CB5B78669773(L_197, NULL);
-			((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___bgLayer1y = ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_subtract(L_194, L_198)), ((int32_t)100)));
+			int32_t L_194;
+			L_194 = mGraphics_getImageHeight_mED3A11F0A5DD9EF3C75007686780CB5B78669773(L_193, NULL);
+			((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___bgLayer0y = ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_subtract(L_190, L_194)), ((int32_t)40)));
+			int32_t L_195 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___bgLayer0y;
+			ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_196 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
+			NullCheck(L_196);
+			int32_t L_197 = 1;
+			Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_198 = (L_196)->GetAt(static_cast<il2cpp_array_size_t>(L_197));
+			int32_t L_199;
+			L_199 = mGraphics_getImageHeight_mED3A11F0A5DD9EF3C75007686780CB5B78669773(L_198, NULL);
+			((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___bgLayer1y = ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_subtract(L_195, L_199)), ((int32_t)100)));
 		}
 
 IL_04ff_1:
 		{
 			il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-			int32_t L_199 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___typeBg;
-			if ((((int32_t)L_199) < ((int32_t)0)))
-			{
-				goto IL_052f_1;
-			}
-		}
-		{
-			il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
 			int32_t L_200 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___typeBg;
-			if ((((int32_t)L_200) > ((int32_t)1)))
+			if ((((int32_t)L_200) < ((int32_t)0)))
 			{
 				goto IL_052f_1;
 			}
 		}
 		{
 			il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-			Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_201;
-			L_201 = GameCanvas_loadImage_m5FB0B2DAEA4E5B20BF9A4650966DB92570DD1AF0(_stringLiteral14D84251F7C22DF9A2F7A3BBF83C66656980F967, NULL);
-			((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgCloud = L_201;
-			Il2CppCodeGenWriteBarrier((void**)(&((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgCloud), (void*)L_201);
+			int32_t L_201 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___typeBg;
+			if ((((int32_t)L_201) > ((int32_t)1)))
+			{
+				goto IL_052f_1;
+			}
+		}
+		{
+			il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
 			Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_202;
-			L_202 = GameCanvas_loadImage_m5FB0B2DAEA4E5B20BF9A4650966DB92570DD1AF0(_stringLiteralAC800136E03F35755FDF1520E47AEFDE659674C1, NULL);
-			((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgSun = L_202;
-			Il2CppCodeGenWriteBarrier((void**)(&((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgSun), (void*)L_202);
+			L_202 = GameCanvas_loadImage_m5FB0B2DAEA4E5B20BF9A4650966DB92570DD1AF0(_stringLiteral14D84251F7C22DF9A2F7A3BBF83C66656980F967, NULL);
+			((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgCloud = L_202;
+			Il2CppCodeGenWriteBarrier((void**)(&((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgCloud), (void*)L_202);
+			Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_203;
+			L_203 = GameCanvas_loadImage_m5FB0B2DAEA4E5B20BF9A4650966DB92570DD1AF0(_stringLiteralAC800136E03F35755FDF1520E47AEFDE659674C1, NULL);
+			((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgSun = L_203;
+			Il2CppCodeGenWriteBarrier((void**)(&((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgSun), (void*)L_203);
 			goto IL_053b_1;
 		}
 
@@ -25430,37 +25467,29 @@ IL_052f_1:
 IL_053b_1:
 		{
 			il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-			int32_t L_203 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___typeBg;
-			if ((!(((uint32_t)L_203) == ((uint32_t)2))))
+			int32_t L_204 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___typeBg;
+			if ((!(((uint32_t)L_204) == ((uint32_t)2))))
 			{
 				goto IL_0561_1;
 			}
 		}
 		{
 			il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-			Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_204;
-			L_204 = GameCanvas_loadImage_m5FB0B2DAEA4E5B20BF9A4650966DB92570DD1AF0(_stringLiteral5DB3E9848AA54D36FA8BBC84F5122E56CEDD05A0, NULL);
-			((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgCloud = L_204;
-			Il2CppCodeGenWriteBarrier((void**)(&((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgCloud), (void*)L_204);
 			Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_205;
-			L_205 = GameCanvas_loadImage_m5FB0B2DAEA4E5B20BF9A4650966DB92570DD1AF0(_stringLiteral95083D9FB63273CFD0FD1F8198692B665D7837D7, NULL);
-			((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgSun = L_205;
-			Il2CppCodeGenWriteBarrier((void**)(&((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgSun), (void*)L_205);
+			L_205 = GameCanvas_loadImage_m5FB0B2DAEA4E5B20BF9A4650966DB92570DD1AF0(_stringLiteral5DB3E9848AA54D36FA8BBC84F5122E56CEDD05A0, NULL);
+			((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgCloud = L_205;
+			Il2CppCodeGenWriteBarrier((void**)(&((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgCloud), (void*)L_205);
+			Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_206;
+			L_206 = GameCanvas_loadImage_m5FB0B2DAEA4E5B20BF9A4650966DB92570DD1AF0(_stringLiteral95083D9FB63273CFD0FD1F8198692B665D7837D7, NULL);
+			((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgSun = L_206;
+			Il2CppCodeGenWriteBarrier((void**)(&((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgSun), (void*)L_206);
 		}
 
 IL_0561_1:
 		{
 			il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-			int32_t L_206 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___typeBg;
-			if ((((int32_t)L_206) == ((int32_t)7)))
-			{
-				goto IL_057b_1;
-			}
-		}
-		{
-			il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
 			int32_t L_207 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___typeBg;
-			if ((((int32_t)L_207) == ((int32_t)((int32_t)11))))
+			if ((((int32_t)L_207) == ((int32_t)7)))
 			{
 				goto IL_057b_1;
 			}
@@ -25468,7 +25497,15 @@ IL_0561_1:
 		{
 			il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
 			int32_t L_208 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___typeBg;
-			if ((!(((uint32_t)L_208) == ((uint32_t)((int32_t)12)))))
+			if ((((int32_t)L_208) == ((int32_t)((int32_t)11))))
+			{
+				goto IL_057b_1;
+			}
+		}
+		{
+			il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
+			int32_t L_209 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___typeBg;
+			if ((!(((uint32_t)L_209) == ((uint32_t)((int32_t)12)))))
 			{
 				goto IL_059b_1;
 			}
@@ -25477,8 +25514,8 @@ IL_0561_1:
 IL_057b_1:
 		{
 			il2cpp_codegen_runtime_class_init_inline(TileMap_t9A76417946CFF983D7937D363B2C18AEF41CB199_il2cpp_TypeInfo_var);
-			int16_t L_209 = ((TileMap_t9A76417946CFF983D7937D363B2C18AEF41CB199_StaticFields*)il2cpp_codegen_static_fields_for(TileMap_t9A76417946CFF983D7937D363B2C18AEF41CB199_il2cpp_TypeInfo_var))->___mapID;
-			if ((!(((uint32_t)L_209) == ((uint32_t)((int32_t)20)))))
+			int16_t L_210 = ((TileMap_t9A76417946CFF983D7937D363B2C18AEF41CB199_StaticFields*)il2cpp_codegen_static_fields_for(TileMap_t9A76417946CFF983D7937D363B2C18AEF41CB199_il2cpp_TypeInfo_var))->___mapID;
+			if ((!(((uint32_t)L_210) == ((uint32_t)((int32_t)20)))))
 			{
 				goto IL_058c_1;
 			}
@@ -25493,23 +25530,23 @@ IL_057b_1:
 IL_058c_1:
 		{
 			il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-			Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_210;
-			L_210 = GameCanvas_loadImage_m5FB0B2DAEA4E5B20BF9A4650966DB92570DD1AF0(_stringLiteral14D84251F7C22DF9A2F7A3BBF83C66656980F967, NULL);
-			((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgCloud = L_210;
-			Il2CppCodeGenWriteBarrier((void**)(&((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgCloud), (void*)L_210);
+			Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_211;
+			L_211 = GameCanvas_loadImage_m5FB0B2DAEA4E5B20BF9A4650966DB92570DD1AF0(_stringLiteral14D84251F7C22DF9A2F7A3BBF83C66656980F967, NULL);
+			((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgCloud = L_211;
+			Il2CppCodeGenWriteBarrier((void**)(&((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgCloud), (void*)L_211);
 		}
 
 IL_059b_1:
 		{
-			int32_t L_211 = ___0_typeBG;
-			if ((((int32_t)L_211) == ((int32_t)((int32_t)13))))
+			int32_t L_212 = ___0_typeBG;
+			if ((((int32_t)L_212) == ((int32_t)((int32_t)13))))
 			{
 				goto IL_05a5_1;
 			}
 		}
 		{
-			int32_t L_212 = ___0_typeBG;
-			if ((!(((uint32_t)L_212) == ((uint32_t)((int32_t)15)))))
+			int32_t L_213 = ___0_typeBG;
+			if ((!(((uint32_t)L_213) == ((uint32_t)((int32_t)15)))))
 			{
 				goto IL_05b4_1;
 			}
@@ -25518,43 +25555,43 @@ IL_059b_1:
 IL_05a5_1:
 		{
 			il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-			Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_213;
-			L_213 = GameCanvas_loadImage_m5FB0B2DAEA4E5B20BF9A4650966DB92570DD1AF0(_stringLiteralFB730C2A69B33A3E2BB991461FA9477D50AC7E66, NULL);
-			((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgCloud = L_213;
-			Il2CppCodeGenWriteBarrier((void**)(&((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgCloud), (void*)L_213);
+			Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_214;
+			L_214 = GameCanvas_loadImage_m5FB0B2DAEA4E5B20BF9A4650966DB92570DD1AF0(_stringLiteralFB730C2A69B33A3E2BB991461FA9477D50AC7E66, NULL);
+			((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgCloud = L_214;
+			Il2CppCodeGenWriteBarrier((void**)(&((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgCloud), (void*)L_214);
 		}
 
 IL_05b4_1:
 		{
 			il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-			int32_t L_214 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___typeBg;
-			if ((!(((uint32_t)L_214) == ((uint32_t)((int32_t)12)))))
+			int32_t L_215 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___typeBg;
+			if ((!(((uint32_t)L_215) == ((uint32_t)((int32_t)12)))))
 			{
 				goto IL_0608_1;
 			}
 		}
 		{
 			il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-			Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_215;
-			L_215 = GameCanvas_loadImage_m5FB0B2DAEA4E5B20BF9A4650966DB92570DD1AF0(_stringLiteral1E806AF6B86B38BF12320EC3582EF5C416DC1922, NULL);
-			((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgCloud1 = L_215;
-			Il2CppCodeGenWriteBarrier((void**)(&((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgCloud1), (void*)L_215);
 			Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_216;
-			L_216 = GameCanvas_loadImage_m5FB0B2DAEA4E5B20BF9A4650966DB92570DD1AF0(_stringLiteralCDE21B519EC89D88E75B917ADE17A160C47BE2A9, NULL);
-			((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgCloud2 = L_216;
-			Il2CppCodeGenWriteBarrier((void**)(&((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgCloud2), (void*)L_216);
+			L_216 = GameCanvas_loadImage_m5FB0B2DAEA4E5B20BF9A4650966DB92570DD1AF0(_stringLiteral1E806AF6B86B38BF12320EC3582EF5C416DC1922, NULL);
+			((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgCloud1 = L_216;
+			Il2CppCodeGenWriteBarrier((void**)(&((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgCloud1), (void*)L_216);
 			Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_217;
-			L_217 = GameCanvas_loadImage_m5FB0B2DAEA4E5B20BF9A4650966DB92570DD1AF0(_stringLiteralD8E041251638099E4EA4BCEEAB34F5137782B59B, NULL);
-			((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgfog = L_217;
-			Il2CppCodeGenWriteBarrier((void**)(&((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgfog), (void*)L_217);
+			L_217 = GameCanvas_loadImage_m5FB0B2DAEA4E5B20BF9A4650966DB92570DD1AF0(_stringLiteralCDE21B519EC89D88E75B917ADE17A160C47BE2A9, NULL);
+			((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgCloud2 = L_217;
+			Il2CppCodeGenWriteBarrier((void**)(&((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgCloud2), (void*)L_217);
 			Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_218;
-			L_218 = GameCanvas_loadImage_m5FB0B2DAEA4E5B20BF9A4650966DB92570DD1AF0(_stringLiteralCCB204817AD3148F934BCD509FA85E79F8E48C2B, NULL);
-			((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgfog1 = L_218;
-			Il2CppCodeGenWriteBarrier((void**)(&((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgfog1), (void*)L_218);
+			L_218 = GameCanvas_loadImage_m5FB0B2DAEA4E5B20BF9A4650966DB92570DD1AF0(_stringLiteralD8E041251638099E4EA4BCEEAB34F5137782B59B, NULL);
+			((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgfog = L_218;
+			Il2CppCodeGenWriteBarrier((void**)(&((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgfog), (void*)L_218);
 			Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_219;
-			L_219 = GameCanvas_loadImage_m5FB0B2DAEA4E5B20BF9A4650966DB92570DD1AF0(_stringLiteral64F23930D3297B4DBCB6A3D1C02F84E203FBF972, NULL);
-			((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgfog2 = L_219;
-			Il2CppCodeGenWriteBarrier((void**)(&((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgfog2), (void*)L_219);
+			L_219 = GameCanvas_loadImage_m5FB0B2DAEA4E5B20BF9A4650966DB92570DD1AF0(_stringLiteralCCB204817AD3148F934BCD509FA85E79F8E48C2B, NULL);
+			((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgfog1 = L_219;
+			Il2CppCodeGenWriteBarrier((void**)(&((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgfog1), (void*)L_219);
+			Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_220;
+			L_220 = GameCanvas_loadImage_m5FB0B2DAEA4E5B20BF9A4650966DB92570DD1AF0(_stringLiteral64F23930D3297B4DBCB6A3D1C02F84E203FBF972, NULL);
+			((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgfog2 = L_220;
+			Il2CppCodeGenWriteBarrier((void**)(&((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgfog2), (void*)L_220);
 		}
 
 IL_0608_1:
@@ -25574,7 +25611,8 @@ IL_0608_1:
 
 CATCH_060a:
 	{
-		IL2CPP_POP_ACTIVE_EXCEPTION();
+		Exception_t* L_221 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_060d;
 	}
 
@@ -25582,24 +25620,24 @@ IL_060d:
 	{
 		il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
 		((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___paintBG = (bool)0;
-		bool L_220 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___lowGraphic;
-		if (L_220)
+		bool L_222 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___lowGraphic;
+		if (L_222)
 		{
 			goto IL_07bc;
 		}
 	}
 	{
 		il2cpp_codegen_runtime_class_init_inline(Main_t6125012C4D88701077DD3C4660130C5535730E1E_il2cpp_TypeInfo_var);
-		bool L_221 = ((Main_t6125012C4D88701077DD3C4660130C5535730E1E_StaticFields*)il2cpp_codegen_static_fields_for(Main_t6125012C4D88701077DD3C4660130C5535730E1E_il2cpp_TypeInfo_var))->___isIpod;
-		if (L_221)
+		bool L_223 = ((Main_t6125012C4D88701077DD3C4660130C5535730E1E_StaticFields*)il2cpp_codegen_static_fields_for(Main_t6125012C4D88701077DD3C4660130C5535730E1E_il2cpp_TypeInfo_var))->___isIpod;
+		if (L_223)
 		{
 			goto IL_07bc;
 		}
 	}
 	{
 		il2cpp_codegen_runtime_class_init_inline(mGraphics_t1DA407CAFB073F74C5A08C04CEE397C0913A9BBE_il2cpp_TypeInfo_var);
-		int32_t L_222 = ((mGraphics_t1DA407CAFB073F74C5A08C04CEE397C0913A9BBE_StaticFields*)il2cpp_codegen_static_fields_for(mGraphics_t1DA407CAFB073F74C5A08C04CEE397C0913A9BBE_il2cpp_TypeInfo_var))->___zoomLevel;
-		if ((((int32_t)L_222) == ((int32_t)1)))
+		int32_t L_224 = ((mGraphics_t1DA407CAFB073F74C5A08C04CEE397C0913A9BBE_StaticFields*)il2cpp_codegen_static_fields_for(mGraphics_t1DA407CAFB073F74C5A08C04CEE397C0913A9BBE_il2cpp_TypeInfo_var))->___zoomLevel;
+		if ((((int32_t)L_224) == ((int32_t)1)))
 		{
 			goto IL_07bc;
 		}
@@ -25607,332 +25645,332 @@ IL_060d:
 	{
 		il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
 		((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___paintBG = (bool)1;
-		ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_223 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
-		NullCheck(L_223);
-		int32_t L_224 = 0;
-		Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_225 = (L_223)->GetAt(static_cast<il2cpp_array_size_t>(L_224));
-		if (!L_225)
+		ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_225 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
+		NullCheck(L_225);
+		int32_t L_226 = 0;
+		Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_227 = (L_225)->GetAt(static_cast<il2cpp_array_size_t>(L_226));
+		if (!L_227)
 		{
 			goto IL_0687;
 		}
 	}
 	{
 		il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-		ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_226 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
-		NullCheck(L_226);
-		int32_t L_227 = 1;
-		Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_228 = (L_226)->GetAt(static_cast<il2cpp_array_size_t>(L_227));
-		if (!L_228)
+		ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_228 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
+		NullCheck(L_228);
+		int32_t L_229 = 1;
+		Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_230 = (L_228)->GetAt(static_cast<il2cpp_array_size_t>(L_229));
+		if (!L_230)
 		{
 			goto IL_0687;
 		}
 	}
 	{
 		il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-		ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_229 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
-		NullCheck(L_229);
-		int32_t L_230 = 2;
-		Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_231 = (L_229)->GetAt(static_cast<il2cpp_array_size_t>(L_230));
-		if (!L_231)
+		ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_231 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
+		NullCheck(L_231);
+		int32_t L_232 = 2;
+		Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_233 = (L_231)->GetAt(static_cast<il2cpp_array_size_t>(L_232));
+		if (!L_233)
 		{
 			goto IL_0687;
 		}
 	}
 	{
 		il2cpp_codegen_runtime_class_init_inline(GameScr_t7DBA24E06D787249E531A43317C4E2403E4AF7F6_il2cpp_TypeInfo_var);
-		int32_t L_232 = ((GameScr_t7DBA24E06D787249E531A43317C4E2403E4AF7F6_StaticFields*)il2cpp_codegen_static_fields_for(GameScr_t7DBA24E06D787249E531A43317C4E2403E4AF7F6_il2cpp_TypeInfo_var))->___gH;
+		int32_t L_234 = ((GameScr_t7DBA24E06D787249E531A43317C4E2403E4AF7F6_StaticFields*)il2cpp_codegen_static_fields_for(GameScr_t7DBA24E06D787249E531A43317C4E2403E4AF7F6_il2cpp_TypeInfo_var))->___gH;
 		il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-		ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_233 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
-		NullCheck(L_233);
-		int32_t L_234 = 0;
-		Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_235 = (L_233)->GetAt(static_cast<il2cpp_array_size_t>(L_234));
+		ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_235 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
+		NullCheck(L_235);
+		int32_t L_236 = 0;
+		Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_237 = (L_235)->GetAt(static_cast<il2cpp_array_size_t>(L_236));
 		il2cpp_codegen_runtime_class_init_inline(mGraphics_t1DA407CAFB073F74C5A08C04CEE397C0913A9BBE_il2cpp_TypeInfo_var);
-		int32_t L_236;
-		L_236 = mGraphics_getImageHeight_mED3A11F0A5DD9EF3C75007686780CB5B78669773(L_235, NULL);
-		ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_237 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
-		NullCheck(L_237);
-		int32_t L_238 = 1;
-		Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_239 = (L_237)->GetAt(static_cast<il2cpp_array_size_t>(L_238));
-		int32_t L_240;
-		L_240 = mGraphics_getImageHeight_mED3A11F0A5DD9EF3C75007686780CB5B78669773(L_239, NULL);
-		ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_241 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
-		NullCheck(L_241);
-		int32_t L_242 = 2;
-		Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_243 = (L_241)->GetAt(static_cast<il2cpp_array_size_t>(L_242));
-		int32_t L_244;
-		L_244 = mGraphics_getImageHeight_mED3A11F0A5DD9EF3C75007686780CB5B78669773(L_243, NULL);
-		((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___gsskyHeight = ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_subtract(L_232, ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_add(L_236, L_240)), L_244)))), ((int32_t)11)));
+		int32_t L_238;
+		L_238 = mGraphics_getImageHeight_mED3A11F0A5DD9EF3C75007686780CB5B78669773(L_237, NULL);
+		ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_239 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
+		NullCheck(L_239);
+		int32_t L_240 = 1;
+		Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_241 = (L_239)->GetAt(static_cast<il2cpp_array_size_t>(L_240));
+		int32_t L_242;
+		L_242 = mGraphics_getImageHeight_mED3A11F0A5DD9EF3C75007686780CB5B78669773(L_241, NULL);
+		ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_243 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
+		NullCheck(L_243);
+		int32_t L_244 = 2;
+		Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_245 = (L_243)->GetAt(static_cast<il2cpp_array_size_t>(L_244));
+		int32_t L_246;
+		L_246 = mGraphics_getImageHeight_mED3A11F0A5DD9EF3C75007686780CB5B78669773(L_245, NULL);
+		((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___gsskyHeight = ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_subtract(L_234, ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_add(L_238, L_242)), L_246)))), ((int32_t)11)));
 	}
 
 IL_0687:
 	{
 		il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-		ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_245 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
-		NullCheck(L_245);
-		int32_t L_246 = 0;
-		Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_247 = (L_245)->GetAt(static_cast<il2cpp_array_size_t>(L_246));
-		if (!L_247)
+		ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_247 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
+		NullCheck(L_247);
+		int32_t L_248 = 0;
+		Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_249 = (L_247)->GetAt(static_cast<il2cpp_array_size_t>(L_248));
+		if (!L_249)
 		{
 			goto IL_06a7;
 		}
 	}
 	{
 		il2cpp_codegen_runtime_class_init_inline(GameScr_t7DBA24E06D787249E531A43317C4E2403E4AF7F6_il2cpp_TypeInfo_var);
-		int32_t L_248 = ((GameScr_t7DBA24E06D787249E531A43317C4E2403E4AF7F6_StaticFields*)il2cpp_codegen_static_fields_for(GameScr_t7DBA24E06D787249E531A43317C4E2403E4AF7F6_il2cpp_TypeInfo_var))->___gH;
+		int32_t L_250 = ((GameScr_t7DBA24E06D787249E531A43317C4E2403E4AF7F6_StaticFields*)il2cpp_codegen_static_fields_for(GameScr_t7DBA24E06D787249E531A43317C4E2403E4AF7F6_il2cpp_TypeInfo_var))->___gH;
 		il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-		ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_249 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
-		NullCheck(L_249);
-		int32_t L_250 = 0;
-		Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_251 = (L_249)->GetAt(static_cast<il2cpp_array_size_t>(L_250));
+		ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_251 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
+		NullCheck(L_251);
+		int32_t L_252 = 0;
+		Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_253 = (L_251)->GetAt(static_cast<il2cpp_array_size_t>(L_252));
 		il2cpp_codegen_runtime_class_init_inline(mGraphics_t1DA407CAFB073F74C5A08C04CEE397C0913A9BBE_il2cpp_TypeInfo_var);
-		int32_t L_252;
-		L_252 = mGraphics_getImageHeight_mED3A11F0A5DD9EF3C75007686780CB5B78669773(L_251, NULL);
-		((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___gsgreenField1Y = ((int32_t)il2cpp_codegen_subtract(L_248, L_252));
+		int32_t L_254;
+		L_254 = mGraphics_getImageHeight_mED3A11F0A5DD9EF3C75007686780CB5B78669773(L_253, NULL);
+		((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___gsgreenField1Y = ((int32_t)il2cpp_codegen_subtract(L_250, L_254));
 	}
 
 IL_06a7:
 	{
 		il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-		ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_253 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
-		NullCheck(L_253);
-		int32_t L_254 = 1;
-		Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_255 = (L_253)->GetAt(static_cast<il2cpp_array_size_t>(L_254));
-		if (!L_255)
+		ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_255 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
+		NullCheck(L_255);
+		int32_t L_256 = 1;
+		Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_257 = (L_255)->GetAt(static_cast<il2cpp_array_size_t>(L_256));
+		if (!L_257)
 		{
 			goto IL_06c7;
 		}
 	}
 	{
 		il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-		int32_t L_256 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___gsgreenField1Y;
-		ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_257 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
-		NullCheck(L_257);
-		int32_t L_258 = 1;
-		Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_259 = (L_257)->GetAt(static_cast<il2cpp_array_size_t>(L_258));
+		int32_t L_258 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___gsgreenField1Y;
+		ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_259 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
+		NullCheck(L_259);
+		int32_t L_260 = 1;
+		Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_261 = (L_259)->GetAt(static_cast<il2cpp_array_size_t>(L_260));
 		il2cpp_codegen_runtime_class_init_inline(mGraphics_t1DA407CAFB073F74C5A08C04CEE397C0913A9BBE_il2cpp_TypeInfo_var);
-		int32_t L_260;
-		L_260 = mGraphics_getImageHeight_mED3A11F0A5DD9EF3C75007686780CB5B78669773(L_259, NULL);
-		((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___gsgreenField2Y = ((int32_t)il2cpp_codegen_subtract(L_256, L_260));
+		int32_t L_262;
+		L_262 = mGraphics_getImageHeight_mED3A11F0A5DD9EF3C75007686780CB5B78669773(L_261, NULL);
+		((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___gsgreenField2Y = ((int32_t)il2cpp_codegen_subtract(L_258, L_262));
 	}
 
 IL_06c7:
 	{
 		il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-		ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_261 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
-		NullCheck(L_261);
-		int32_t L_262 = 2;
-		Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_263 = (L_261)->GetAt(static_cast<il2cpp_array_size_t>(L_262));
-		if (!L_263)
+		ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_263 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
+		NullCheck(L_263);
+		int32_t L_264 = 2;
+		Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_265 = (L_263)->GetAt(static_cast<il2cpp_array_size_t>(L_264));
+		if (!L_265)
 		{
 			goto IL_06e7;
 		}
 	}
 	{
 		il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-		int32_t L_264 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___gsgreenField2Y;
-		ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_265 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
-		NullCheck(L_265);
-		int32_t L_266 = 2;
-		Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_267 = (L_265)->GetAt(static_cast<il2cpp_array_size_t>(L_266));
+		int32_t L_266 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___gsgreenField2Y;
+		ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_267 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
+		NullCheck(L_267);
+		int32_t L_268 = 2;
+		Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_269 = (L_267)->GetAt(static_cast<il2cpp_array_size_t>(L_268));
 		il2cpp_codegen_runtime_class_init_inline(mGraphics_t1DA407CAFB073F74C5A08C04CEE397C0913A9BBE_il2cpp_TypeInfo_var);
-		int32_t L_268;
-		L_268 = mGraphics_getImageHeight_mED3A11F0A5DD9EF3C75007686780CB5B78669773(L_267, NULL);
-		((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___gshouseY = ((int32_t)il2cpp_codegen_subtract(L_264, L_268));
+		int32_t L_270;
+		L_270 = mGraphics_getImageHeight_mED3A11F0A5DD9EF3C75007686780CB5B78669773(L_269, NULL);
+		((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___gshouseY = ((int32_t)il2cpp_codegen_subtract(L_266, L_270));
 	}
 
 IL_06e7:
 	{
 		il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-		ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_269 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
-		NullCheck(L_269);
-		int32_t L_270 = 3;
-		Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_271 = (L_269)->GetAt(static_cast<il2cpp_array_size_t>(L_270));
-		if (!L_271)
+		ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_271 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
+		NullCheck(L_271);
+		int32_t L_272 = 3;
+		Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_273 = (L_271)->GetAt(static_cast<il2cpp_array_size_t>(L_272));
+		if (!L_273)
 		{
 			goto IL_070a;
 		}
 	}
 	{
 		il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-		int32_t L_272 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___gsgreenField2Y;
-		ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_273 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
-		NullCheck(L_273);
-		int32_t L_274 = 3;
-		Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_275 = (L_273)->GetAt(static_cast<il2cpp_array_size_t>(L_274));
+		int32_t L_274 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___gsgreenField2Y;
+		ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_275 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
+		NullCheck(L_275);
+		int32_t L_276 = 3;
+		Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_277 = (L_275)->GetAt(static_cast<il2cpp_array_size_t>(L_276));
 		il2cpp_codegen_runtime_class_init_inline(mGraphics_t1DA407CAFB073F74C5A08C04CEE397C0913A9BBE_il2cpp_TypeInfo_var);
-		int32_t L_276;
-		L_276 = mGraphics_getImageHeight_mED3A11F0A5DD9EF3C75007686780CB5B78669773(L_275, NULL);
-		((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___gsmountainY = ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_subtract(L_272, L_276)), ((int32_t)10)));
+		int32_t L_278;
+		L_278 = mGraphics_getImageHeight_mED3A11F0A5DD9EF3C75007686780CB5B78669773(L_277, NULL);
+		((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___gsmountainY = ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_subtract(L_274, L_278)), ((int32_t)10)));
 	}
 
 IL_070a:
 	{
 		il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-		int32_t L_277 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___typeBg;
-		if ((((int32_t)L_277) < ((int32_t)2)))
+		int32_t L_279 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___typeBg;
+		if ((((int32_t)L_279) < ((int32_t)2)))
 		{
 			goto IL_07bc;
 		}
 	}
 	{
 		il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-		int32_t L_278 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___typeBg;
-		if ((((int32_t)L_278) > ((int32_t)((int32_t)13))))
+		int32_t L_280 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___typeBg;
+		if ((((int32_t)L_280) > ((int32_t)((int32_t)13))))
 		{
 			goto IL_07bc;
 		}
 	}
 	{
 		il2cpp_codegen_runtime_class_init_inline(GameScr_t7DBA24E06D787249E531A43317C4E2403E4AF7F6_il2cpp_TypeInfo_var);
-		int32_t L_279 = ((GameScr_t7DBA24E06D787249E531A43317C4E2403E4AF7F6_StaticFields*)il2cpp_codegen_static_fields_for(GameScr_t7DBA24E06D787249E531A43317C4E2403E4AF7F6_il2cpp_TypeInfo_var))->___gH;
+		int32_t L_281 = ((GameScr_t7DBA24E06D787249E531A43317C4E2403E4AF7F6_StaticFields*)il2cpp_codegen_static_fields_for(GameScr_t7DBA24E06D787249E531A43317C4E2403E4AF7F6_il2cpp_TypeInfo_var))->___gH;
 		il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-		ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_280 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
-		NullCheck(L_280);
-		int32_t L_281 = 0;
-		Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_282 = (L_280)->GetAt(static_cast<il2cpp_array_size_t>(L_281));
+		ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_282 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
+		NullCheck(L_282);
+		int32_t L_283 = 0;
+		Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_284 = (L_282)->GetAt(static_cast<il2cpp_array_size_t>(L_283));
 		il2cpp_codegen_runtime_class_init_inline(mGraphics_t1DA407CAFB073F74C5A08C04CEE397C0913A9BBE_il2cpp_TypeInfo_var);
-		int32_t L_283;
-		L_283 = mGraphics_getImageHeight_mED3A11F0A5DD9EF3C75007686780CB5B78669773(L_282, NULL);
-		int32_t L_284 = ((int32_t)il2cpp_codegen_subtract(L_279, L_283));
-		((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___bgLayer0y = L_284;
-		V_6 = L_284;
-		ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_285 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
-		NullCheck(L_285);
-		int32_t L_286 = 1;
-		Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_287 = (L_285)->GetAt(static_cast<il2cpp_array_size_t>(L_286));
-		if (!L_287)
+		int32_t L_285;
+		L_285 = mGraphics_getImageHeight_mED3A11F0A5DD9EF3C75007686780CB5B78669773(L_284, NULL);
+		int32_t L_286 = ((int32_t)il2cpp_codegen_subtract(L_281, L_285));
+		((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___bgLayer0y = L_286;
+		V_6 = L_286;
+		ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_287 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
+		NullCheck(L_287);
+		int32_t L_288 = 1;
+		Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_289 = (L_287)->GetAt(static_cast<il2cpp_array_size_t>(L_288));
+		if (!L_289)
 		{
 			goto IL_0757;
 		}
 	}
 	{
-		int32_t L_288 = V_6;
+		int32_t L_290 = V_6;
 		il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-		ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_289 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
-		NullCheck(L_289);
-		int32_t L_290 = 1;
-		Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_291 = (L_289)->GetAt(static_cast<il2cpp_array_size_t>(L_290));
+		ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_291 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
+		NullCheck(L_291);
+		int32_t L_292 = 1;
+		Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_293 = (L_291)->GetAt(static_cast<il2cpp_array_size_t>(L_292));
 		il2cpp_codegen_runtime_class_init_inline(mGraphics_t1DA407CAFB073F74C5A08C04CEE397C0913A9BBE_il2cpp_TypeInfo_var);
-		int32_t L_292;
-		L_292 = mGraphics_getImageHeight_mED3A11F0A5DD9EF3C75007686780CB5B78669773(L_291, NULL);
-		int32_t L_293 = V_0;
-		V_6 = ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_subtract(L_288, L_292)), L_293));
+		int32_t L_294;
+		L_294 = mGraphics_getImageHeight_mED3A11F0A5DD9EF3C75007686780CB5B78669773(L_293, NULL);
+		int32_t L_295 = V_0;
+		V_6 = ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_subtract(L_290, L_294)), L_295));
 	}
 
 IL_0757:
 	{
-		int32_t L_294 = V_6;
+		int32_t L_296 = V_6;
 		il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-		((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___bgLayer1y = L_294;
-		ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_295 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
-		NullCheck(L_295);
-		int32_t L_296 = 3;
-		Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_297 = (L_295)->GetAt(static_cast<il2cpp_array_size_t>(L_296));
-		if (!L_297)
+		((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___bgLayer1y = L_296;
+		ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_297 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
+		NullCheck(L_297);
+		int32_t L_298 = 3;
+		Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_299 = (L_297)->GetAt(static_cast<il2cpp_array_size_t>(L_298));
+		if (!L_299)
 		{
 			goto IL_077a;
 		}
 	}
 	{
-		int32_t L_298 = V_6;
+		int32_t L_300 = V_6;
 		il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-		ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_299 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
-		NullCheck(L_299);
-		int32_t L_300 = 3;
-		Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_301 = (L_299)->GetAt(static_cast<il2cpp_array_size_t>(L_300));
+		ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_301 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
+		NullCheck(L_301);
+		int32_t L_302 = 3;
+		Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_303 = (L_301)->GetAt(static_cast<il2cpp_array_size_t>(L_302));
 		il2cpp_codegen_runtime_class_init_inline(mGraphics_t1DA407CAFB073F74C5A08C04CEE397C0913A9BBE_il2cpp_TypeInfo_var);
-		int32_t L_302;
-		L_302 = mGraphics_getImageHeight_mED3A11F0A5DD9EF3C75007686780CB5B78669773(L_301, NULL);
-		int32_t L_303 = V_2;
-		V_6 = ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_subtract(L_298, L_302)), L_303));
+		int32_t L_304;
+		L_304 = mGraphics_getImageHeight_mED3A11F0A5DD9EF3C75007686780CB5B78669773(L_303, NULL);
+		int32_t L_305 = V_2;
+		V_6 = ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_subtract(L_300, L_304)), L_305));
 	}
 
 IL_077a:
 	{
-		int32_t L_304 = V_6;
+		int32_t L_306 = V_6;
 		il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-		((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___gsmountainY = L_304;
-		int32_t L_305 = V_6;
-		((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___gsskyHeight = L_305;
-		ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_306 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
-		NullCheck(L_306);
-		int32_t L_307 = 2;
-		Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_308 = (L_306)->GetAt(static_cast<il2cpp_array_size_t>(L_307));
-		if (!L_308)
+		((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___gsmountainY = L_306;
+		int32_t L_307 = V_6;
+		((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___gsskyHeight = L_307;
+		ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_308 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
+		NullCheck(L_308);
+		int32_t L_309 = 2;
+		Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_310 = (L_308)->GetAt(static_cast<il2cpp_array_size_t>(L_309));
+		if (!L_310)
 		{
 			goto IL_07aa;
 		}
 	}
 	{
 		il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-		int32_t L_309 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___bgLayer1y;
-		ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_310 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
-		NullCheck(L_310);
-		int32_t L_311 = 2;
-		Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_312 = (L_310)->GetAt(static_cast<il2cpp_array_size_t>(L_311));
+		int32_t L_311 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___bgLayer1y;
+		ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_312 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
+		NullCheck(L_312);
+		int32_t L_313 = 2;
+		Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_314 = (L_312)->GetAt(static_cast<il2cpp_array_size_t>(L_313));
 		il2cpp_codegen_runtime_class_init_inline(mGraphics_t1DA407CAFB073F74C5A08C04CEE397C0913A9BBE_il2cpp_TypeInfo_var);
-		int32_t L_313;
-		L_313 = mGraphics_getImageHeight_mED3A11F0A5DD9EF3C75007686780CB5B78669773(L_312, NULL);
-		int32_t L_314 = V_1;
-		((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___gshouseY = ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_subtract(L_309, L_313)), L_314));
+		int32_t L_315;
+		L_315 = mGraphics_getImageHeight_mED3A11F0A5DD9EF3C75007686780CB5B78669773(L_314, NULL);
+		int32_t L_316 = V_1;
+		((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___gshouseY = ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_subtract(L_311, L_315)), L_316));
 	}
 
 IL_07aa:
 	{
 		il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-		int32_t L_315 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___typeBg;
-		if ((!(((uint32_t)L_315) == ((uint32_t)2))))
+		int32_t L_317 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___typeBg;
+		if ((!(((uint32_t)L_317) == ((uint32_t)2))))
 		{
 			goto IL_07bc;
 		}
 	}
 	{
 		il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-		int32_t L_316 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___h;
-		((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___gsskyHeight = L_316;
+		int32_t L_318 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___h;
+		((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___gsskyHeight = L_318;
 	}
 
 IL_07bc:
 	{
 		V_3 = 0;
 		il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-		int32_t L_317 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___typeBg;
-		if ((((int32_t)L_317) < ((int32_t)2)))
+		int32_t L_319 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___typeBg;
+		if ((((int32_t)L_319) < ((int32_t)2)))
 		{
 			goto IL_07e0;
 		}
 	}
 	{
 		il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-		int32_t L_318 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___typeBg;
-		if ((((int32_t)L_318) > ((int32_t)((int32_t)12))))
+		int32_t L_320 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___typeBg;
+		if ((((int32_t)L_320) > ((int32_t)((int32_t)12))))
 		{
 			goto IL_07e0;
 		}
 	}
 	{
 		il2cpp_codegen_runtime_class_init_inline(GameScr_t7DBA24E06D787249E531A43317C4E2403E4AF7F6_il2cpp_TypeInfo_var);
-		int32_t L_319 = ((GameScr_t7DBA24E06D787249E531A43317C4E2403E4AF7F6_StaticFields*)il2cpp_codegen_static_fields_for(GameScr_t7DBA24E06D787249E531A43317C4E2403E4AF7F6_il2cpp_TypeInfo_var))->___gH;
+		int32_t L_321 = ((GameScr_t7DBA24E06D787249E531A43317C4E2403E4AF7F6_StaticFields*)il2cpp_codegen_static_fields_for(GameScr_t7DBA24E06D787249E531A43317C4E2403E4AF7F6_il2cpp_TypeInfo_var))->___gH;
 		il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-		int32_t L_320 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___bgLayer1y;
-		G_B108_0 = ((int32_t)il2cpp_codegen_subtract(((int32_t)(((int32_t)il2cpp_codegen_multiply(2, L_319))/3)), L_320));
+		int32_t L_322 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___bgLayer1y;
+		G_B108_0 = ((int32_t)il2cpp_codegen_subtract(((int32_t)(((int32_t)il2cpp_codegen_multiply(2, L_321))/3)), L_322));
 		goto IL_07ef;
 	}
 
 IL_07e0:
 	{
 		il2cpp_codegen_runtime_class_init_inline(GameScr_t7DBA24E06D787249E531A43317C4E2403E4AF7F6_il2cpp_TypeInfo_var);
-		int32_t L_321 = ((GameScr_t7DBA24E06D787249E531A43317C4E2403E4AF7F6_StaticFields*)il2cpp_codegen_static_fields_for(GameScr_t7DBA24E06D787249E531A43317C4E2403E4AF7F6_il2cpp_TypeInfo_var))->___gH;
+		int32_t L_323 = ((GameScr_t7DBA24E06D787249E531A43317C4E2403E4AF7F6_StaticFields*)il2cpp_codegen_static_fields_for(GameScr_t7DBA24E06D787249E531A43317C4E2403E4AF7F6_il2cpp_TypeInfo_var))->___gH;
 		il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-		int32_t L_322 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___gsgreenField2Y;
-		G_B108_0 = ((int32_t)il2cpp_codegen_subtract(((int32_t)(((int32_t)il2cpp_codegen_multiply(2, L_321))/3)), L_322));
+		int32_t L_324 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___gsgreenField2Y;
+		G_B108_0 = ((int32_t)il2cpp_codegen_subtract(((int32_t)(((int32_t)il2cpp_codegen_multiply(2, L_323))/3)), L_324));
 	}
 
 IL_07ef:
 	{
 		V_3 = G_B108_0;
-		int32_t L_323 = V_3;
-		if ((((int32_t)L_323) >= ((int32_t)0)))
+		int32_t L_325 = V_3;
+		if ((((int32_t)L_325) >= ((int32_t)0)))
 		{
 			goto IL_07f6;
 		}
@@ -25944,243 +25982,243 @@ IL_07ef:
 IL_07f6:
 	{
 		il2cpp_codegen_runtime_class_init_inline(TileMap_t9A76417946CFF983D7937D363B2C18AEF41CB199_il2cpp_TypeInfo_var);
-		int16_t L_324 = ((TileMap_t9A76417946CFF983D7937D363B2C18AEF41CB199_StaticFields*)il2cpp_codegen_static_fields_for(TileMap_t9A76417946CFF983D7937D363B2C18AEF41CB199_il2cpp_TypeInfo_var))->___mapID;
-		if ((!(((uint32_t)L_324) == ((uint32_t)((int32_t)48)))))
+		int16_t L_326 = ((TileMap_t9A76417946CFF983D7937D363B2C18AEF41CB199_StaticFields*)il2cpp_codegen_static_fields_for(TileMap_t9A76417946CFF983D7937D363B2C18AEF41CB199_il2cpp_TypeInfo_var))->___mapID;
+		if ((!(((uint32_t)L_326) == ((uint32_t)((int32_t)48)))))
 		{
 			goto IL_0814;
 		}
 	}
 	{
 		il2cpp_codegen_runtime_class_init_inline(TileMap_t9A76417946CFF983D7937D363B2C18AEF41CB199_il2cpp_TypeInfo_var);
-		int16_t L_325 = ((TileMap_t9A76417946CFF983D7937D363B2C18AEF41CB199_StaticFields*)il2cpp_codegen_static_fields_for(TileMap_t9A76417946CFF983D7937D363B2C18AEF41CB199_il2cpp_TypeInfo_var))->___mapID;
-		if ((!(((uint32_t)L_325) == ((uint32_t)((int32_t)51)))))
+		int16_t L_327 = ((TileMap_t9A76417946CFF983D7937D363B2C18AEF41CB199_StaticFields*)il2cpp_codegen_static_fields_for(TileMap_t9A76417946CFF983D7937D363B2C18AEF41CB199_il2cpp_TypeInfo_var))->___mapID;
+		if ((!(((uint32_t)L_327) == ((uint32_t)((int32_t)51)))))
 		{
 			goto IL_0814;
 		}
 	}
 	{
 		il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-		int32_t L_326 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___bgLayer0y;
-		int32_t L_327 = V_3;
-		((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___bgLayer0y = ((int32_t)il2cpp_codegen_add(L_326, L_327));
+		int32_t L_328 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___bgLayer0y;
+		int32_t L_329 = V_3;
+		((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___bgLayer0y = ((int32_t)il2cpp_codegen_add(L_328, L_329));
 	}
 
 IL_0814:
 	{
 		il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-		int32_t L_328 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___typeBg;
-		if ((((int32_t)L_328) < ((int32_t)2)))
+		int32_t L_330 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___typeBg;
+		if ((((int32_t)L_330) < ((int32_t)2)))
 		{
 			goto IL_0830;
 		}
 	}
 	{
 		il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-		int32_t L_329 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___typeBg;
-		if ((((int32_t)L_329) > ((int32_t)6)))
+		int32_t L_331 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___typeBg;
+		if ((((int32_t)L_331) > ((int32_t)6)))
 		{
 			goto IL_0830;
 		}
 	}
 	{
 		il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-		int32_t L_330 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___bgLayer1y;
-		int32_t L_331 = V_3;
-		((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___bgLayer1y = ((int32_t)il2cpp_codegen_add(L_330, L_331));
+		int32_t L_332 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___bgLayer1y;
+		int32_t L_333 = V_3;
+		((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___bgLayer1y = ((int32_t)il2cpp_codegen_add(L_332, L_333));
 	}
 
 IL_0830:
 	{
 		il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-		int32_t L_332 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___gsskyHeight;
-		int32_t L_333 = V_3;
-		((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___gsskyHeight = ((int32_t)il2cpp_codegen_add(L_332, L_333));
-		int32_t L_334 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___gsgreenField1Y;
+		int32_t L_334 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___gsskyHeight;
 		int32_t L_335 = V_3;
-		((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___gsgreenField1Y = ((int32_t)il2cpp_codegen_add(L_334, L_335));
-		int32_t L_336 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___gsgreenField2Y;
+		((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___gsskyHeight = ((int32_t)il2cpp_codegen_add(L_334, L_335));
+		int32_t L_336 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___gsgreenField1Y;
 		int32_t L_337 = V_3;
-		((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___gsgreenField2Y = ((int32_t)il2cpp_codegen_add(L_336, L_337));
-		int32_t L_338 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___gshouseY;
+		((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___gsgreenField1Y = ((int32_t)il2cpp_codegen_add(L_336, L_337));
+		int32_t L_338 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___gsgreenField2Y;
 		int32_t L_339 = V_3;
-		((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___gshouseY = ((int32_t)il2cpp_codegen_add(L_338, L_339));
-		int32_t L_340 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___gsmountainY;
+		((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___gsgreenField2Y = ((int32_t)il2cpp_codegen_add(L_338, L_339));
+		int32_t L_340 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___gshouseY;
 		int32_t L_341 = V_3;
-		((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___gsmountainY = ((int32_t)il2cpp_codegen_add(L_340, L_341));
+		((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___gshouseY = ((int32_t)il2cpp_codegen_add(L_340, L_341));
+		int32_t L_342 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___gsmountainY;
+		int32_t L_343 = V_3;
+		((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___gsmountainY = ((int32_t)il2cpp_codegen_add(L_342, L_343));
 		il2cpp_codegen_runtime_class_init_inline(GameScr_t7DBA24E06D787249E531A43317C4E2403E4AF7F6_il2cpp_TypeInfo_var);
-		int32_t L_342 = ((GameScr_t7DBA24E06D787249E531A43317C4E2403E4AF7F6_StaticFields*)il2cpp_codegen_static_fields_for(GameScr_t7DBA24E06D787249E531A43317C4E2403E4AF7F6_il2cpp_TypeInfo_var))->___gW;
-		((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___sunX = ((int32_t)(((int32_t)il2cpp_codegen_multiply(3, L_342))/4));
-		int32_t L_343 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___gsskyHeight;
-		((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___sunY = ((int32_t)(L_343/3));
-		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_344 = (Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C*)(Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C*)SZArrayNew(Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C_il2cpp_TypeInfo_var, (uint32_t)2);
-		((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___cloudX = L_344;
-		Il2CppCodeGenWriteBarrier((void**)(&((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___cloudX), (void*)L_344);
-		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_345 = (Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C*)(Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C*)SZArrayNew(Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C_il2cpp_TypeInfo_var, (uint32_t)2);
-		((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___cloudY = L_345;
-		Il2CppCodeGenWriteBarrier((void**)(&((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___cloudY), (void*)L_345);
-		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_346 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___cloudX;
-		int32_t L_347 = ((GameScr_t7DBA24E06D787249E531A43317C4E2403E4AF7F6_StaticFields*)il2cpp_codegen_static_fields_for(GameScr_t7DBA24E06D787249E531A43317C4E2403E4AF7F6_il2cpp_TypeInfo_var))->___gW;
-		NullCheck(L_346);
-		(L_346)->SetAt(static_cast<il2cpp_array_size_t>(0), (int32_t)((int32_t)(L_347/3)));
-		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_348 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___cloudY;
-		int32_t L_349 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___gsskyHeight;
+		int32_t L_344 = ((GameScr_t7DBA24E06D787249E531A43317C4E2403E4AF7F6_StaticFields*)il2cpp_codegen_static_fields_for(GameScr_t7DBA24E06D787249E531A43317C4E2403E4AF7F6_il2cpp_TypeInfo_var))->___gW;
+		((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___sunX = ((int32_t)(((int32_t)il2cpp_codegen_multiply(3, L_344))/4));
+		int32_t L_345 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___gsskyHeight;
+		((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___sunY = ((int32_t)(L_345/3));
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_346 = (Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C*)(Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C*)SZArrayNew(Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C_il2cpp_TypeInfo_var, (uint32_t)2);
+		((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___cloudX = L_346;
+		Il2CppCodeGenWriteBarrier((void**)(&((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___cloudX), (void*)L_346);
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_347 = (Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C*)(Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C*)SZArrayNew(Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C_il2cpp_TypeInfo_var, (uint32_t)2);
+		((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___cloudY = L_347;
+		Il2CppCodeGenWriteBarrier((void**)(&((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___cloudY), (void*)L_347);
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_348 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___cloudX;
+		int32_t L_349 = ((GameScr_t7DBA24E06D787249E531A43317C4E2403E4AF7F6_StaticFields*)il2cpp_codegen_static_fields_for(GameScr_t7DBA24E06D787249E531A43317C4E2403E4AF7F6_il2cpp_TypeInfo_var))->___gW;
 		NullCheck(L_348);
-		(L_348)->SetAt(static_cast<il2cpp_array_size_t>(0), (int32_t)((int32_t)il2cpp_codegen_subtract(((int32_t)(L_349/2)), 8)));
-		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_350 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___cloudX;
-		int32_t L_351 = ((GameScr_t7DBA24E06D787249E531A43317C4E2403E4AF7F6_StaticFields*)il2cpp_codegen_static_fields_for(GameScr_t7DBA24E06D787249E531A43317C4E2403E4AF7F6_il2cpp_TypeInfo_var))->___gW;
+		(L_348)->SetAt(static_cast<il2cpp_array_size_t>(0), (int32_t)((int32_t)(L_349/3)));
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_350 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___cloudY;
+		int32_t L_351 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___gsskyHeight;
 		NullCheck(L_350);
-		(L_350)->SetAt(static_cast<il2cpp_array_size_t>(1), (int32_t)((int32_t)(((int32_t)il2cpp_codegen_multiply(2, L_351))/3)));
-		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_352 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___cloudY;
-		int32_t L_353 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___gsskyHeight;
+		(L_350)->SetAt(static_cast<il2cpp_array_size_t>(0), (int32_t)((int32_t)il2cpp_codegen_subtract(((int32_t)(L_351/2)), 8)));
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_352 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___cloudX;
+		int32_t L_353 = ((GameScr_t7DBA24E06D787249E531A43317C4E2403E4AF7F6_StaticFields*)il2cpp_codegen_static_fields_for(GameScr_t7DBA24E06D787249E531A43317C4E2403E4AF7F6_il2cpp_TypeInfo_var))->___gW;
 		NullCheck(L_352);
-		(L_352)->SetAt(static_cast<il2cpp_array_size_t>(1), (int32_t)((int32_t)il2cpp_codegen_add(((int32_t)(L_353/2)), 8)));
-		int32_t L_354 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___typeBg;
-		if ((!(((uint32_t)L_354) == ((uint32_t)2))))
+		(L_352)->SetAt(static_cast<il2cpp_array_size_t>(1), (int32_t)((int32_t)(((int32_t)il2cpp_codegen_multiply(2, L_353))/3)));
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_354 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___cloudY;
+		int32_t L_355 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___gsskyHeight;
+		NullCheck(L_354);
+		(L_354)->SetAt(static_cast<il2cpp_array_size_t>(1), (int32_t)((int32_t)il2cpp_codegen_add(((int32_t)(L_355/2)), 8)));
+		int32_t L_356 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___typeBg;
+		if ((!(((uint32_t)L_356) == ((uint32_t)2))))
 		{
 			goto IL_09ad;
 		}
 	}
 	{
 		il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-		int32_t L_355 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___gsskyHeight;
-		((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___sunY = ((int32_t)(L_355/5));
-		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_356 = (Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C*)(Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C*)SZArrayNew(Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C_il2cpp_TypeInfo_var, (uint32_t)5);
-		((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___cloudX = L_356;
-		Il2CppCodeGenWriteBarrier((void**)(&((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___cloudX), (void*)L_356);
-		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_357 = (Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C*)(Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C*)SZArrayNew(Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C_il2cpp_TypeInfo_var, (uint32_t)5);
-		((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___cloudY = L_357;
-		Il2CppCodeGenWriteBarrier((void**)(&((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___cloudY), (void*)L_357);
-		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_358 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___cloudX;
+		int32_t L_357 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___gsskyHeight;
+		((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___sunY = ((int32_t)(L_357/5));
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_358 = (Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C*)(Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C*)SZArrayNew(Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C_il2cpp_TypeInfo_var, (uint32_t)5);
+		((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___cloudX = L_358;
+		Il2CppCodeGenWriteBarrier((void**)(&((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___cloudX), (void*)L_358);
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_359 = (Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C*)(Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C*)SZArrayNew(Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C_il2cpp_TypeInfo_var, (uint32_t)5);
+		((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___cloudY = L_359;
+		Il2CppCodeGenWriteBarrier((void**)(&((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___cloudY), (void*)L_359);
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_360 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___cloudX;
 		il2cpp_codegen_runtime_class_init_inline(GameScr_t7DBA24E06D787249E531A43317C4E2403E4AF7F6_il2cpp_TypeInfo_var);
-		int32_t L_359 = ((GameScr_t7DBA24E06D787249E531A43317C4E2403E4AF7F6_StaticFields*)il2cpp_codegen_static_fields_for(GameScr_t7DBA24E06D787249E531A43317C4E2403E4AF7F6_il2cpp_TypeInfo_var))->___gW;
-		NullCheck(L_358);
-		(L_358)->SetAt(static_cast<il2cpp_array_size_t>(0), (int32_t)((int32_t)(L_359/3)));
-		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_360 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___cloudY;
-		int32_t L_361 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___gsskyHeight;
+		int32_t L_361 = ((GameScr_t7DBA24E06D787249E531A43317C4E2403E4AF7F6_StaticFields*)il2cpp_codegen_static_fields_for(GameScr_t7DBA24E06D787249E531A43317C4E2403E4AF7F6_il2cpp_TypeInfo_var))->___gW;
 		NullCheck(L_360);
-		(L_360)->SetAt(static_cast<il2cpp_array_size_t>(0), (int32_t)((int32_t)il2cpp_codegen_subtract(((int32_t)(L_361/3)), ((int32_t)35))));
-		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_362 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___cloudX;
-		int32_t L_363 = ((GameScr_t7DBA24E06D787249E531A43317C4E2403E4AF7F6_StaticFields*)il2cpp_codegen_static_fields_for(GameScr_t7DBA24E06D787249E531A43317C4E2403E4AF7F6_il2cpp_TypeInfo_var))->___gW;
+		(L_360)->SetAt(static_cast<il2cpp_array_size_t>(0), (int32_t)((int32_t)(L_361/3)));
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_362 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___cloudY;
+		int32_t L_363 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___gsskyHeight;
 		NullCheck(L_362);
-		(L_362)->SetAt(static_cast<il2cpp_array_size_t>(1), (int32_t)((int32_t)(((int32_t)il2cpp_codegen_multiply(3, L_363))/4)));
-		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_364 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___cloudY;
-		int32_t L_365 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___gsskyHeight;
+		(L_362)->SetAt(static_cast<il2cpp_array_size_t>(0), (int32_t)((int32_t)il2cpp_codegen_subtract(((int32_t)(L_363/3)), ((int32_t)35))));
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_364 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___cloudX;
+		int32_t L_365 = ((GameScr_t7DBA24E06D787249E531A43317C4E2403E4AF7F6_StaticFields*)il2cpp_codegen_static_fields_for(GameScr_t7DBA24E06D787249E531A43317C4E2403E4AF7F6_il2cpp_TypeInfo_var))->___gW;
 		NullCheck(L_364);
-		(L_364)->SetAt(static_cast<il2cpp_array_size_t>(1), (int32_t)((int32_t)il2cpp_codegen_add(((int32_t)(L_365/3)), ((int32_t)12))));
-		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_366 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___cloudX;
-		int32_t L_367 = ((GameScr_t7DBA24E06D787249E531A43317C4E2403E4AF7F6_StaticFields*)il2cpp_codegen_static_fields_for(GameScr_t7DBA24E06D787249E531A43317C4E2403E4AF7F6_il2cpp_TypeInfo_var))->___gW;
+		(L_364)->SetAt(static_cast<il2cpp_array_size_t>(1), (int32_t)((int32_t)(((int32_t)il2cpp_codegen_multiply(3, L_365))/4)));
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_366 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___cloudY;
+		int32_t L_367 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___gsskyHeight;
 		NullCheck(L_366);
-		(L_366)->SetAt(static_cast<il2cpp_array_size_t>(2), (int32_t)((int32_t)il2cpp_codegen_subtract(((int32_t)(L_367/3)), ((int32_t)15))));
-		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_368 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___cloudY;
-		int32_t L_369 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___gsskyHeight;
+		(L_366)->SetAt(static_cast<il2cpp_array_size_t>(1), (int32_t)((int32_t)il2cpp_codegen_add(((int32_t)(L_367/3)), ((int32_t)12))));
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_368 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___cloudX;
+		int32_t L_369 = ((GameScr_t7DBA24E06D787249E531A43317C4E2403E4AF7F6_StaticFields*)il2cpp_codegen_static_fields_for(GameScr_t7DBA24E06D787249E531A43317C4E2403E4AF7F6_il2cpp_TypeInfo_var))->___gW;
 		NullCheck(L_368);
-		(L_368)->SetAt(static_cast<il2cpp_array_size_t>(2), (int32_t)((int32_t)il2cpp_codegen_add(((int32_t)(L_369/3)), ((int32_t)12))));
-		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_370 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___cloudX;
-		int32_t L_371 = ((GameScr_t7DBA24E06D787249E531A43317C4E2403E4AF7F6_StaticFields*)il2cpp_codegen_static_fields_for(GameScr_t7DBA24E06D787249E531A43317C4E2403E4AF7F6_il2cpp_TypeInfo_var))->___gW;
+		(L_368)->SetAt(static_cast<il2cpp_array_size_t>(2), (int32_t)((int32_t)il2cpp_codegen_subtract(((int32_t)(L_369/3)), ((int32_t)15))));
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_370 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___cloudY;
+		int32_t L_371 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___gsskyHeight;
 		NullCheck(L_370);
-		(L_370)->SetAt(static_cast<il2cpp_array_size_t>(3), (int32_t)((int32_t)(L_371/((int32_t)15))));
-		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_372 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___cloudY;
-		int32_t L_373 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___gsskyHeight;
+		(L_370)->SetAt(static_cast<il2cpp_array_size_t>(2), (int32_t)((int32_t)il2cpp_codegen_add(((int32_t)(L_371/3)), ((int32_t)12))));
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_372 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___cloudX;
+		int32_t L_373 = ((GameScr_t7DBA24E06D787249E531A43317C4E2403E4AF7F6_StaticFields*)il2cpp_codegen_static_fields_for(GameScr_t7DBA24E06D787249E531A43317C4E2403E4AF7F6_il2cpp_TypeInfo_var))->___gW;
 		NullCheck(L_372);
-		(L_372)->SetAt(static_cast<il2cpp_array_size_t>(3), (int32_t)((int32_t)il2cpp_codegen_add(((int32_t)(L_373/2)), ((int32_t)12))));
-		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_374 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___cloudX;
-		int32_t L_375 = ((GameScr_t7DBA24E06D787249E531A43317C4E2403E4AF7F6_StaticFields*)il2cpp_codegen_static_fields_for(GameScr_t7DBA24E06D787249E531A43317C4E2403E4AF7F6_il2cpp_TypeInfo_var))->___gW;
+		(L_372)->SetAt(static_cast<il2cpp_array_size_t>(3), (int32_t)((int32_t)(L_373/((int32_t)15))));
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_374 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___cloudY;
+		int32_t L_375 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___gsskyHeight;
 		NullCheck(L_374);
-		(L_374)->SetAt(static_cast<il2cpp_array_size_t>(4), (int32_t)((int32_t)il2cpp_codegen_add(((int32_t)(((int32_t)il2cpp_codegen_multiply(2, L_375))/3)), ((int32_t)25))));
-		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_376 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___cloudY;
-		int32_t L_377 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___gsskyHeight;
+		(L_374)->SetAt(static_cast<il2cpp_array_size_t>(3), (int32_t)((int32_t)il2cpp_codegen_add(((int32_t)(L_375/2)), ((int32_t)12))));
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_376 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___cloudX;
+		int32_t L_377 = ((GameScr_t7DBA24E06D787249E531A43317C4E2403E4AF7F6_StaticFields*)il2cpp_codegen_static_fields_for(GameScr_t7DBA24E06D787249E531A43317C4E2403E4AF7F6_il2cpp_TypeInfo_var))->___gW;
 		NullCheck(L_376);
-		(L_376)->SetAt(static_cast<il2cpp_array_size_t>(4), (int32_t)((int32_t)il2cpp_codegen_add(((int32_t)(L_377/3)), ((int32_t)12))));
+		(L_376)->SetAt(static_cast<il2cpp_array_size_t>(4), (int32_t)((int32_t)il2cpp_codegen_add(((int32_t)(((int32_t)il2cpp_codegen_multiply(2, L_377))/3)), ((int32_t)25))));
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_378 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___cloudY;
+		int32_t L_379 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___gsskyHeight;
+		NullCheck(L_378);
+		(L_378)->SetAt(static_cast<il2cpp_array_size_t>(4), (int32_t)((int32_t)il2cpp_codegen_add(((int32_t)(L_379/3)), ((int32_t)12))));
 	}
 
 IL_09ad:
 	{
 		il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-		bool L_378 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___lowGraphic;
-		if (L_378)
+		bool L_380 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___lowGraphic;
+		if (L_380)
 		{
 			goto IL_0a1f;
 		}
 	}
 	{
 		il2cpp_codegen_runtime_class_init_inline(Main_t6125012C4D88701077DD3C4660130C5535730E1E_il2cpp_TypeInfo_var);
-		bool L_379 = ((Main_t6125012C4D88701077DD3C4660130C5535730E1E_StaticFields*)il2cpp_codegen_static_fields_for(Main_t6125012C4D88701077DD3C4660130C5535730E1E_il2cpp_TypeInfo_var))->___isIpod;
-		if (L_379)
+		bool L_381 = ((Main_t6125012C4D88701077DD3C4660130C5535730E1E_StaticFields*)il2cpp_codegen_static_fields_for(Main_t6125012C4D88701077DD3C4660130C5535730E1E_il2cpp_TypeInfo_var))->___isIpod;
+		if (L_381)
 		{
 			goto IL_0a1f;
 		}
 	}
 	{
 		il2cpp_codegen_runtime_class_init_inline(mGraphics_t1DA407CAFB073F74C5A08C04CEE397C0913A9BBE_il2cpp_TypeInfo_var);
-		int32_t L_380 = ((mGraphics_t1DA407CAFB073F74C5A08C04CEE397C0913A9BBE_StaticFields*)il2cpp_codegen_static_fields_for(mGraphics_t1DA407CAFB073F74C5A08C04CEE397C0913A9BBE_il2cpp_TypeInfo_var))->___zoomLevel;
-		if ((((int32_t)L_380) == ((int32_t)1)))
+		int32_t L_382 = ((mGraphics_t1DA407CAFB073F74C5A08C04CEE397C0913A9BBE_StaticFields*)il2cpp_codegen_static_fields_for(mGraphics_t1DA407CAFB073F74C5A08C04CEE397C0913A9BBE_il2cpp_TypeInfo_var))->___zoomLevel;
+		if ((((int32_t)L_382) == ((int32_t)1)))
 		{
 			goto IL_0a1f;
 		}
 	}
 	{
 		il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-		int32_t L_381 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___typeBg;
-		if ((!(((uint32_t)L_381) == ((uint32_t)8))))
+		int32_t L_383 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___typeBg;
+		if ((!(((uint32_t)L_383) == ((uint32_t)8))))
 		{
 			goto IL_09de;
 		}
 	}
 	{
 		il2cpp_codegen_runtime_class_init_inline(GameScr_t7DBA24E06D787249E531A43317C4E2403E4AF7F6_il2cpp_TypeInfo_var);
-		int32_t L_382 = ((GameScr_t7DBA24E06D787249E531A43317C4E2403E4AF7F6_StaticFields*)il2cpp_codegen_static_fields_for(GameScr_t7DBA24E06D787249E531A43317C4E2403E4AF7F6_il2cpp_TypeInfo_var))->___gH2;
-		int32_t L_383 = ((int32_t)il2cpp_codegen_subtract(L_382, ((int32_t)50)));
+		int32_t L_384 = ((GameScr_t7DBA24E06D787249E531A43317C4E2403E4AF7F6_StaticFields*)il2cpp_codegen_static_fields_for(GameScr_t7DBA24E06D787249E531A43317C4E2403E4AF7F6_il2cpp_TypeInfo_var))->___gH2;
+		int32_t L_385 = ((int32_t)il2cpp_codegen_subtract(L_384, ((int32_t)50)));
 		il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-		((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___bgLayer1y = L_383;
-		((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___bgLayer0y = L_383;
+		((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___bgLayer1y = L_385;
+		((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___bgLayer0y = L_385;
 	}
 
 IL_09de:
 	{
 		il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-		int32_t L_384 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___typeBg;
-		if ((!(((uint32_t)L_384) == ((uint32_t)((int32_t)10)))))
+		int32_t L_386 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___typeBg;
+		if ((!(((uint32_t)L_386) == ((uint32_t)((int32_t)10)))))
 		{
 			goto IL_0a07;
 		}
 	}
 	{
 		il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-		ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_385 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
-		NullCheck(L_385);
-		int32_t L_386 = 3;
-		Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_387 = (L_385)->GetAt(static_cast<il2cpp_array_size_t>(L_386));
-		if (!L_387)
+		ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_387 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
+		NullCheck(L_387);
+		int32_t L_388 = 3;
+		Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_389 = (L_387)->GetAt(static_cast<il2cpp_array_size_t>(L_388));
+		if (!L_389)
 		{
 			goto IL_0a07;
 		}
 	}
 	{
 		il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-		int32_t L_388 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___gshouseY;
-		ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_389 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
-		NullCheck(L_389);
-		int32_t L_390 = 3;
-		Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_391 = (L_389)->GetAt(static_cast<il2cpp_array_size_t>(L_390));
+		int32_t L_390 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___gshouseY;
+		ImageU5BU5D_t81AEB0E7716FBD0993208104AF9289B5C8CFC288* L_391 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___imgBG;
+		NullCheck(L_391);
+		int32_t L_392 = 3;
+		Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_393 = (L_391)->GetAt(static_cast<il2cpp_array_size_t>(L_392));
 		il2cpp_codegen_runtime_class_init_inline(mGraphics_t1DA407CAFB073F74C5A08C04CEE397C0913A9BBE_il2cpp_TypeInfo_var);
-		int32_t L_392;
-		L_392 = mGraphics_getImageHeight_mED3A11F0A5DD9EF3C75007686780CB5B78669773(L_391, NULL);
-		((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___gsmountainY = ((int32_t)il2cpp_codegen_subtract(L_388, L_392));
+		int32_t L_394;
+		L_394 = mGraphics_getImageHeight_mED3A11F0A5DD9EF3C75007686780CB5B78669773(L_393, NULL);
+		((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___gsmountainY = ((int32_t)il2cpp_codegen_subtract(L_390, L_394));
 	}
 
 IL_0a07:
 	{
 		il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-		int32_t L_393 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___typeBg;
-		if ((((int32_t)L_393) == ((int32_t)((int32_t)11))))
+		int32_t L_395 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___typeBg;
+		if ((((int32_t)L_395) == ((int32_t)((int32_t)11))))
 		{
 			goto IL_0a19;
 		}
 	}
 	{
 		il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-		int32_t L_394 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___typeBg;
-		if ((!(((uint32_t)L_394) == ((uint32_t)((int32_t)12)))))
+		int32_t L_396 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___typeBg;
+		if ((!(((uint32_t)L_396) == ((uint32_t)((int32_t)12)))))
 		{
 			goto IL_0a1f;
 		}
@@ -26194,8 +26232,8 @@ IL_0a19:
 
 IL_0a1f:
 	{
-		AsyncOperation_tD2789250E4B098DEDA92B366A577E500A92D2D3C* L_395;
-		L_395 = Resources_UnloadUnusedAssets_m4003CD3EBC3AC2738DE9F2960D5BC45818C1F12B(NULL);
+		AsyncOperation_tD2789250E4B098DEDA92B366A577E500A92D2D3C* L_397;
+		L_397 = Resources_UnloadUnusedAssets_m4003CD3EBC3AC2738DE9F2960D5BC45818C1F12B(NULL);
 		il2cpp_codegen_runtime_class_init_inline(GC_t920F9CF6EBB7C787E5010A4352E1B587F356DC58_il2cpp_TypeInfo_var);
 		GC_Collect_m43D435501E4B72E382DB08A0431DE01D550F76A7(NULL);
 		return;
@@ -29251,7 +29289,8 @@ IL_00db_1:
 
 CATCH_00e3:
 	{
-		IL2CPP_POP_ACTIVE_EXCEPTION();
+		Exception_t* L_29 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_00e6;
 	}
 
@@ -29769,14 +29808,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Image_t88AA1A2EF052D8D9F2559D593A4EB7853C3059
 
 CATCH_002a:
 	{
-		IL2CPP_POP_ACTIVE_EXCEPTION();
+		Exception_t* L_7 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_002d;
 	}
 
 IL_002d:
 	{
-		Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_7 = V_0;
-		return L_7;
+		Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_8 = V_0;
+		return L_8;
 	}
 }
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* GameCanvas_loadImage2_m4367AFE83C0063D9ADA362E7C4073BADA83D9EA7 (String_t* ___0_path, const RuntimeMethod* method) 
@@ -29818,14 +29858,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Image_t88AA1A2EF052D8D9F2559D593A4EB7853C3059
 
 CATCH_0018:
 	{
-		IL2CPP_POP_ACTIVE_EXCEPTION();
+		Exception_t* L_5 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_001b;
 	}
 
 IL_001b:
 	{
-		Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_5 = V_0;
-		return L_5;
+		Image_t88AA1A2EF052D8D9F2559D593A4EB7853C305908* L_6 = V_0;
+		return L_6;
 	}
 }
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GameCanvas_startDust_m4830EAAA8EC4916B18EB5DC55CF30AC664ED4D01 (GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE* __this, int32_t ___0_dir, int32_t ___1_x, int32_t ___2_y, const RuntimeMethod* method) 
@@ -31849,27 +31890,28 @@ IL_0648_1:
 
 CATCH_064d:
 	{
-		IL2CPP_POP_ACTIVE_EXCEPTION();
+		Exception_t* L_189 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_0a3a;
 	}
 
 IL_0653:
 	{
 		il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-		InputDlg_t6F73BE4C724386EBC959FAF67DC93E27990D4C83* L_189 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___inputDlg;
-		NullCheck(L_189);
-		TField_t56E19AE85CA63279C53042EF348814217A9F0E70* L_190 = L_189->___tfInput;
+		InputDlg_t6F73BE4C724386EBC959FAF67DC93E27990D4C83* L_190 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___inputDlg;
 		NullCheck(L_190);
-		String_t* L_191;
-		L_191 = TField_getText_mFCD7D323EF26FC195005BA96783EE50137C5A47A_inline(L_190, NULL);
-		V_22 = L_191;
+		TField_t56E19AE85CA63279C53042EF348814217A9F0E70* L_191 = L_190->___tfInput;
+		NullCheck(L_191);
+		String_t* L_192;
+		L_192 = TField_getText_mFCD7D323EF26FC195005BA96783EE50137C5A47A_inline(L_191, NULL);
+		V_22 = L_192;
 		GameCanvas_endDlg_mF330D2BC3ED545241DDA7ACEAEEB80198E8EEC62(NULL);
-		String_t* L_192 = V_22;
-		String_t* L_193 = ((String_t_StaticFields*)il2cpp_codegen_static_fields_for(String_t_il2cpp_TypeInfo_var))->___Empty;
-		NullCheck(L_192);
-		bool L_194;
-		L_194 = String_Equals_mCD5F35DEDCAFE51ACD4E033726FC2EF8DF7E9B4D(L_192, L_193, NULL);
-		if (L_194)
+		String_t* L_193 = V_22;
+		String_t* L_194 = ((String_t_StaticFields*)il2cpp_codegen_static_fields_for(String_t_il2cpp_TypeInfo_var))->___Empty;
+		NullCheck(L_193);
+		bool L_195;
+		L_195 = String_Equals_mCD5F35DEDCAFE51ACD4E033726FC2EF8DF7E9B4D(L_193, L_194, NULL);
+		if (L_195)
 		{
 			goto IL_0a3a;
 		}
@@ -31879,22 +31921,22 @@ IL_0653:
 	try
 	{
 		{
-			String_t* L_195 = V_22;
-			int32_t L_196;
-			L_196 = Int32_Parse_m273CA1A9C7717C99641291A95C543711C0202AF0(L_195, NULL);
-			V_23 = L_196;
-			int32_t L_197 = V_23;
-			if ((((int32_t)L_197) <= ((int32_t)0)))
+			String_t* L_196 = V_22;
+			int32_t L_197;
+			L_197 = Int32_Parse_m273CA1A9C7717C99641291A95C543711C0202AF0(L_196, NULL);
+			V_23 = L_197;
+			int32_t L_198 = V_23;
+			if ((((int32_t)L_198) <= ((int32_t)0)))
 			{
 				goto IL_0695_1;
 			}
 		}
 		{
-			Service_t2E6B9AA4D7E2C20476C716E6AB34F0D5D76F207D* L_198;
-			L_198 = Service_gI_m3CCADAF033AB9D23EEAE06445881D9557028CD32(NULL);
-			int32_t L_199 = V_23;
-			NullCheck(L_198);
-			Service_outputCoinClan_mA3263C52373EB5942A26E28C19E6794BF6BD65A8(L_198, L_199, NULL);
+			Service_t2E6B9AA4D7E2C20476C716E6AB34F0D5D76F207D* L_199;
+			L_199 = Service_gI_m3CCADAF033AB9D23EEAE06445881D9557028CD32(NULL);
+			int32_t L_200 = V_23;
+			NullCheck(L_199);
+			Service_outputCoinClan_mA3263C52373EB5942A26E28C19E6794BF6BD65A8(L_199, L_200, NULL);
 		}
 
 IL_0695_1:
@@ -31914,48 +31956,49 @@ IL_0695_1:
 
 CATCH_069a:
 	{
-		IL2CPP_POP_ACTIVE_EXCEPTION();
+		Exception_t* L_201 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_0a3a;
 	}
 
 IL_06a0:
 	{
-		RuntimeObject* L_200 = ___1_p;
-		int32_t L_201;
-		L_201 = Int32_Parse_m273CA1A9C7717C99641291A95C543711C0202AF0(((String_t*)CastclassSealed((RuntimeObject*)L_200, String_t_il2cpp_TypeInfo_var)), NULL);
-		V_24 = L_201;
+		RuntimeObject* L_202 = ___1_p;
+		int32_t L_203;
+		L_203 = Int32_Parse_m273CA1A9C7717C99641291A95C543711C0202AF0(((String_t*)CastclassSealed((RuntimeObject*)L_202, String_t_il2cpp_TypeInfo_var)), NULL);
+		V_24 = L_203;
 		il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-		InputDlg_t6F73BE4C724386EBC959FAF67DC93E27990D4C83* L_202 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___inputDlg;
-		NullCheck(L_202);
-		TField_t56E19AE85CA63279C53042EF348814217A9F0E70* L_203 = L_202->___tfInput;
-		NullCheck(L_203);
-		String_t* L_204;
-		L_204 = TField_getText_mFCD7D323EF26FC195005BA96783EE50137C5A47A_inline(L_203, NULL);
-		int32_t L_205;
-		L_205 = Int32_Parse_m273CA1A9C7717C99641291A95C543711C0202AF0(L_204, NULL);
-		V_25 = L_205;
+		InputDlg_t6F73BE4C724386EBC959FAF67DC93E27990D4C83* L_204 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___inputDlg;
+		NullCheck(L_204);
+		TField_t56E19AE85CA63279C53042EF348814217A9F0E70* L_205 = L_204->___tfInput;
+		NullCheck(L_205);
+		String_t* L_206;
+		L_206 = TField_getText_mFCD7D323EF26FC195005BA96783EE50137C5A47A_inline(L_205, NULL);
+		int32_t L_207;
+		L_207 = Int32_Parse_m273CA1A9C7717C99641291A95C543711C0202AF0(L_206, NULL);
+		V_25 = L_207;
 		((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___currentDialog = (Dialog_t1A3474C8E604C61E022BDF82747C68A6C1E11972*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___currentDialog), (void*)(Dialog_t1A3474C8E604C61E022BDF82747C68A6C1E11972*)NULL);
-		int32_t L_206 = V_25;
-		if ((((int32_t)L_206) < ((int32_t)1)))
+		int32_t L_208 = V_25;
+		if ((((int32_t)L_208) < ((int32_t)1)))
 		{
 			goto IL_06e4;
 		}
 	}
 	{
-		int32_t L_207 = V_25;
+		int32_t L_209 = V_25;
 		il2cpp_codegen_runtime_class_init_inline(Char_tAD4A836CEB9BA0C6651AEC6622232BACB068836F_il2cpp_TypeInfo_var);
-		Char_tAD4A836CEB9BA0C6651AEC6622232BACB068836F* L_208;
-		L_208 = Char_getMyChar_mC969DEABC127EBE7A4F94A26AA58D3AF8B814745(NULL);
-		NullCheck(L_208);
-		ItemU5BU5D_t4DD3B0CDED4FDEE29D6C29225CED0468C194295B* L_209 = L_208->___arrItemBag;
-		int32_t L_210 = V_24;
-		NullCheck(L_209);
-		int32_t L_211 = L_210;
-		Item_tFAF77888D49883A321EB596A7D93CB5615D37E95* L_212 = (L_209)->GetAt(static_cast<il2cpp_array_size_t>(L_211));
-		NullCheck(L_212);
-		int32_t L_213 = L_212->___quantity;
-		if ((((int32_t)L_207) < ((int32_t)L_213)))
+		Char_tAD4A836CEB9BA0C6651AEC6622232BACB068836F* L_210;
+		L_210 = Char_getMyChar_mC969DEABC127EBE7A4F94A26AA58D3AF8B814745(NULL);
+		NullCheck(L_210);
+		ItemU5BU5D_t4DD3B0CDED4FDEE29D6C29225CED0468C194295B* L_211 = L_210->___arrItemBag;
+		int32_t L_212 = V_24;
+		NullCheck(L_211);
+		int32_t L_213 = L_212;
+		Item_tFAF77888D49883A321EB596A7D93CB5615D37E95* L_214 = (L_211)->GetAt(static_cast<il2cpp_array_size_t>(L_213));
+		NullCheck(L_214);
+		int32_t L_215 = L_214->___quantity;
+		if ((((int32_t)L_209) < ((int32_t)L_215)))
 		{
 			goto IL_06ef;
 		}
@@ -31964,72 +32007,72 @@ IL_06a0:
 IL_06e4:
 	{
 		il2cpp_codegen_runtime_class_init_inline(mResources_t3D48DAF9643E86DDEC268272363A2522D4D80FE8_il2cpp_TypeInfo_var);
-		String_t* L_214 = ((mResources_t3D48DAF9643E86DDEC268272363A2522D4D80FE8_StaticFields*)il2cpp_codegen_static_fields_for(mResources_t3D48DAF9643E86DDEC268272363A2522D4D80FE8_il2cpp_TypeInfo_var))->___INVALID_NUMSPLIT;
+		String_t* L_216 = ((mResources_t3D48DAF9643E86DDEC268272363A2522D4D80FE8_StaticFields*)il2cpp_codegen_static_fields_for(mResources_t3D48DAF9643E86DDEC268272363A2522D4D80FE8_il2cpp_TypeInfo_var))->___INVALID_NUMSPLIT;
 		il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-		GameCanvas_startOKDlg_mE90D8FA242593766F2C9B055069F898DF654E1EB(L_214, NULL);
+		GameCanvas_startOKDlg_mE90D8FA242593766F2C9B055069F898DF654E1EB(L_216, NULL);
 		return;
 	}
 
 IL_06ef:
 	{
-		Service_t2E6B9AA4D7E2C20476C716E6AB34F0D5D76F207D* L_215;
-		L_215 = Service_gI_m3CCADAF033AB9D23EEAE06445881D9557028CD32(NULL);
-		int32_t L_216 = V_24;
-		int32_t L_217 = V_25;
-		NullCheck(L_215);
-		Service_inputNumSplit_m4266E6A25B5206ED6E6A3EB009DE8337EA87AD8D(L_215, L_216, L_217, NULL);
+		Service_t2E6B9AA4D7E2C20476C716E6AB34F0D5D76F207D* L_217;
+		L_217 = Service_gI_m3CCADAF033AB9D23EEAE06445881D9557028CD32(NULL);
+		int32_t L_218 = V_24;
+		int32_t L_219 = V_25;
+		NullCheck(L_217);
+		Service_inputNumSplit_m4266E6A25B5206ED6E6A3EB009DE8337EA87AD8D(L_217, L_218, L_219, NULL);
 		return;
 	}
 
 IL_06fe:
 	{
 		il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-		InputDlg_t6F73BE4C724386EBC959FAF67DC93E27990D4C83* L_218 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___inputDlg;
-		NullCheck(L_218);
-		TField_t56E19AE85CA63279C53042EF348814217A9F0E70* L_219 = L_218->___tfInput;
-		NullCheck(L_219);
-		TField_setMaxTextLenght_m61EBFB02EBBFD04345FCF29A2FE30D03120575FD_inline(L_219, 6, NULL);
 		InputDlg_t6F73BE4C724386EBC959FAF67DC93E27990D4C83* L_220 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___inputDlg;
-		il2cpp_codegen_runtime_class_init_inline(mResources_t3D48DAF9643E86DDEC268272363A2522D4D80FE8_il2cpp_TypeInfo_var);
-		String_t* L_221 = ((mResources_t3D48DAF9643E86DDEC268272363A2522D4D80FE8_StaticFields*)il2cpp_codegen_static_fields_for(mResources_t3D48DAF9643E86DDEC268272363A2522D4D80FE8_il2cpp_TypeInfo_var))->___INPUT_PRIVATE_PASS;
-		String_t* L_222 = ((mResources_t3D48DAF9643E86DDEC268272363A2522D4D80FE8_StaticFields*)il2cpp_codegen_static_fields_for(mResources_t3D48DAF9643E86DDEC268272363A2522D4D80FE8_il2cpp_TypeInfo_var))->___ACCEPT;
-		GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE* L_223 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___instance;
-		Command_tC5575D51036CBC79804FB725177C7C6CC3F8C8A1* L_224 = (Command_tC5575D51036CBC79804FB725177C7C6CC3F8C8A1*)il2cpp_codegen_object_new(Command_tC5575D51036CBC79804FB725177C7C6CC3F8C8A1_il2cpp_TypeInfo_var);
-		Command__ctor_m8EFC72AD8087CE3EFDD2AF9864C76C1C399810ED(L_224, L_222, L_223, ((int32_t)888361), NULL, NULL);
-		il2cpp_codegen_runtime_class_init_inline(TField_t56E19AE85CA63279C53042EF348814217A9F0E70_il2cpp_TypeInfo_var);
-		int32_t L_225 = ((TField_t56E19AE85CA63279C53042EF348814217A9F0E70_StaticFields*)il2cpp_codegen_static_fields_for(TField_t56E19AE85CA63279C53042EF348814217A9F0E70_il2cpp_TypeInfo_var))->___INPUT_TYPE_NUMERIC;
 		NullCheck(L_220);
-		InputDlg_show_m83EC1651520EB88F91ED1B67B423DA507B5F63CE(L_220, L_221, L_224, L_225, NULL);
+		TField_t56E19AE85CA63279C53042EF348814217A9F0E70* L_221 = L_220->___tfInput;
+		NullCheck(L_221);
+		TField_setMaxTextLenght_m61EBFB02EBBFD04345FCF29A2FE30D03120575FD_inline(L_221, 6, NULL);
+		InputDlg_t6F73BE4C724386EBC959FAF67DC93E27990D4C83* L_222 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___inputDlg;
+		il2cpp_codegen_runtime_class_init_inline(mResources_t3D48DAF9643E86DDEC268272363A2522D4D80FE8_il2cpp_TypeInfo_var);
+		String_t* L_223 = ((mResources_t3D48DAF9643E86DDEC268272363A2522D4D80FE8_StaticFields*)il2cpp_codegen_static_fields_for(mResources_t3D48DAF9643E86DDEC268272363A2522D4D80FE8_il2cpp_TypeInfo_var))->___INPUT_PRIVATE_PASS;
+		String_t* L_224 = ((mResources_t3D48DAF9643E86DDEC268272363A2522D4D80FE8_StaticFields*)il2cpp_codegen_static_fields_for(mResources_t3D48DAF9643E86DDEC268272363A2522D4D80FE8_il2cpp_TypeInfo_var))->___ACCEPT;
+		GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE* L_225 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___instance;
+		Command_tC5575D51036CBC79804FB725177C7C6CC3F8C8A1* L_226 = (Command_tC5575D51036CBC79804FB725177C7C6CC3F8C8A1*)il2cpp_codegen_object_new(Command_tC5575D51036CBC79804FB725177C7C6CC3F8C8A1_il2cpp_TypeInfo_var);
+		Command__ctor_m8EFC72AD8087CE3EFDD2AF9864C76C1C399810ED(L_226, L_224, L_225, ((int32_t)888361), NULL, NULL);
+		il2cpp_codegen_runtime_class_init_inline(TField_t56E19AE85CA63279C53042EF348814217A9F0E70_il2cpp_TypeInfo_var);
+		int32_t L_227 = ((TField_t56E19AE85CA63279C53042EF348814217A9F0E70_StaticFields*)il2cpp_codegen_static_fields_for(TField_t56E19AE85CA63279C53042EF348814217A9F0E70_il2cpp_TypeInfo_var))->___INPUT_TYPE_NUMERIC;
+		NullCheck(L_222);
+		InputDlg_show_m83EC1651520EB88F91ED1B67B423DA507B5F63CE(L_222, L_223, L_226, L_227, NULL);
 		return;
 	}
 
 IL_0738:
 	{
 		il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-		InputDlg_t6F73BE4C724386EBC959FAF67DC93E27990D4C83* L_226 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___inputDlg;
-		NullCheck(L_226);
-		TField_t56E19AE85CA63279C53042EF348814217A9F0E70* L_227 = L_226->___tfInput;
-		NullCheck(L_227);
-		String_t* L_228;
-		L_228 = TField_getText_mFCD7D323EF26FC195005BA96783EE50137C5A47A_inline(L_227, NULL);
-		V_26 = L_228;
-		GameCanvas_endDlg_mF330D2BC3ED545241DDA7ACEAEEB80198E8EEC62(NULL);
-		String_t* L_229 = V_26;
+		InputDlg_t6F73BE4C724386EBC959FAF67DC93E27990D4C83* L_228 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___inputDlg;
+		NullCheck(L_228);
+		TField_t56E19AE85CA63279C53042EF348814217A9F0E70* L_229 = L_228->___tfInput;
 		NullCheck(L_229);
-		int32_t L_230;
-		L_230 = String_get_Length_m42625D67623FA5CC7A44D47425CE86FB946542D2_inline(L_229, NULL);
-		if ((((int32_t)L_230) < ((int32_t)6)))
+		String_t* L_230;
+		L_230 = TField_getText_mFCD7D323EF26FC195005BA96783EE50137C5A47A_inline(L_229, NULL);
+		V_26 = L_230;
+		GameCanvas_endDlg_mF330D2BC3ED545241DDA7ACEAEEB80198E8EEC62(NULL);
+		String_t* L_231 = V_26;
+		NullCheck(L_231);
+		int32_t L_232;
+		L_232 = String_get_Length_m42625D67623FA5CC7A44D47425CE86FB946542D2_inline(L_231, NULL);
+		if ((((int32_t)L_232) < ((int32_t)6)))
 		{
 			goto IL_0766;
 		}
 	}
 	{
-		String_t* L_231 = V_26;
-		String_t* L_232 = ((String_t_StaticFields*)il2cpp_codegen_static_fields_for(String_t_il2cpp_TypeInfo_var))->___Empty;
-		NullCheck(L_231);
-		bool L_233;
-		L_233 = String_Equals_mCD5F35DEDCAFE51ACD4E033726FC2EF8DF7E9B4D(L_231, L_232, NULL);
-		if (!L_233)
+		String_t* L_233 = V_26;
+		String_t* L_234 = ((String_t_StaticFields*)il2cpp_codegen_static_fields_for(String_t_il2cpp_TypeInfo_var))->___Empty;
+		NullCheck(L_233);
+		bool L_235;
+		L_235 = String_Equals_mCD5F35DEDCAFE51ACD4E033726FC2EF8DF7E9B4D(L_233, L_234, NULL);
+		if (!L_235)
 		{
 			goto IL_0771;
 		}
@@ -32038,9 +32081,9 @@ IL_0738:
 IL_0766:
 	{
 		il2cpp_codegen_runtime_class_init_inline(mResources_t3D48DAF9643E86DDEC268272363A2522D4D80FE8_il2cpp_TypeInfo_var);
-		String_t* L_234 = ((mResources_t3D48DAF9643E86DDEC268272363A2522D4D80FE8_StaticFields*)il2cpp_codegen_static_fields_for(mResources_t3D48DAF9643E86DDEC268272363A2522D4D80FE8_il2cpp_TypeInfo_var))->___ALERT_PRIVATE_PASS_1;
+		String_t* L_236 = ((mResources_t3D48DAF9643E86DDEC268272363A2522D4D80FE8_StaticFields*)il2cpp_codegen_static_fields_for(mResources_t3D48DAF9643E86DDEC268272363A2522D4D80FE8_il2cpp_TypeInfo_var))->___ALERT_PRIVATE_PASS_1;
 		il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-		GameCanvas_startOKDlg_mE90D8FA242593766F2C9B055069F898DF654E1EB(L_234, NULL);
+		GameCanvas_startOKDlg_mE90D8FA242593766F2C9B055069F898DF654E1EB(L_236, NULL);
 		return;
 	}
 
@@ -32049,13 +32092,13 @@ IL_0771:
 	}
 	try
 	{
-		Service_t2E6B9AA4D7E2C20476C716E6AB34F0D5D76F207D* L_235;
-		L_235 = Service_gI_m3CCADAF033AB9D23EEAE06445881D9557028CD32(NULL);
-		String_t* L_236 = V_26;
-		int32_t L_237;
-		L_237 = Int32_Parse_m273CA1A9C7717C99641291A95C543711C0202AF0(L_236, NULL);
-		NullCheck(L_235);
-		Service_activeAccProtect_m39180815BC984C296E1556C65B1233351A8DA4E1(L_235, L_237, NULL);
+		Service_t2E6B9AA4D7E2C20476C716E6AB34F0D5D76F207D* L_237;
+		L_237 = Service_gI_m3CCADAF033AB9D23EEAE06445881D9557028CD32(NULL);
+		String_t* L_238 = V_26;
+		int32_t L_239;
+		L_239 = Int32_Parse_m273CA1A9C7717C99641291A95C543711C0202AF0(L_238, NULL);
+		NullCheck(L_237);
+		Service_activeAccProtect_m39180815BC984C296E1556C65B1233351A8DA4E1(L_237, L_239, NULL);
 		goto IL_0a3a;
 	}
 	catch(Il2CppExceptionWrapper& e)
@@ -32070,43 +32113,44 @@ IL_0771:
 
 CATCH_0788:
 	{
+		Exception_t* L_240 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
 		il2cpp_codegen_runtime_class_init_inline(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&mResources_t3D48DAF9643E86DDEC268272363A2522D4D80FE8_il2cpp_TypeInfo_var)));
-		String_t* L_238 = ((mResources_t3D48DAF9643E86DDEC268272363A2522D4D80FE8_StaticFields*)il2cpp_codegen_static_fields_for(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&mResources_t3D48DAF9643E86DDEC268272363A2522D4D80FE8_il2cpp_TypeInfo_var))))->___ALERT_PRIVATE_PASS_2;
+		String_t* L_241 = ((mResources_t3D48DAF9643E86DDEC268272363A2522D4D80FE8_StaticFields*)il2cpp_codegen_static_fields_for(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&mResources_t3D48DAF9643E86DDEC268272363A2522D4D80FE8_il2cpp_TypeInfo_var))))->___ALERT_PRIVATE_PASS_2;
 		il2cpp_codegen_runtime_class_init_inline(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var)));
-		GameCanvas_startOKDlg_mE90D8FA242593766F2C9B055069F898DF654E1EB(L_238, NULL);
-		IL2CPP_POP_ACTIVE_EXCEPTION();
+		GameCanvas_startOKDlg_mE90D8FA242593766F2C9B055069F898DF654E1EB(L_241, NULL);
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_0a3a;
 	}
 
 IL_0798:
 	{
 		il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-		InputDlg_t6F73BE4C724386EBC959FAF67DC93E27990D4C83* L_239 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___inputDlg;
-		NullCheck(L_239);
-		TField_t56E19AE85CA63279C53042EF348814217A9F0E70* L_240 = L_239->___tfInput;
-		NullCheck(L_240);
-		String_t* L_241;
-		L_241 = TField_getText_mFCD7D323EF26FC195005BA96783EE50137C5A47A_inline(L_240, NULL);
-		V_27 = L_241;
 		InputDlg_t6F73BE4C724386EBC959FAF67DC93E27990D4C83* L_242 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___inputDlg;
 		NullCheck(L_242);
 		TField_t56E19AE85CA63279C53042EF348814217A9F0E70* L_243 = L_242->___tfInput;
 		NullCheck(L_243);
-		TField_setMaxTextLenght_m61EBFB02EBBFD04345FCF29A2FE30D03120575FD_inline(L_243, ((int32_t)500), NULL);
+		String_t* L_244;
+		L_244 = TField_getText_mFCD7D323EF26FC195005BA96783EE50137C5A47A_inline(L_243, NULL);
+		V_27 = L_244;
+		InputDlg_t6F73BE4C724386EBC959FAF67DC93E27990D4C83* L_245 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___inputDlg;
+		NullCheck(L_245);
+		TField_t56E19AE85CA63279C53042EF348814217A9F0E70* L_246 = L_245->___tfInput;
+		NullCheck(L_246);
+		TField_setMaxTextLenght_m61EBFB02EBBFD04345FCF29A2FE30D03120575FD_inline(L_246, ((int32_t)500), NULL);
 		GameCanvas_endDlg_mF330D2BC3ED545241DDA7ACEAEEB80198E8EEC62(NULL);
 	}
 	try
 	{
-		Service_t2E6B9AA4D7E2C20476C716E6AB34F0D5D76F207D* L_244;
-		L_244 = Service_gI_m3CCADAF033AB9D23EEAE06445881D9557028CD32(NULL);
-		String_t* L_245 = V_27;
-		NullCheck(L_245);
-		String_t* L_246;
-		L_246 = String_Trim_mCD6D8C6D4CFD15225D12DB7D3E0544CA80FB8DA5(L_245, NULL);
-		int32_t L_247;
-		L_247 = Int32_Parse_m273CA1A9C7717C99641291A95C543711C0202AF0(L_246, NULL);
-		NullCheck(L_244);
-		Service_openLockAccProtect_mA917329EA5B1675895C66B60D10CFCB527254D40(L_244, L_247, NULL);
+		Service_t2E6B9AA4D7E2C20476C716E6AB34F0D5D76F207D* L_247;
+		L_247 = Service_gI_m3CCADAF033AB9D23EEAE06445881D9557028CD32(NULL);
+		String_t* L_248 = V_27;
+		NullCheck(L_248);
+		String_t* L_249;
+		L_249 = String_Trim_mCD6D8C6D4CFD15225D12DB7D3E0544CA80FB8DA5(L_248, NULL);
+		int32_t L_250;
+		L_250 = Int32_Parse_m273CA1A9C7717C99641291A95C543711C0202AF0(L_249, NULL);
+		NullCheck(L_247);
+		Service_openLockAccProtect_mA917329EA5B1675895C66B60D10CFCB527254D40(L_247, L_250, NULL);
 		goto IL_0a3a;
 	}
 	catch(Il2CppExceptionWrapper& e)
@@ -32121,49 +32165,50 @@ IL_0798:
 
 CATCH_07dd:
 	{
-		IL2CPP_POP_ACTIVE_EXCEPTION();
+		Exception_t* L_251 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_0a3a;
 	}
 
 IL_07e3:
 	{
 		il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-		Input2Dlg_t72D7E4D04628F5154808C46D1F0B79DF94A950BF* L_248 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___input2Dlg;
-		NullCheck(L_248);
-		TField_t56E19AE85CA63279C53042EF348814217A9F0E70* L_249 = L_248->___tfInput;
-		NullCheck(L_249);
-		String_t* L_250;
-		L_250 = TField_getText_mFCD7D323EF26FC195005BA96783EE50137C5A47A_inline(L_249, NULL);
-		NullCheck(L_250);
-		String_t* L_251;
-		L_251 = String_Trim_mCD6D8C6D4CFD15225D12DB7D3E0544CA80FB8DA5(L_250, NULL);
-		V_28 = L_251;
 		Input2Dlg_t72D7E4D04628F5154808C46D1F0B79DF94A950BF* L_252 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___input2Dlg;
 		NullCheck(L_252);
-		TField_t56E19AE85CA63279C53042EF348814217A9F0E70* L_253 = L_252->___tfInput2;
+		TField_t56E19AE85CA63279C53042EF348814217A9F0E70* L_253 = L_252->___tfInput;
 		NullCheck(L_253);
 		String_t* L_254;
 		L_254 = TField_getText_mFCD7D323EF26FC195005BA96783EE50137C5A47A_inline(L_253, NULL);
 		NullCheck(L_254);
 		String_t* L_255;
 		L_255 = String_Trim_mCD6D8C6D4CFD15225D12DB7D3E0544CA80FB8DA5(L_254, NULL);
-		V_29 = L_255;
-		GameCanvas_endDlg_mF330D2BC3ED545241DDA7ACEAEEB80198E8EEC62(NULL);
-		String_t* L_256 = V_28;
+		V_28 = L_255;
+		Input2Dlg_t72D7E4D04628F5154808C46D1F0B79DF94A950BF* L_256 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___input2Dlg;
 		NullCheck(L_256);
-		int32_t L_257;
-		L_257 = String_get_Length_m42625D67623FA5CC7A44D47425CE86FB946542D2_inline(L_256, NULL);
-		if ((((int32_t)L_257) < ((int32_t)6)))
+		TField_t56E19AE85CA63279C53042EF348814217A9F0E70* L_257 = L_256->___tfInput2;
+		NullCheck(L_257);
+		String_t* L_258;
+		L_258 = TField_getText_mFCD7D323EF26FC195005BA96783EE50137C5A47A_inline(L_257, NULL);
+		NullCheck(L_258);
+		String_t* L_259;
+		L_259 = String_Trim_mCD6D8C6D4CFD15225D12DB7D3E0544CA80FB8DA5(L_258, NULL);
+		V_29 = L_259;
+		GameCanvas_endDlg_mF330D2BC3ED545241DDA7ACEAEEB80198E8EEC62(NULL);
+		String_t* L_260 = V_28;
+		NullCheck(L_260);
+		int32_t L_261;
+		L_261 = String_get_Length_m42625D67623FA5CC7A44D47425CE86FB946542D2_inline(L_260, NULL);
+		if ((((int32_t)L_261) < ((int32_t)6)))
 		{
 			goto IL_0828;
 		}
 	}
 	{
-		String_t* L_258 = V_29;
-		NullCheck(L_258);
-		int32_t L_259;
-		L_259 = String_get_Length_m42625D67623FA5CC7A44D47425CE86FB946542D2_inline(L_258, NULL);
-		if ((((int32_t)L_259) >= ((int32_t)6)))
+		String_t* L_262 = V_29;
+		NullCheck(L_262);
+		int32_t L_263;
+		L_263 = String_get_Length_m42625D67623FA5CC7A44D47425CE86FB946542D2_inline(L_262, NULL);
+		if ((((int32_t)L_263) >= ((int32_t)6)))
 		{
 			goto IL_0833;
 		}
@@ -32172,9 +32217,9 @@ IL_07e3:
 IL_0828:
 	{
 		il2cpp_codegen_runtime_class_init_inline(mResources_t3D48DAF9643E86DDEC268272363A2522D4D80FE8_il2cpp_TypeInfo_var);
-		String_t* L_260 = ((mResources_t3D48DAF9643E86DDEC268272363A2522D4D80FE8_StaticFields*)il2cpp_codegen_static_fields_for(mResources_t3D48DAF9643E86DDEC268272363A2522D4D80FE8_il2cpp_TypeInfo_var))->___ALERT_PRIVATE_PASS_1;
+		String_t* L_264 = ((mResources_t3D48DAF9643E86DDEC268272363A2522D4D80FE8_StaticFields*)il2cpp_codegen_static_fields_for(mResources_t3D48DAF9643E86DDEC268272363A2522D4D80FE8_il2cpp_TypeInfo_var))->___ALERT_PRIVATE_PASS_1;
 		il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-		GameCanvas_startOKDlg_mE90D8FA242593766F2C9B055069F898DF654E1EB(L_260, NULL);
+		GameCanvas_startOKDlg_mE90D8FA242593766F2C9B055069F898DF654E1EB(L_264, NULL);
 		return;
 	}
 
@@ -32184,23 +32229,23 @@ IL_0833:
 	try
 	{
 		{
-			String_t* L_261 = V_28;
-			int32_t L_262;
-			L_262 = Int32_Parse_m273CA1A9C7717C99641291A95C543711C0202AF0(L_261, NULL);
-			V_30 = L_262;
-			String_t* L_263 = V_29;
-			int32_t L_264;
-			L_264 = Int32_Parse_m273CA1A9C7717C99641291A95C543711C0202AF0(L_263, NULL);
-			V_31 = L_264;
-			int32_t L_265 = V_30;
-			if ((((int32_t)L_265) < ((int32_t)((int32_t)99999))))
+			String_t* L_265 = V_28;
+			int32_t L_266;
+			L_266 = Int32_Parse_m273CA1A9C7717C99641291A95C543711C0202AF0(L_265, NULL);
+			V_30 = L_266;
+			String_t* L_267 = V_29;
+			int32_t L_268;
+			L_268 = Int32_Parse_m273CA1A9C7717C99641291A95C543711C0202AF0(L_267, NULL);
+			V_31 = L_268;
+			int32_t L_269 = V_30;
+			if ((((int32_t)L_269) < ((int32_t)((int32_t)99999))))
 			{
 				goto IL_0858_1;
 			}
 		}
 		{
-			int32_t L_266 = V_31;
-			if ((((int32_t)L_266) >= ((int32_t)((int32_t)99999))))
+			int32_t L_270 = V_31;
+			if ((((int32_t)L_270) >= ((int32_t)((int32_t)99999))))
 			{
 				goto IL_0864_1;
 			}
@@ -32209,20 +32254,20 @@ IL_0833:
 IL_0858_1:
 		{
 			il2cpp_codegen_runtime_class_init_inline(mResources_t3D48DAF9643E86DDEC268272363A2522D4D80FE8_il2cpp_TypeInfo_var);
-			String_t* L_267 = ((mResources_t3D48DAF9643E86DDEC268272363A2522D4D80FE8_StaticFields*)il2cpp_codegen_static_fields_for(mResources_t3D48DAF9643E86DDEC268272363A2522D4D80FE8_il2cpp_TypeInfo_var))->___ALERT_PRIVATE_PASS_3;
+			String_t* L_271 = ((mResources_t3D48DAF9643E86DDEC268272363A2522D4D80FE8_StaticFields*)il2cpp_codegen_static_fields_for(mResources_t3D48DAF9643E86DDEC268272363A2522D4D80FE8_il2cpp_TypeInfo_var))->___ALERT_PRIVATE_PASS_3;
 			il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-			GameCanvas_startOKDlg_mE90D8FA242593766F2C9B055069F898DF654E1EB(L_267, NULL);
+			GameCanvas_startOKDlg_mE90D8FA242593766F2C9B055069F898DF654E1EB(L_271, NULL);
 			goto IL_0872_1;
 		}
 
 IL_0864_1:
 		{
-			Service_t2E6B9AA4D7E2C20476C716E6AB34F0D5D76F207D* L_268;
-			L_268 = Service_gI_m3CCADAF033AB9D23EEAE06445881D9557028CD32(NULL);
-			int32_t L_269 = V_30;
-			int32_t L_270 = V_31;
-			NullCheck(L_268);
-			Service_updateActive_mE917921565CC83CC83633A5E7FE7197E0AA34BD4(L_268, L_269, L_270, NULL);
+			Service_t2E6B9AA4D7E2C20476C716E6AB34F0D5D76F207D* L_272;
+			L_272 = Service_gI_m3CCADAF033AB9D23EEAE06445881D9557028CD32(NULL);
+			int32_t L_273 = V_30;
+			int32_t L_274 = V_31;
+			NullCheck(L_272);
+			Service_updateActive_mE917921565CC83CC83633A5E7FE7197E0AA34BD4(L_272, L_273, L_274, NULL);
 		}
 
 IL_0872_1:
@@ -32242,36 +32287,37 @@ IL_0872_1:
 
 CATCH_0877:
 	{
+		Exception_t* L_275 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
 		il2cpp_codegen_runtime_class_init_inline(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&mResources_t3D48DAF9643E86DDEC268272363A2522D4D80FE8_il2cpp_TypeInfo_var)));
-		String_t* L_271 = ((mResources_t3D48DAF9643E86DDEC268272363A2522D4D80FE8_StaticFields*)il2cpp_codegen_static_fields_for(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&mResources_t3D48DAF9643E86DDEC268272363A2522D4D80FE8_il2cpp_TypeInfo_var))))->___ALERT_PRIVATE_PASS_2;
+		String_t* L_276 = ((mResources_t3D48DAF9643E86DDEC268272363A2522D4D80FE8_StaticFields*)il2cpp_codegen_static_fields_for(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&mResources_t3D48DAF9643E86DDEC268272363A2522D4D80FE8_il2cpp_TypeInfo_var))))->___ALERT_PRIVATE_PASS_2;
 		il2cpp_codegen_runtime_class_init_inline(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var)));
-		GameCanvas_startOKDlg_mE90D8FA242593766F2C9B055069F898DF654E1EB(L_271, NULL);
-		IL2CPP_POP_ACTIVE_EXCEPTION();
+		GameCanvas_startOKDlg_mE90D8FA242593766F2C9B055069F898DF654E1EB(L_276, NULL);
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_0a3a;
 	}
 
 IL_0887:
 	{
 		il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-		InputDlg_t6F73BE4C724386EBC959FAF67DC93E27990D4C83* L_272 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___inputDlg;
-		NullCheck(L_272);
-		TField_t56E19AE85CA63279C53042EF348814217A9F0E70* L_273 = L_272->___tfInput;
-		NullCheck(L_273);
-		String_t* L_274;
-		L_274 = TField_getText_mFCD7D323EF26FC195005BA96783EE50137C5A47A_inline(L_273, NULL);
-		V_32 = L_274;
+		InputDlg_t6F73BE4C724386EBC959FAF67DC93E27990D4C83* L_277 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___inputDlg;
+		NullCheck(L_277);
+		TField_t56E19AE85CA63279C53042EF348814217A9F0E70* L_278 = L_277->___tfInput;
+		NullCheck(L_278);
+		String_t* L_279;
+		L_279 = TField_getText_mFCD7D323EF26FC195005BA96783EE50137C5A47A_inline(L_278, NULL);
+		V_32 = L_279;
 		GameCanvas_endDlg_mF330D2BC3ED545241DDA7ACEAEEB80198E8EEC62(NULL);
 	}
 	try
 	{
-		String_t* L_275 = V_32;
-		int32_t L_276;
-		L_276 = Int32_Parse_m273CA1A9C7717C99641291A95C543711C0202AF0(L_275, NULL);
+		String_t* L_280 = V_32;
+		int32_t L_281;
+		L_281 = Int32_Parse_m273CA1A9C7717C99641291A95C543711C0202AF0(L_280, NULL);
 		il2cpp_codegen_runtime_class_init_inline(mResources_t3D48DAF9643E86DDEC268272363A2522D4D80FE8_il2cpp_TypeInfo_var);
-		String_t* L_277 = ((mResources_t3D48DAF9643E86DDEC268272363A2522D4D80FE8_StaticFields*)il2cpp_codegen_static_fields_for(mResources_t3D48DAF9643E86DDEC268272363A2522D4D80FE8_il2cpp_TypeInfo_var))->___CANCEL_PROTECT;
-		String_t* L_278 = V_32;
+		String_t* L_282 = ((mResources_t3D48DAF9643E86DDEC268272363A2522D4D80FE8_StaticFields*)il2cpp_codegen_static_fields_for(mResources_t3D48DAF9643E86DDEC268272363A2522D4D80FE8_il2cpp_TypeInfo_var))->___CANCEL_PROTECT;
+		String_t* L_283 = V_32;
 		il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-		GameCanvas_startYesNoDlg_m513493D2DC6AF1E2B0275D459B133002694292AF(L_277, ((int32_t)888391), L_278, ((int32_t)8882), NULL, NULL);
+		GameCanvas_startYesNoDlg_m513493D2DC6AF1E2B0275D459B133002694292AF(L_282, ((int32_t)888391), L_283, ((int32_t)8882), NULL, NULL);
 		goto IL_0a3a;
 	}
 	catch(Il2CppExceptionWrapper& e)
@@ -32286,13 +32332,14 @@ IL_0887:
 
 CATCH_08c1:
 	{
+		Exception_t* L_284 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
 		il2cpp_codegen_runtime_class_init_inline(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&mResources_t3D48DAF9643E86DDEC268272363A2522D4D80FE8_il2cpp_TypeInfo_var)));
-		String_t* L_279 = ((mResources_t3D48DAF9643E86DDEC268272363A2522D4D80FE8_StaticFields*)il2cpp_codegen_static_fields_for(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&mResources_t3D48DAF9643E86DDEC268272363A2522D4D80FE8_il2cpp_TypeInfo_var))))->___ALERT_PRIVATE_PASS_4;
+		String_t* L_285 = ((mResources_t3D48DAF9643E86DDEC268272363A2522D4D80FE8_StaticFields*)il2cpp_codegen_static_fields_for(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&mResources_t3D48DAF9643E86DDEC268272363A2522D4D80FE8_il2cpp_TypeInfo_var))))->___ALERT_PRIVATE_PASS_4;
 		il2cpp_codegen_runtime_class_init_inline(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&mFont_tACAC801D855571BA75D16FF2511EB748DFEA9BE7_il2cpp_TypeInfo_var)));
-		mFont_tACAC801D855571BA75D16FF2511EB748DFEA9BE7* L_280 = ((mFont_tACAC801D855571BA75D16FF2511EB748DFEA9BE7_StaticFields*)il2cpp_codegen_static_fields_for(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&mFont_tACAC801D855571BA75D16FF2511EB748DFEA9BE7_il2cpp_TypeInfo_var))))->___tahoma_7_yellow;
+		mFont_tACAC801D855571BA75D16FF2511EB748DFEA9BE7* L_286 = ((mFont_tACAC801D855571BA75D16FF2511EB748DFEA9BE7_StaticFields*)il2cpp_codegen_static_fields_for(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&mFont_tACAC801D855571BA75D16FF2511EB748DFEA9BE7_il2cpp_TypeInfo_var))))->___tahoma_7_yellow;
 		il2cpp_codegen_runtime_class_init_inline(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&InfoMe_t3EC5B6678C6354BF1BF4C1AAFAE66BB988B428C9_il2cpp_TypeInfo_var)));
-		InfoMe_addInfo_m6DFFE4FB3B7907A44F333F20EDE9A3FDA8D9A9C2(L_279, ((int32_t)20), L_280, NULL);
-		IL2CPP_POP_ACTIVE_EXCEPTION();
+		InfoMe_addInfo_m6DFFE4FB3B7907A44F333F20EDE9A3FDA8D9A9C2(L_285, ((int32_t)20), L_286, NULL);
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_0a3a;
 	}
 
@@ -32303,15 +32350,15 @@ IL_08d8:
 	{
 		il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
 		GameCanvas_endDlg_mF330D2BC3ED545241DDA7ACEAEEB80198E8EEC62(NULL);
-		RuntimeObject* L_281 = ___1_p;
-		int32_t L_282;
-		L_282 = Int32_Parse_m273CA1A9C7717C99641291A95C543711C0202AF0(((String_t*)CastclassSealed((RuntimeObject*)L_281, String_t_il2cpp_TypeInfo_var)), NULL);
-		V_33 = L_282;
-		Service_t2E6B9AA4D7E2C20476C716E6AB34F0D5D76F207D* L_283;
-		L_283 = Service_gI_m3CCADAF033AB9D23EEAE06445881D9557028CD32(NULL);
-		int32_t L_284 = V_33;
-		NullCheck(L_283);
-		Service_clearAccProtect_mD6635E7C94DF7BA99A7DCF6DCD222B0B16E0953F(L_283, L_284, NULL);
+		RuntimeObject* L_287 = ___1_p;
+		int32_t L_288;
+		L_288 = Int32_Parse_m273CA1A9C7717C99641291A95C543711C0202AF0(((String_t*)CastclassSealed((RuntimeObject*)L_287, String_t_il2cpp_TypeInfo_var)), NULL);
+		V_33 = L_288;
+		Service_t2E6B9AA4D7E2C20476C716E6AB34F0D5D76F207D* L_289;
+		L_289 = Service_gI_m3CCADAF033AB9D23EEAE06445881D9557028CD32(NULL);
+		int32_t L_290 = V_33;
+		NullCheck(L_289);
+		Service_clearAccProtect_mD6635E7C94DF7BA99A7DCF6DCD222B0B16E0953F(L_289, L_290, NULL);
 		goto IL_0a3a;
 	}
 	catch(Il2CppExceptionWrapper& e)
@@ -32326,87 +32373,88 @@ IL_08d8:
 
 CATCH_08fc:
 	{
-		IL2CPP_POP_ACTIVE_EXCEPTION();
+		Exception_t* L_291 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_0a3a;
 	}
 
 IL_0902:
 	{
-		RuntimeObject* L_285 = ___1_p;
-		V_34 = ((Char_tAD4A836CEB9BA0C6651AEC6622232BACB068836F*)CastclassClass((RuntimeObject*)L_285, Char_tAD4A836CEB9BA0C6651AEC6622232BACB068836F_il2cpp_TypeInfo_var));
+		RuntimeObject* L_292 = ___1_p;
+		V_34 = ((Char_tAD4A836CEB9BA0C6651AEC6622232BACB068836F*)CastclassClass((RuntimeObject*)L_292, Char_tAD4A836CEB9BA0C6651AEC6622232BACB068836F_il2cpp_TypeInfo_var));
 		il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
 		GameCanvas_endDlg_mF330D2BC3ED545241DDA7ACEAEEB80198E8EEC62(NULL);
-		Service_t2E6B9AA4D7E2C20476C716E6AB34F0D5D76F207D* L_286;
-		L_286 = Service_gI_m3CCADAF033AB9D23EEAE06445881D9557028CD32(NULL);
-		Char_tAD4A836CEB9BA0C6651AEC6622232BACB068836F* L_287 = V_34;
-		NullCheck(L_287);
-		int32_t L_288 = L_287->___charID;
-		NullCheck(L_286);
-		Service_acceptInviteTestDun_mAFDD48020D3D2B479A978FBE053A1E6400DADC3D(L_286, L_288, NULL);
+		Service_t2E6B9AA4D7E2C20476C716E6AB34F0D5D76F207D* L_293;
+		L_293 = Service_gI_m3CCADAF033AB9D23EEAE06445881D9557028CD32(NULL);
+		Char_tAD4A836CEB9BA0C6651AEC6622232BACB068836F* L_294 = V_34;
+		NullCheck(L_294);
+		int32_t L_295 = L_294->___charID;
+		NullCheck(L_293);
+		Service_acceptInviteTestDun_mAFDD48020D3D2B479A978FBE053A1E6400DADC3D(L_293, L_295, NULL);
 		return;
 	}
 
 IL_0921:
 	{
-		RuntimeObject* L_289 = ___1_p;
-		V_35 = ((Char_tAD4A836CEB9BA0C6651AEC6622232BACB068836F*)CastclassClass((RuntimeObject*)L_289, Char_tAD4A836CEB9BA0C6651AEC6622232BACB068836F_il2cpp_TypeInfo_var));
+		RuntimeObject* L_296 = ___1_p;
+		V_35 = ((Char_tAD4A836CEB9BA0C6651AEC6622232BACB068836F*)CastclassClass((RuntimeObject*)L_296, Char_tAD4A836CEB9BA0C6651AEC6622232BACB068836F_il2cpp_TypeInfo_var));
 		il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
 		GameCanvas_endDlg_mF330D2BC3ED545241DDA7ACEAEEB80198E8EEC62(NULL);
-		Service_t2E6B9AA4D7E2C20476C716E6AB34F0D5D76F207D* L_290;
-		L_290 = Service_gI_m3CCADAF033AB9D23EEAE06445881D9557028CD32(NULL);
-		Char_tAD4A836CEB9BA0C6651AEC6622232BACB068836F* L_291 = V_35;
-		NullCheck(L_291);
-		int32_t L_292 = L_291->___charID;
-		NullCheck(L_290);
-		Service_acceptInviteTestGT_m3F79FEFE1010D143797D40742872303D45DB8A34(L_290, L_292, NULL);
+		Service_t2E6B9AA4D7E2C20476C716E6AB34F0D5D76F207D* L_297;
+		L_297 = Service_gI_m3CCADAF033AB9D23EEAE06445881D9557028CD32(NULL);
+		Char_tAD4A836CEB9BA0C6651AEC6622232BACB068836F* L_298 = V_35;
+		NullCheck(L_298);
+		int32_t L_299 = L_298->___charID;
+		NullCheck(L_297);
+		Service_acceptInviteTestGT_m3F79FEFE1010D143797D40742872303D45DB8A34(L_297, L_299, NULL);
 		return;
 	}
 
 IL_0940:
 	{
-		Service_t2E6B9AA4D7E2C20476C716E6AB34F0D5D76F207D* L_293;
-		L_293 = Service_gI_m3CCADAF033AB9D23EEAE06445881D9557028CD32(NULL);
-		NullCheck(L_293);
-		Service_acceptClanBattlefield_mD65C43DB4A971FF69229EFDFDDD85742A718F219(L_293, NULL);
+		Service_t2E6B9AA4D7E2C20476C716E6AB34F0D5D76F207D* L_300;
+		L_300 = Service_gI_m3CCADAF033AB9D23EEAE06445881D9557028CD32(NULL);
+		NullCheck(L_300);
+		Service_acceptClanBattlefield_mD65C43DB4A971FF69229EFDFDDD85742A718F219(L_300, NULL);
 		return;
 	}
 
 IL_094b:
 	{
 		il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-		InputDlg_t6F73BE4C724386EBC959FAF67DC93E27990D4C83* L_294 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___inputDlg;
-		NullCheck(L_294);
-		TField_t56E19AE85CA63279C53042EF348814217A9F0E70* L_295 = L_294->___tfInput;
-		NullCheck(L_295);
-		String_t* L_296;
-		L_296 = TField_getText_mFCD7D323EF26FC195005BA96783EE50137C5A47A_inline(L_295, NULL);
-		V_36 = L_296;
+		InputDlg_t6F73BE4C724386EBC959FAF67DC93E27990D4C83* L_301 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___inputDlg;
+		NullCheck(L_301);
+		TField_t56E19AE85CA63279C53042EF348814217A9F0E70* L_302 = L_301->___tfInput;
+		NullCheck(L_302);
+		String_t* L_303;
+		L_303 = TField_getText_mFCD7D323EF26FC195005BA96783EE50137C5A47A_inline(L_302, NULL);
+		V_36 = L_303;
 		GameCanvas_endDlg_mF330D2BC3ED545241DDA7ACEAEEB80198E8EEC62(NULL);
-		String_t* L_297 = V_36;
-		String_t* L_298 = ((String_t_StaticFields*)il2cpp_codegen_static_fields_for(String_t_il2cpp_TypeInfo_var))->___Empty;
-		NullCheck(L_297);
-		bool L_299;
-		L_299 = String_Equals_mCD5F35DEDCAFE51ACD4E033726FC2EF8DF7E9B4D(L_297, L_298, NULL);
-		if (!L_299)
+		String_t* L_304 = V_36;
+		String_t* L_305 = ((String_t_StaticFields*)il2cpp_codegen_static_fields_for(String_t_il2cpp_TypeInfo_var))->___Empty;
+		NullCheck(L_304);
+		bool L_306;
+		L_306 = String_Equals_mCD5F35DEDCAFE51ACD4E033726FC2EF8DF7E9B4D(L_304, L_305, NULL);
+		if (!L_306)
 		{
 			goto IL_097a;
 		}
 	}
 	{
 		il2cpp_codegen_runtime_class_init_inline(mResources_t3D48DAF9643E86DDEC268272363A2522D4D80FE8_il2cpp_TypeInfo_var);
-		String_t* L_300 = ((mResources_t3D48DAF9643E86DDEC268272363A2522D4D80FE8_StaticFields*)il2cpp_codegen_static_fields_for(mResources_t3D48DAF9643E86DDEC268272363A2522D4D80FE8_il2cpp_TypeInfo_var))->___INVALID_NUM;
+		String_t* L_307 = ((mResources_t3D48DAF9643E86DDEC268272363A2522D4D80FE8_StaticFields*)il2cpp_codegen_static_fields_for(mResources_t3D48DAF9643E86DDEC268272363A2522D4D80FE8_il2cpp_TypeInfo_var))->___INVALID_NUM;
 		il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-		GameCanvas_startOKDlg_mE90D8FA242593766F2C9B055069F898DF654E1EB(L_300, NULL);
+		GameCanvas_startOKDlg_mE90D8FA242593766F2C9B055069F898DF654E1EB(L_307, NULL);
 		return;
 	}
 
 IL_097a:
 	{
-		Service_t2E6B9AA4D7E2C20476C716E6AB34F0D5D76F207D* L_301;
-		L_301 = Service_gI_m3CCADAF033AB9D23EEAE06445881D9557028CD32(NULL);
-		String_t* L_302 = V_36;
-		NullCheck(L_301);
-		Service_sendClanItem_mE7BD7EC658366B7D75BB0D7F86DDDA4C20DE3907(L_301, L_302, NULL);
+		Service_t2E6B9AA4D7E2C20476C716E6AB34F0D5D76F207D* L_308;
+		L_308 = Service_gI_m3CCADAF033AB9D23EEAE06445881D9557028CD32(NULL);
+		String_t* L_309 = V_36;
+		NullCheck(L_308);
+		Service_sendClanItem_mE7BD7EC658366B7D75BB0D7F86DDDA4C20DE3907(L_308, L_309, NULL);
 		return;
 	}
 
@@ -32414,38 +32462,15 @@ IL_0987:
 	{
 		il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
 		GameCanvas_endDlg_mF330D2BC3ED545241DDA7ACEAEEB80198E8EEC62(NULL);
-		Service_t2E6B9AA4D7E2C20476C716E6AB34F0D5D76F207D* L_303;
-		L_303 = Service_gI_m3CCADAF033AB9D23EEAE06445881D9557028CD32(NULL);
-		RuntimeObject* L_304 = ___1_p;
-		NullCheck(L_303);
-		Service_sendUIConfirmID_m4DCB755E4B0720E4DB170E4EABCEF71F6BB0BF03(L_303, ((*(int32_t*)((int32_t*)(int32_t*)UnBox(L_304, Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var)))), NULL);
+		Service_t2E6B9AA4D7E2C20476C716E6AB34F0D5D76F207D* L_310;
+		L_310 = Service_gI_m3CCADAF033AB9D23EEAE06445881D9557028CD32(NULL);
+		RuntimeObject* L_311 = ___1_p;
+		NullCheck(L_310);
+		Service_sendUIConfirmID_m4DCB755E4B0720E4DB170E4EABCEF71F6BB0BF03(L_310, ((*(int32_t*)((int32_t*)(int32_t*)UnBox(L_311, Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var)))), NULL);
 		return;
 	}
 
 IL_099d:
-	{
-		Service_t2E6B9AA4D7E2C20476C716E6AB34F0D5D76F207D* L_305;
-		L_305 = Service_gI_m3CCADAF033AB9D23EEAE06445881D9557028CD32(NULL);
-		il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-		Input2Dlg_t72D7E4D04628F5154808C46D1F0B79DF94A950BF* L_306 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___input2Dlg;
-		NullCheck(L_306);
-		TField_t56E19AE85CA63279C53042EF348814217A9F0E70* L_307 = L_306->___tfInput;
-		NullCheck(L_307);
-		String_t* L_308;
-		L_308 = TField_getText_mFCD7D323EF26FC195005BA96783EE50137C5A47A_inline(L_307, NULL);
-		Input2Dlg_t72D7E4D04628F5154808C46D1F0B79DF94A950BF* L_309 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___input2Dlg;
-		NullCheck(L_309);
-		TField_t56E19AE85CA63279C53042EF348814217A9F0E70* L_310 = L_309->___tfInput2;
-		NullCheck(L_310);
-		String_t* L_311;
-		L_311 = TField_getText_mFCD7D323EF26FC195005BA96783EE50137C5A47A_inline(L_310, NULL);
-		NullCheck(L_305);
-		Service_ChucTet_mE354006FAF218564969975D9295A115728F821D1(L_305, L_308, L_311, (uint8_t)0, NULL);
-		GameCanvas_endDlg_mF330D2BC3ED545241DDA7ACEAEEB80198E8EEC62(NULL);
-		return;
-	}
-
-IL_09cc:
 	{
 		Service_t2E6B9AA4D7E2C20476C716E6AB34F0D5D76F207D* L_312;
 		L_312 = Service_gI_m3CCADAF033AB9D23EEAE06445881D9557028CD32(NULL);
@@ -32463,26 +32488,49 @@ IL_09cc:
 		String_t* L_318;
 		L_318 = TField_getText_mFCD7D323EF26FC195005BA96783EE50137C5A47A_inline(L_317, NULL);
 		NullCheck(L_312);
-		Service_ChucTet_mE354006FAF218564969975D9295A115728F821D1(L_312, L_315, L_318, (uint8_t)1, NULL);
+		Service_ChucTet_mE354006FAF218564969975D9295A115728F821D1(L_312, L_315, L_318, (uint8_t)0, NULL);
+		GameCanvas_endDlg_mF330D2BC3ED545241DDA7ACEAEEB80198E8EEC62(NULL);
+		return;
+	}
+
+IL_09cc:
+	{
+		Service_t2E6B9AA4D7E2C20476C716E6AB34F0D5D76F207D* L_319;
+		L_319 = Service_gI_m3CCADAF033AB9D23EEAE06445881D9557028CD32(NULL);
+		il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
+		Input2Dlg_t72D7E4D04628F5154808C46D1F0B79DF94A950BF* L_320 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___input2Dlg;
+		NullCheck(L_320);
+		TField_t56E19AE85CA63279C53042EF348814217A9F0E70* L_321 = L_320->___tfInput;
+		NullCheck(L_321);
+		String_t* L_322;
+		L_322 = TField_getText_mFCD7D323EF26FC195005BA96783EE50137C5A47A_inline(L_321, NULL);
+		Input2Dlg_t72D7E4D04628F5154808C46D1F0B79DF94A950BF* L_323 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___input2Dlg;
+		NullCheck(L_323);
+		TField_t56E19AE85CA63279C53042EF348814217A9F0E70* L_324 = L_323->___tfInput2;
+		NullCheck(L_324);
+		String_t* L_325;
+		L_325 = TField_getText_mFCD7D323EF26FC195005BA96783EE50137C5A47A_inline(L_324, NULL);
+		NullCheck(L_319);
+		Service_ChucTet_mE354006FAF218564969975D9295A115728F821D1(L_319, L_322, L_325, (uint8_t)1, NULL);
 		GameCanvas_endDlg_mF330D2BC3ED545241DDA7ACEAEEB80198E8EEC62(NULL);
 		return;
 	}
 
 IL_09fb:
 	{
-		Service_t2E6B9AA4D7E2C20476C716E6AB34F0D5D76F207D* L_319;
-		L_319 = Service_gI_m3CCADAF033AB9D23EEAE06445881D9557028CD32(NULL);
+		Service_t2E6B9AA4D7E2C20476C716E6AB34F0D5D76F207D* L_326;
+		L_326 = Service_gI_m3CCADAF033AB9D23EEAE06445881D9557028CD32(NULL);
 		il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-		InputDlg_t6F73BE4C724386EBC959FAF67DC93E27990D4C83* L_320 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___inputDlg;
-		NullCheck(L_320);
-		TField_t56E19AE85CA63279C53042EF348814217A9F0E70* L_321 = L_320->___tfInput;
-		NullCheck(L_321);
-		String_t* L_322;
-		L_322 = TField_getText_mFCD7D323EF26FC195005BA96783EE50137C5A47A_inline(L_321, NULL);
+		InputDlg_t6F73BE4C724386EBC959FAF67DC93E27990D4C83* L_327 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___inputDlg;
+		NullCheck(L_327);
+		TField_t56E19AE85CA63279C53042EF348814217A9F0E70* L_328 = L_327->___tfInput;
+		NullCheck(L_328);
+		String_t* L_329;
+		L_329 = TField_getText_mFCD7D323EF26FC195005BA96783EE50137C5A47A_inline(L_328, NULL);
 		il2cpp_codegen_runtime_class_init_inline(GameScr_t7DBA24E06D787249E531A43317C4E2403E4AF7F6_il2cpp_TypeInfo_var);
-		int8_t L_323 = ((GameScr_t7DBA24E06D787249E531A43317C4E2403E4AF7F6_StaticFields*)il2cpp_codegen_static_fields_for(GameScr_t7DBA24E06D787249E531A43317C4E2403E4AF7F6_il2cpp_TypeInfo_var))->___typeLucky_Draw;
-		NullCheck(L_319);
-		Service_luckyDraw_mB66A79483E0E941C898BF2DE5693FE9C7EB3D297(L_319, (int16_t)((int32_t)100), L_322, L_323, NULL);
+		int8_t L_330 = ((GameScr_t7DBA24E06D787249E531A43317C4E2403E4AF7F6_StaticFields*)il2cpp_codegen_static_fields_for(GameScr_t7DBA24E06D787249E531A43317C4E2403E4AF7F6_il2cpp_TypeInfo_var))->___typeLucky_Draw;
+		NullCheck(L_326);
+		Service_luckyDraw_mB66A79483E0E941C898BF2DE5693FE9C7EB3D297(L_326, (int16_t)((int32_t)100), L_329, L_330, NULL);
 		GameCanvas_endDlg_mF330D2BC3ED545241DDA7ACEAEEB80198E8EEC62(NULL);
 		return;
 	}
@@ -32490,14 +32538,14 @@ IL_09fb:
 IL_0a21:
 	{
 		il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var);
-		InputDlg_t6F73BE4C724386EBC959FAF67DC93E27990D4C83* L_324 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___inputDlg;
-		NullCheck(L_324);
-		TField_t56E19AE85CA63279C53042EF348814217A9F0E70* L_325 = L_324->___tfInput;
-		NullCheck(L_325);
-		String_t* L_326;
-		L_326 = TField_getText_mFCD7D323EF26FC195005BA96783EE50137C5A47A_inline(L_325, NULL);
+		InputDlg_t6F73BE4C724386EBC959FAF67DC93E27990D4C83* L_331 = ((GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t3C221610BEBCBA21285DC2E692D0CEC84918B2CE_il2cpp_TypeInfo_var))->___inputDlg;
+		NullCheck(L_331);
+		TField_t56E19AE85CA63279C53042EF348814217A9F0E70* L_332 = L_331->___tfInput;
+		NullCheck(L_332);
+		String_t* L_333;
+		L_333 = TField_getText_mFCD7D323EF26FC195005BA96783EE50137C5A47A_inline(L_332, NULL);
 		il2cpp_codegen_runtime_class_init_inline(DCTK_t55C04C37112F10B173BFA9262E27018DD04A2C7D_il2cpp_TypeInfo_var);
-		DCTK_onBetInput_mB165874772ED230A67F6A78C960648DA377C2B82(L_326, NULL);
+		DCTK_onBetInput_mB165874772ED230A67F6A78C960648DA377C2B82(L_333, NULL);
 		GameCanvas_endDlg_mF330D2BC3ED545241DDA7ACEAEEB80198E8EEC62(NULL);
 	}
 

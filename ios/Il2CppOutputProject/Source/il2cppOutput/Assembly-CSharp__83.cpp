@@ -255,6 +255,7 @@ IL2CPP_EXTERN_C RuntimeClass* BiThuat_t193C56061A697425F8D0F77A3EC189941F97FA78_
 IL2CPP_EXTERN_C RuntimeClass* BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* Char_t442195D71C9B5FBABB22E3CFBC72C7F97224EF5B_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Char_t521A6F19B456D956AF452D926C32709DC03D6B17_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* ClientLoginProof_t06B771D21D9D4877A07CAE9295EEED45B44BBB81_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* CommandU5BU5DU5BU5D_t29F374486397C8DF11B63C12E23E0D92B956D3E0_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* CommandU5BU5D_t140817277AEB31702E1369E912447E1FC421F131_il2cpp_TypeInfo_var;
@@ -1417,6 +1418,15 @@ struct DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D
 {
 	uint64_t ____dateData;
 };
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2  : public ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F
+{
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_marshaled_pinvoke
+{
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_marshaled_com
+{
+};
 struct GameScr_t3FC16A1B127B877A7A645A434F458E17243DBB95  : public mScreen_t89813A769F13F670837C78B827B9CFC17FF96F3C
 {
 	Command_t53233712CB71A6CB059B9246C10B40AE9F5FF48A* ___cmdback;
@@ -1951,25 +1961,6 @@ struct Void_t4861ACF8F4594C3437BB48B6E56783494B843915
 		uint8_t Void_t4861ACF8F4594C3437BB48B6E56783494B843915__padding[1];
 	};
 };
-struct FileStatus_tCB96EDE0D0F945F685B9BBED6DBF0731207458C2 
-{
-	int32_t ___Flags;
-	int32_t ___Mode;
-	uint32_t ___Uid;
-	uint32_t ___Gid;
-	int64_t ___Size;
-	int64_t ___ATime;
-	int64_t ___ATimeNsec;
-	int64_t ___MTime;
-	int64_t ___MTimeNsec;
-	int64_t ___CTime;
-	int64_t ___CTimeNsec;
-	int64_t ___BirthTime;
-	int64_t ___BirthTimeNsec;
-	int64_t ___Dev;
-	int64_t ___Ino;
-	uint32_t ___UserFlags;
-};
 struct Delegate_t  : public RuntimeObject
 {
 	intptr_t ___method_ptr;
@@ -2075,29 +2066,9 @@ struct Exception_t_marshaled_com
 	Il2CppSafeArray* ___native_trace_ips;
 	int32_t ___caught_in_unmanaged;
 };
-struct FileStatus_tABB5F252F1E597EC95E9041035DC424EF66712A5 
+struct FontStyle_tDD46734FA9BCB99FB315CD7CAD1137EE536136D1 
 {
-	FileStatus_tCB96EDE0D0F945F685B9BBED6DBF0731207458C2 ____fileStatus;
-	int32_t ____fileStatusInitialized;
-	bool ___U3CInitiallyDirectoryU3Ek__BackingField;
-	bool ____isDirectory;
-	bool ____exists;
-};
-struct FileStatus_tABB5F252F1E597EC95E9041035DC424EF66712A5_marshaled_pinvoke
-{
-	FileStatus_tCB96EDE0D0F945F685B9BBED6DBF0731207458C2 ____fileStatus;
-	int32_t ____fileStatusInitialized;
-	int32_t ___U3CInitiallyDirectoryU3Ek__BackingField;
-	int32_t ____isDirectory;
-	int32_t ____exists;
-};
-struct FileStatus_tABB5F252F1E597EC95E9041035DC424EF66712A5_marshaled_com
-{
-	FileStatus_tCB96EDE0D0F945F685B9BBED6DBF0731207458C2 ____fileStatus;
-	int32_t ____fileStatusInitialized;
-	int32_t ___U3CInitiallyDirectoryU3Ek__BackingField;
-	int32_t ____isDirectory;
-	int32_t ____exists;
+	int32_t ___value__;
 };
 struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C  : public RuntimeObject
 {
@@ -2119,31 +2090,13 @@ struct RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5
 {
 	intptr_t ___value;
 };
-struct mFont_t49C6581497372ABC5AB5A477F794A8B26C4570B1  : public RuntimeObject
+struct TabType_t38A467426EF55128D86DD8798CA5923270D01DBA 
 {
-	int32_t ___space;
-	Image_t44E3B65D7E7C2E5A20124B9C68D14BD9A1C80C1B* ___imgFont;
-	String_t* ___strFont;
-	Int32U5BU5DU5BU5D_t179D865D5B30EFCBC50F82C9774329C15943466E* ___fImages;
-	bool ___useBanVipBitmap;
-	bool ___isNroTtf;
-	Font_tC95270EA3198038970422D78B74A7F2E218A96B6* ___myFont;
-	int32_t ___height;
-	int32_t ___wO;
-	bool ____uguiThick;
-	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___color1;
-	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___color2;
-	float ___customSize;
-	mFont_t49C6581497372ABC5AB5A477F794A8B26C4570B1* ___flyFallback;
-	int8_t ___id;
-	int32_t ___fstyle;
-	String_t* ___st1;
-	String_t* ___st2;
-	GUIStyle_t20BA2F9F3FE9D13AAA607EEEBE5547835A6F6580* ____measureStyle;
-	GUIStyle_t20BA2F9F3FE9D13AAA607EEEBE5547835A6F6580* ____drawStyle;
-	int32_t ____drawStyleBaseFontSize;
-	int32_t ____drawStyleBaseAlignment;
-	int32_t ____drawStyleBaseFontStyle;
+	int32_t ___value__;
+};
+struct TextAnchor_tA46E794186AC1CD0F22888652F589EBF7DFDF830 
+{
+	int32_t ___value__;
 };
 struct mGraphics_t1C25252303413343857E7DE1E833CB9D520072FB  : public RuntimeObject
 {
@@ -2172,15 +2125,12 @@ struct mGraphics_t1C25252303413343857E7DE1E833CB9D520072FB  : public RuntimeObje
 	Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 ___matrixBackup;
 	int32_t ___currentBGColor;
 };
+struct FileStatusFlags_tB53E2B9A54305CDCEA49884DEEDB8C62C8ACC9C9 
+{
+	int32_t ___value__;
+};
 struct Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
 {
-};
-struct FileSystemInfo_tE3063B9229F46B05A5F6D018C8C4CA510104E8E9  : public MarshalByRefObject_t8C2F4C5854177FD60439EB1FCCFC1B3CFAFE8DCE
-{
-	FileStatus_tABB5F252F1E597EC95E9041035DC424EF66712A5 ____fileStatus;
-	String_t* ___FullPath;
-	String_t* ___OriginalPath;
-	String_t* ____name;
 };
 struct MulticastDelegate_t  : public Delegate_t
 {
@@ -2200,14 +2150,80 @@ struct SystemException_tCC48D868298F4C0705279823E34B00F4FBDB7295  : public Excep
 struct Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
 {
 };
+struct mFont_t49C6581497372ABC5AB5A477F794A8B26C4570B1  : public RuntimeObject
+{
+	int32_t ___space;
+	Image_t44E3B65D7E7C2E5A20124B9C68D14BD9A1C80C1B* ___imgFont;
+	String_t* ___strFont;
+	Int32U5BU5DU5BU5D_t179D865D5B30EFCBC50F82C9774329C15943466E* ___fImages;
+	bool ___useBanVipBitmap;
+	bool ___isNroTtf;
+	Font_tC95270EA3198038970422D78B74A7F2E218A96B6* ___myFont;
+	int32_t ___height;
+	int32_t ___wO;
+	bool ____uguiThick;
+	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___color1;
+	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___color2;
+	float ___customSize;
+	mFont_t49C6581497372ABC5AB5A477F794A8B26C4570B1* ___flyFallback;
+	int8_t ___id;
+	int32_t ___fstyle;
+	String_t* ___st1;
+	String_t* ___st2;
+	GUIStyle_t20BA2F9F3FE9D13AAA607EEEBE5547835A6F6580* ____measureStyle;
+	GUIStyle_t20BA2F9F3FE9D13AAA607EEEBE5547835A6F6580* ____drawStyle;
+	int32_t ____drawStyleBaseFontSize;
+	int32_t ____drawStyleBaseAlignment;
+	int32_t ____drawStyleBaseFontStyle;
+};
+struct FileStatus_tCB96EDE0D0F945F685B9BBED6DBF0731207458C2 
+{
+	int32_t ___Flags;
+	int32_t ___Mode;
+	uint32_t ___Uid;
+	uint32_t ___Gid;
+	int64_t ___Size;
+	int64_t ___ATime;
+	int64_t ___ATimeNsec;
+	int64_t ___MTime;
+	int64_t ___MTimeNsec;
+	int64_t ___CTime;
+	int64_t ___CTimeNsec;
+	int64_t ___BirthTime;
+	int64_t ___BirthTimeNsec;
+	int64_t ___Dev;
+	int64_t ___Ino;
+	uint32_t ___UserFlags;
+};
 struct Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07  : public MulticastDelegate_t
 {
 };
 struct Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA  : public Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3
 {
 };
-struct DirectoryInfo_tEAEEC018EB49B4A71907FFEAFE935FAA8F9C1FE2  : public FileSystemInfo_tE3063B9229F46B05A5F6D018C8C4CA510104E8E9
+struct FileStatus_tABB5F252F1E597EC95E9041035DC424EF66712A5 
 {
+	FileStatus_tCB96EDE0D0F945F685B9BBED6DBF0731207458C2 ____fileStatus;
+	int32_t ____fileStatusInitialized;
+	bool ___U3CInitiallyDirectoryU3Ek__BackingField;
+	bool ____isDirectory;
+	bool ____exists;
+};
+struct FileStatus_tABB5F252F1E597EC95E9041035DC424EF66712A5_marshaled_pinvoke
+{
+	FileStatus_tCB96EDE0D0F945F685B9BBED6DBF0731207458C2 ____fileStatus;
+	int32_t ____fileStatusInitialized;
+	int32_t ___U3CInitiallyDirectoryU3Ek__BackingField;
+	int32_t ____isDirectory;
+	int32_t ____exists;
+};
+struct FileStatus_tABB5F252F1E597EC95E9041035DC424EF66712A5_marshaled_com
+{
+	FileStatus_tCB96EDE0D0F945F685B9BBED6DBF0731207458C2 ____fileStatus;
+	int32_t ____fileStatusInitialized;
+	int32_t ___U3CInitiallyDirectoryU3Ek__BackingField;
+	int32_t ____isDirectory;
+	int32_t ____exists;
 };
 struct FormatException_tCD210E92627903FFEDAAA706C08FB6222B4D012B  : public SystemException_tCC48D868298F4C0705279823E34B00F4FBDB7295
 {
@@ -2218,9 +2234,19 @@ struct Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4  : public Texture_t79
 struct ThreadStart_t7662D98F1793EDE90192D7304D1C3C44119328A2  : public MulticastDelegate_t
 {
 };
+struct FileSystemInfo_tE3063B9229F46B05A5F6D018C8C4CA510104E8E9  : public MarshalByRefObject_t8C2F4C5854177FD60439EB1FCCFC1B3CFAFE8DCE
+{
+	FileStatus_tABB5F252F1E597EC95E9041035DC424EF66712A5 ____fileStatus;
+	String_t* ___FullPath;
+	String_t* ___OriginalPath;
+	String_t* ____name;
+};
 struct MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71  : public Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA
 {
 	CancellationTokenSource_tAAE1E0033BCFC233801F8CB4CED5C852B350CB7B* ___m_CancellationTokenSource;
+};
+struct DirectoryInfo_tEAEEC018EB49B4A71907FFEAFE935FAA8F9C1FE2  : public FileSystemInfo_tE3063B9229F46B05A5F6D018C8C4CA510104E8E9
+{
 };
 struct Main_t3B4C0C80910D04AD6E50534BABFAB72F80345E0E  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
 {
@@ -4306,6 +4332,26 @@ struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticFields
 {
 	int32_t ___OffsetOfInstanceIDInCPlusPlusObject;
 };
+struct mGraphics_t1C25252303413343857E7DE1E833CB9D520072FB_StaticFields
+{
+	int32_t ___HCENTER;
+	int32_t ___VCENTER;
+	int32_t ___LEFT;
+	int32_t ___RIGHT;
+	int32_t ___TOP;
+	int32_t ___BOTTOM;
+	int32_t ___zoomLevel;
+	int32_t ___romLevel;
+	float ___outScaleX;
+	float ___outScaleY;
+	bool ___matrixStretch;
+	float ___stretchScaleX;
+	float ___stretchScaleY;
+	Dictionary_2_t0597E21979F41E3E2699A161E640B3322CD3AF04* ___solidTexCache;
+	Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___roundDot;
+	Hashtable_tEFC3B6496E6747787D8BB761B51F2AE3A8CFFE2D* ___cachedTextures;
+	bool ___hudTextSharp;
+};
 struct mFont_t49C6581497372ABC5AB5A477F794A8B26C4570B1_StaticFields
 {
 	int32_t ___LEFT;
@@ -4383,26 +4429,6 @@ struct mFont_t49C6581497372ABC5AB5A477F794A8B26C4570B1_StaticFields
 	mFont_t49C6581497372ABC5AB5A477F794A8B26C4570B1* ___flyMobNormal;
 	mFont_t49C6581497372ABC5AB5A477F794A8B26C4570B1* ___flyMobCrit;
 	GUIContent_t15E48D4BEB1E6B6044F7DEB5E350800F511C2ED2* ____measureContent;
-};
-struct mGraphics_t1C25252303413343857E7DE1E833CB9D520072FB_StaticFields
-{
-	int32_t ___HCENTER;
-	int32_t ___VCENTER;
-	int32_t ___LEFT;
-	int32_t ___RIGHT;
-	int32_t ___TOP;
-	int32_t ___BOTTOM;
-	int32_t ___zoomLevel;
-	int32_t ___romLevel;
-	float ___outScaleX;
-	float ___outScaleY;
-	bool ___matrixStretch;
-	float ___stretchScaleX;
-	float ___stretchScaleY;
-	Dictionary_2_t0597E21979F41E3E2699A161E640B3322CD3AF04* ___solidTexCache;
-	Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___roundDot;
-	Hashtable_tEFC3B6496E6747787D8BB761B51F2AE3A8CFFE2D* ___cachedTextures;
-	bool ___hudTextSharp;
 };
 struct Main_t3B4C0C80910D04AD6E50534BABFAB72F80345E0E_StaticFields
 {
@@ -5582,7 +5608,8 @@ IL_0039_1:
 
 CATCH_003b:
 	{
-		IL2CPP_POP_ACTIVE_EXCEPTION();
+		Exception_t* L_7 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_003e;
 	}
 
@@ -5863,7 +5890,8 @@ IL_0098_1:
 
 CATCH_009a:
 	{
-		IL2CPP_POP_ACTIVE_EXCEPTION();
+		Exception_t* L_30 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_009d;
 	}
 
@@ -6189,7 +6217,8 @@ IL_0157_1:
 
 CATCH_0159:
 	{
-		IL2CPP_POP_ACTIVE_EXCEPTION();
+		Exception_t* L_91 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_015c;
 	}
 
@@ -6410,9 +6439,10 @@ IL_00c6_1:
 
 CATCH_00c8:
 	{
+		Exception_t* L_43 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
 		il2cpp_codegen_runtime_class_init_inline(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&BiThuat_t193C56061A697425F8D0F77A3EC189941F97FA78_il2cpp_TypeInfo_var)));
 		((BiThuat_t193C56061A697425F8D0F77A3EC189941F97FA78_StaticFields*)il2cpp_codegen_static_fields_for(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&BiThuat_t193C56061A697425F8D0F77A3EC189941F97FA78_il2cpp_TypeInfo_var))))->___isRequested = (bool)0;
-		IL2CPP_POP_ACTIVE_EXCEPTION();
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_00d1;
 	}
 
@@ -6703,7 +6733,8 @@ IL_0128_1:
 
 CATCH_0138:
 	{
-		IL2CPP_POP_ACTIVE_EXCEPTION();
+		Exception_t* L_86 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_013b;
 	}
 
@@ -6932,7 +6963,8 @@ IL_009a_1:
 
 CATCH_009c:
 	{
-		IL2CPP_POP_ACTIVE_EXCEPTION();
+		Exception_t* L_37 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_009f;
 	}
 
@@ -8157,7 +8189,7 @@ IL_0034:
 		NullCheck(L_16);
 		int32_t L_18 = ((int32_t)il2cpp_codegen_subtract(L_17, ((int32_t)180)));
 		int16_t L_19 = (L_16)->GetAt(static_cast<il2cpp_array_size_t>(L_18));
-		return ((-L_19));
+		return ((-((int32_t)L_19)));
 	}
 
 IL_0053:
@@ -8168,7 +8200,7 @@ IL_0053:
 		NullCheck(L_20);
 		int32_t L_22 = ((int32_t)il2cpp_codegen_subtract(((int32_t)360), L_21));
 		int16_t L_23 = (L_20)->GetAt(static_cast<il2cpp_array_size_t>(L_22));
-		return ((-L_23));
+		return ((-((int32_t)L_23)));
 	}
 }
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Res_cos_mB9D73776F718B117E097EC14A5597C2057473EEB (int32_t ___0_a, const RuntimeMethod* method) 
@@ -8230,7 +8262,7 @@ IL_0019:
 		NullCheck(L_10);
 		int32_t L_12 = ((int32_t)il2cpp_codegen_subtract(((int32_t)180), L_11));
 		int16_t L_13 = (L_10)->GetAt(static_cast<il2cpp_array_size_t>(L_12));
-		return ((-L_13));
+		return ((-((int32_t)L_13)));
 	}
 
 IL_0035:
@@ -8255,7 +8287,7 @@ IL_0035:
 		NullCheck(L_16);
 		int32_t L_18 = ((int32_t)il2cpp_codegen_subtract(L_17, ((int32_t)180)));
 		int16_t L_19 = (L_16)->GetAt(static_cast<il2cpp_array_size_t>(L_18));
-		return ((-L_19));
+		return ((-((int32_t)L_19)));
 	}
 
 IL_0054:
@@ -10069,7 +10101,8 @@ IL_000c:
 
 CATCH_0024:
 	{
-		IL2CPP_POP_ACTIVE_EXCEPTION();
+		Exception_t* L_9 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_0027;
 	}
 
@@ -10080,8 +10113,8 @@ IL_0027:
 
 IL_0029:
 	{
-		String_t* L_9 = V_3;
-		return L_9;
+		String_t* L_10 = V_3;
+		return L_10;
 	}
 }
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RMS_saveRMSString_mDB67E929D6B044991AFCF30C352E767E33D5106E (String_t* ___0_filename, String_t* ___1_data, const RuntimeMethod* method) 
@@ -10130,7 +10163,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RMS_saveRMSString_mDB67E929D6B044991AFCF
 
 CATCH_0021:
 	{
-		IL2CPP_POP_ACTIVE_EXCEPTION();
+		Exception_t* L_7 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_0024;
 	}
 
@@ -10213,7 +10247,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RMS_saveRMSInt_m7227350163985D387F3FF08F
 
 CATCH_0013:
 	{
-		IL2CPP_POP_ACTIVE_EXCEPTION();
+		Exception_t* L_4 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_0016;
 	}
 
@@ -10409,8 +10444,9 @@ IL_0008:
 
 CATCH_001b:
 	{
+		Exception_t* L_3 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
 		V_0 = ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral8F501D02D1CB2EEEECBEDCF56FF3FC3BC770A9EB));
-		IL2CPP_POP_ACTIVE_EXCEPTION();
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_0024;
 	}
 
@@ -10420,18 +10456,18 @@ IL_0024:
 	try
 	{
 		{
-			String_t* L_3 = V_0;
-			bool L_4;
-			L_4 = Directory_Exists_m3D125E9E88C291CF11113444F961A64DD83AE1C7(L_3, NULL);
-			if (L_4)
+			String_t* L_4 = V_0;
+			bool L_5;
+			L_5 = Directory_Exists_m3D125E9E88C291CF11113444F961A64DD83AE1C7(L_4, NULL);
+			if (L_5)
 			{
 				goto IL_0034_1;
 			}
 		}
 		{
-			String_t* L_5 = V_0;
-			DirectoryInfo_tEAEEC018EB49B4A71907FFEAFE935FAA8F9C1FE2* L_6;
-			L_6 = Directory_CreateDirectory_m16EC5CE8561A997C6635E06DC24C77590F29D94F(L_5, NULL);
+			String_t* L_6 = V_0;
+			DirectoryInfo_tEAEEC018EB49B4A71907FFEAFE935FAA8F9C1FE2* L_7;
+			L_7 = Directory_CreateDirectory_m16EC5CE8561A997C6635E06DC24C77590F29D94F(L_6, NULL);
 		}
 
 IL_0034_1:
@@ -10451,16 +10487,17 @@ IL_0034_1:
 
 CATCH_0036:
 	{
-		IL2CPP_POP_ACTIVE_EXCEPTION();
+		Exception_t* L_8 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_0039;
 	}
 
 IL_0039:
 	{
-		String_t* L_7 = V_0;
+		String_t* L_9 = V_0;
 		il2cpp_codegen_runtime_class_init_inline(RMS_tAA2A6E6C6EDE77E70CBF86D932C72C40824D0917_il2cpp_TypeInfo_var);
-		((RMS_tAA2A6E6C6EDE77E70CBF86D932C72C40824D0917_StaticFields*)il2cpp_codegen_static_fields_for(RMS_tAA2A6E6C6EDE77E70CBF86D932C72C40824D0917_il2cpp_TypeInfo_var))->___storeDir = L_7;
-		Il2CppCodeGenWriteBarrier((void**)(&((RMS_tAA2A6E6C6EDE77E70CBF86D932C72C40824D0917_StaticFields*)il2cpp_codegen_static_fields_for(RMS_tAA2A6E6C6EDE77E70CBF86D932C72C40824D0917_il2cpp_TypeInfo_var))->___storeDir), (void*)L_7);
+		((RMS_tAA2A6E6C6EDE77E70CBF86D932C72C40824D0917_StaticFields*)il2cpp_codegen_static_fields_for(RMS_tAA2A6E6C6EDE77E70CBF86D932C72C40824D0917_il2cpp_TypeInfo_var))->___storeDir = L_9;
+		Il2CppCodeGenWriteBarrier((void**)(&((RMS_tAA2A6E6C6EDE77E70CBF86D932C72C40824D0917_StaticFields*)il2cpp_codegen_static_fields_for(RMS_tAA2A6E6C6EDE77E70CBF86D932C72C40824D0917_il2cpp_TypeInfo_var))->___storeDir), (void*)L_9);
 		return;
 	}
 }
@@ -10851,15 +10888,16 @@ IL_006d_2:
 
 CATCH_006f_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_26 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0072_1;
 			}
 
 IL_0072_1:
 			{
-				String_t* L_26 = ___0_filename;
+				String_t* L_27 = ___0_filename;
 				il2cpp_codegen_runtime_class_init_inline(RMS_tAA2A6E6C6EDE77E70CBF86D932C72C40824D0917_il2cpp_TypeInfo_var);
-				RMS_dropLegacyPrefs_mDF713180B3E842CDEA4C616EAF25B7CF35F4F1F2(L_26, NULL);
+				RMS_dropLegacyPrefs_mDF713180B3E842CDEA4C616EAF25B7CF35F4F1F2(L_27, NULL);
 				goto IL_0084;
 			}
 		}
@@ -11070,68 +11108,69 @@ IL_008d_2:
 
 CATCH_008f_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_28 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0092_1;
 			}
 
 IL_0092_1:
 			{
-				SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_28 = V_3;
-				if (L_28)
+				SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_29 = V_3;
+				if (L_29)
 				{
 					goto IL_009c_1;
 				}
 			}
 			{
-				String_t* L_29 = ___0_filename;
+				String_t* L_30 = ___0_filename;
 				il2cpp_codegen_runtime_class_init_inline(RMS_tAA2A6E6C6EDE77E70CBF86D932C72C40824D0917_il2cpp_TypeInfo_var);
-				SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_30;
-				L_30 = RMS_migrateFromPrefs_m7ECB78B6B61842F5A6FF60E393DAE54575C006FA(L_29, NULL);
-				V_3 = L_30;
+				SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_31;
+				L_31 = RMS_migrateFromPrefs_m7ECB78B6B61842F5A6FF60E393DAE54575C006FA(L_30, NULL);
+				V_3 = L_31;
 			}
 
 IL_009c_1:
 			{
-				SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_31 = V_3;
-				if (L_31)
+				SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_32 = V_3;
+				if (L_32)
 				{
 					goto IL_00b5_1;
 				}
 			}
 			{
-				String_t* L_32 = ___0_filename;
+				String_t* L_33 = ___0_filename;
 				il2cpp_codegen_runtime_class_init_inline(RMS_tAA2A6E6C6EDE77E70CBF86D932C72C40824D0917_il2cpp_TypeInfo_var);
-				bool L_33;
-				L_33 = RMS_IsSharedTableRawKey_m52BE13935A9E9E9D082028C3F37BEBA2C121D029(L_32, NULL);
-				if (L_33)
+				bool L_34;
+				L_34 = RMS_IsSharedTableRawKey_m52BE13935A9E9E9D082028C3F37BEBA2C121D029(L_33, NULL);
+				if (L_34)
 				{
 					goto IL_00c1_1;
 				}
 			}
 			{
 				il2cpp_codegen_runtime_class_init_inline(RMS_tAA2A6E6C6EDE77E70CBF86D932C72C40824D0917_il2cpp_TypeInfo_var);
-				HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178* L_34 = ((RMS_tAA2A6E6C6EDE77E70CBF86D932C72C40824D0917_StaticFields*)il2cpp_codegen_static_fields_for(RMS_tAA2A6E6C6EDE77E70CBF86D932C72C40824D0917_il2cpp_TypeInfo_var))->___memMissing;
-				String_t* L_35 = ___0_filename;
-				NullCheck(L_34);
-				bool L_36;
-				L_36 = HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D(L_34, L_35, HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D_RuntimeMethod_var);
+				HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178* L_35 = ((RMS_tAA2A6E6C6EDE77E70CBF86D932C72C40824D0917_StaticFields*)il2cpp_codegen_static_fields_for(RMS_tAA2A6E6C6EDE77E70CBF86D932C72C40824D0917_il2cpp_TypeInfo_var))->___memMissing;
+				String_t* L_36 = ___0_filename;
+				NullCheck(L_35);
+				bool L_37;
+				L_37 = HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D(L_35, L_36, HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D_RuntimeMethod_var);
 				goto IL_00c1_1;
 			}
 
 IL_00b5_1:
 			{
 				il2cpp_codegen_runtime_class_init_inline(RMS_tAA2A6E6C6EDE77E70CBF86D932C72C40824D0917_il2cpp_TypeInfo_var);
-				Dictionary_2_t456DAACEA45394B9868036DF4EB2FC6228867020* L_37 = ((RMS_tAA2A6E6C6EDE77E70CBF86D932C72C40824D0917_StaticFields*)il2cpp_codegen_static_fields_for(RMS_tAA2A6E6C6EDE77E70CBF86D932C72C40824D0917_il2cpp_TypeInfo_var))->___memCache;
-				String_t* L_38 = ___0_filename;
-				SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_39 = V_3;
-				NullCheck(L_37);
-				Dictionary_2_set_Item_m4801873D4194AB72023A13F765741149A8B64FB4(L_37, L_38, L_39, Dictionary_2_set_Item_m4801873D4194AB72023A13F765741149A8B64FB4_RuntimeMethod_var);
+				Dictionary_2_t456DAACEA45394B9868036DF4EB2FC6228867020* L_38 = ((RMS_tAA2A6E6C6EDE77E70CBF86D932C72C40824D0917_StaticFields*)il2cpp_codegen_static_fields_for(RMS_tAA2A6E6C6EDE77E70CBF86D932C72C40824D0917_il2cpp_TypeInfo_var))->___memCache;
+				String_t* L_39 = ___0_filename;
+				SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_40 = V_3;
+				NullCheck(L_38);
+				Dictionary_2_set_Item_m4801873D4194AB72023A13F765741149A8B64FB4(L_38, L_39, L_40, Dictionary_2_set_Item_m4801873D4194AB72023A13F765741149A8B64FB4_RuntimeMethod_var);
 			}
 
 IL_00c1_1:
 			{
-				SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_40 = V_3;
-				V_4 = L_40;
+				SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_41 = V_3;
+				V_4 = L_41;
 				goto IL_00d0;
 			}
 		}
@@ -11143,8 +11182,8 @@ IL_00c1_1:
 
 IL_00d0:
 	{
-		SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_41 = V_4;
-		return L_41;
+		SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_42 = V_4;
+		return L_42;
 	}
 }
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* RMS_migrateFromPrefs_m7ECB78B6B61842F5A6FF60E393DAE54575C006FA (String_t* ___0_key, const RuntimeMethod* method) 
@@ -11195,27 +11234,28 @@ IL_0009:
 
 CATCH_0013:
 	{
+		Exception_t* L_3 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
 		V_2 = (SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913*)NULL;
-		IL2CPP_POP_ACTIVE_EXCEPTION();
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_0067;
 	}
 
 IL_0018:
 	{
-		String_t* L_3 = V_0;
-		bool L_4;
-		L_4 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_3, NULL);
-		if (L_4)
+		String_t* L_4 = V_0;
+		bool L_5;
+		L_5 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_4, NULL);
+		if (L_5)
 		{
 			goto IL_002a;
 		}
 	}
 	{
-		String_t* L_5 = V_0;
-		NullCheck(L_5);
-		int32_t L_6;
-		L_6 = String_get_Length_m42625D67623FA5CC7A44D47425CE86FB946542D2_inline(L_5, NULL);
-		if (!((int32_t)(L_6&1)))
+		String_t* L_6 = V_0;
+		NullCheck(L_6);
+		int32_t L_7;
+		L_7 = String_get_Length_m42625D67623FA5CC7A44D47425CE86FB946542D2_inline(L_6, NULL);
+		if (!((int32_t)(L_7&1)))
 		{
 			goto IL_002c;
 		}
@@ -11231,11 +11271,11 @@ IL_002c:
 	}
 	try
 	{
-		String_t* L_7 = V_0;
+		String_t* L_8 = V_0;
 		il2cpp_codegen_runtime_class_init_inline(RMS_tAA2A6E6C6EDE77E70CBF86D932C72C40824D0917_il2cpp_TypeInfo_var);
-		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_8;
-		L_8 = RMS_StringToByteArray_m5BA0A5503351845B7A4A64A95D8EF87FBE2A3E43(L_7, NULL);
-		V_1 = L_8;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_9;
+		L_9 = RMS_StringToByteArray_m5BA0A5503351845B7A4A64A95D8EF87FBE2A3E43(L_8, NULL);
+		V_1 = L_9;
 		goto IL_003b;
 	}
 	catch(Il2CppExceptionWrapper& e)
@@ -11250,16 +11290,17 @@ IL_002c:
 
 CATCH_0036:
 	{
+		Exception_t* L_10 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
 		V_2 = (SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913*)NULL;
-		IL2CPP_POP_ACTIVE_EXCEPTION();
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_0067;
 	}
 
 IL_003b:
 	{
-		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_9 = V_1;
-		NullCheck(L_9);
-		if ((((RuntimeArray*)L_9)->max_length))
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_11 = V_1;
+		NullCheck(L_11);
+		if ((((RuntimeArray*)L_11)->max_length))
 		{
 			goto IL_0041;
 		}
@@ -11273,12 +11314,12 @@ IL_0041:
 	}
 	try
 	{
-		String_t* L_10 = ___0_key;
+		String_t* L_12 = ___0_key;
 		il2cpp_codegen_runtime_class_init_inline(RMS_tAA2A6E6C6EDE77E70CBF86D932C72C40824D0917_il2cpp_TypeInfo_var);
-		String_t* L_11;
-		L_11 = RMS_pathOf_m640502835888DAC74BC44D764DF5197BF8DDB4CB(L_10, NULL);
-		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_12 = V_1;
-		File_WriteAllBytes_mC491031DA14AA9B591F62D6AD0181D090E081077(L_11, L_12, NULL);
+		String_t* L_13;
+		L_13 = RMS_pathOf_m640502835888DAC74BC44D764DF5197BF8DDB4CB(L_12, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_14 = V_1;
+		File_WriteAllBytes_mC491031DA14AA9B591F62D6AD0181D090E081077(L_13, L_14, NULL);
 		goto IL_005a;
 	}
 	catch(Il2CppExceptionWrapper& e)
@@ -11293,29 +11334,30 @@ IL_0041:
 
 CATCH_0050:
 	{
-		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_13 = V_1;
-		SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_14;
-		L_14 = ArrayCast_cast_m5E707C37F6B831962721F1842AA0ACCDB61AB33D(L_13, NULL);
-		V_2 = L_14;
-		IL2CPP_POP_ACTIVE_EXCEPTION();
+		Exception_t* L_15 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_16 = V_1;
+		SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_17;
+		L_17 = ArrayCast_cast_m5E707C37F6B831962721F1842AA0ACCDB61AB33D(L_16, NULL);
+		V_2 = L_17;
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_0067;
 	}
 
 IL_005a:
 	{
-		String_t* L_15 = ___0_key;
+		String_t* L_18 = ___0_key;
 		il2cpp_codegen_runtime_class_init_inline(RMS_tAA2A6E6C6EDE77E70CBF86D932C72C40824D0917_il2cpp_TypeInfo_var);
-		RMS_dropLegacyPrefs_mDF713180B3E842CDEA4C616EAF25B7CF35F4F1F2(L_15, NULL);
-		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_16 = V_1;
-		SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_17;
-		L_17 = ArrayCast_cast_m5E707C37F6B831962721F1842AA0ACCDB61AB33D(L_16, NULL);
-		return L_17;
+		RMS_dropLegacyPrefs_mDF713180B3E842CDEA4C616EAF25B7CF35F4F1F2(L_18, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_19 = V_1;
+		SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_20;
+		L_20 = ArrayCast_cast_m5E707C37F6B831962721F1842AA0ACCDB61AB33D(L_19, NULL);
+		return L_20;
 	}
 
 IL_0067:
 	{
-		SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_18 = V_2;
-		return L_18;
+		SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_21 = V_2;
+		return L_21;
 	}
 }
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RMS_dropLegacyPrefs_mDF713180B3E842CDEA4C616EAF25B7CF35F4F1F2 (String_t* ___0_key, const RuntimeMethod* method) 
@@ -11378,7 +11420,8 @@ IL_001d_1:
 
 CATCH_001f:
 	{
-		IL2CPP_POP_ACTIVE_EXCEPTION();
+		Exception_t* L_4 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_0022;
 	}
 
@@ -11530,7 +11573,8 @@ IL_004c_2:
 
 CATCH_0059_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_12 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0066;
 			}
 		}
@@ -11610,6 +11654,7 @@ IL_0021:
 
 IL_0033:
 	{
+		il2cpp_codegen_runtime_class_init_inline(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Char_t521A6F19B456D956AF452D926C32709DC03D6B17_il2cpp_TypeInfo_var)));
 		String_t* L_9;
 		L_9 = Char_ToString_m2A308731F9577C06AF3C0901234E2EAC8327410C((&___0_c), NULL);
 		String_t* L_10;
@@ -11782,7 +11827,8 @@ IL_0046_1:
 
 CATCH_004e:
 	{
-		IL2CPP_POP_ACTIVE_EXCEPTION();
+		Exception_t* L_15 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_0051;
 	}
 
@@ -20532,36 +20578,37 @@ IL_045b:
 
 CATCH_046d:
 	{
-		IL2CPP_POP_ACTIVE_EXCEPTION();
+		Exception_t* L_104 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_0470;
 	}
 
 IL_0470:
 	{
 		il2cpp_codegen_runtime_class_init_inline(mResources_t12BC8BD42B001DD4554ED5984341DD04F3BC2B91_il2cpp_TypeInfo_var);
-		String_t* L_104 = ((mResources_t12BC8BD42B001DD4554ED5984341DD04F3BC2B91_StaticFields*)il2cpp_codegen_static_fields_for(mResources_t12BC8BD42B001DD4554ED5984341DD04F3BC2B91_il2cpp_TypeInfo_var))->___CONNECTING;
+		String_t* L_105 = ((mResources_t12BC8BD42B001DD4554ED5984341DD04F3BC2B91_StaticFields*)il2cpp_codegen_static_fields_for(mResources_t12BC8BD42B001DD4554ED5984341DD04F3BC2B91_il2cpp_TypeInfo_var))->___CONNECTING;
 		il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3CD48094BFAD92000A2DA9D7F377686FA3C09F52_il2cpp_TypeInfo_var);
-		GameCanvas_startWaitDlg_mBF20BE7E8D1CB1469CAA58E009B62A32F14AB6CC(L_104, NULL);
+		GameCanvas_startWaitDlg_mBF20BE7E8D1CB1469CAA58E009B62A32F14AB6CC(L_105, NULL);
 		il2cpp_codegen_runtime_class_init_inline(SelectServerScr_tE1B9BC09759B71A062557C55569EB7876405B7FE_il2cpp_TypeInfo_var);
-		int32_t L_105 = ((SelectServerScr_tE1B9BC09759B71A062557C55569EB7876405B7FE_StaticFields*)il2cpp_codegen_static_fields_for(SelectServerScr_tE1B9BC09759B71A062557C55569EB7876405B7FE_il2cpp_TypeInfo_var))->___ipSelect;
-		if ((((int32_t)L_105) >= ((int32_t)0)))
+		int32_t L_106 = ((SelectServerScr_tE1B9BC09759B71A062557C55569EB7876405B7FE_StaticFields*)il2cpp_codegen_static_fields_for(SelectServerScr_tE1B9BC09759B71A062557C55569EB7876405B7FE_il2cpp_TypeInfo_var))->___ipSelect;
+		if ((((int32_t)L_106) >= ((int32_t)0)))
 		{
 			goto IL_0489;
 		}
 	}
 	{
 		il2cpp_codegen_runtime_class_init_inline(GameMidlet_t86FA3A6E99CFF2896E8614CA1BA9AD11E1A63B18_il2cpp_TypeInfo_var);
-		int32_t L_106;
-		L_106 = GameMidlet_GetWorldIndex_m5618206EA25B7F792443A19192C629AFDD71B04C(NULL);
-		G_B51_0 = L_106;
+		int32_t L_107;
+		L_107 = GameMidlet_GetWorldIndex_m5618206EA25B7F792443A19192C629AFDD71B04C(NULL);
+		G_B51_0 = L_107;
 		goto IL_048e;
 	}
 
 IL_0489:
 	{
 		il2cpp_codegen_runtime_class_init_inline(SelectServerScr_tE1B9BC09759B71A062557C55569EB7876405B7FE_il2cpp_TypeInfo_var);
-		int32_t L_107 = ((SelectServerScr_tE1B9BC09759B71A062557C55569EB7876405B7FE_StaticFields*)il2cpp_codegen_static_fields_for(SelectServerScr_tE1B9BC09759B71A062557C55569EB7876405B7FE_il2cpp_TypeInfo_var))->___ipSelect;
-		G_B51_0 = L_107;
+		int32_t L_108 = ((SelectServerScr_tE1B9BC09759B71A062557C55569EB7876405B7FE_StaticFields*)il2cpp_codegen_static_fields_for(SelectServerScr_tE1B9BC09759B71A062557C55569EB7876405B7FE_il2cpp_TypeInfo_var))->___ipSelect;
+		G_B51_0 = L_108;
 	}
 
 IL_048e:
@@ -20571,20 +20618,20 @@ IL_048e:
 		il2cpp_codegen_runtime_class_init_inline(GameCanvas_t3CD48094BFAD92000A2DA9D7F377686FA3C09F52_il2cpp_TypeInfo_var);
 		GameCanvas_connect_m8099549EAF8BFBD743D6FC1A40DDECE0090CF482(4, NULL);
 		il2cpp_codegen_runtime_class_init_inline(mResources_t12BC8BD42B001DD4554ED5984341DD04F3BC2B91_il2cpp_TypeInfo_var);
-		String_t* L_108 = ((mResources_t12BC8BD42B001DD4554ED5984341DD04F3BC2B91_StaticFields*)il2cpp_codegen_static_fields_for(mResources_t12BC8BD42B001DD4554ED5984341DD04F3BC2B91_il2cpp_TypeInfo_var))->___LOGGING;
-		GameCanvas_startWaitDlg_mBF20BE7E8D1CB1469CAA58E009B62A32F14AB6CC(L_108, NULL);
-		Service_tE3EB1F3FC875575804A6E77D8503AF18289F8EE2* L_109;
-		L_109 = Service_gI_m91724E03B681C0C5E89D092CEC4A8893A1254395(NULL);
-		NullCheck(L_109);
-		Service_setClientType_mAD4FDA7FEC5DF39B8B89E97302847320ED0A7261(L_109, NULL);
+		String_t* L_109 = ((mResources_t12BC8BD42B001DD4554ED5984341DD04F3BC2B91_StaticFields*)il2cpp_codegen_static_fields_for(mResources_t12BC8BD42B001DD4554ED5984341DD04F3BC2B91_il2cpp_TypeInfo_var))->___LOGGING;
+		GameCanvas_startWaitDlg_mBF20BE7E8D1CB1469CAA58E009B62A32F14AB6CC(L_109, NULL);
 		Service_tE3EB1F3FC875575804A6E77D8503AF18289F8EE2* L_110;
 		L_110 = Service_gI_m91724E03B681C0C5E89D092CEC4A8893A1254395(NULL);
-		il2cpp_codegen_runtime_class_init_inline(SelectServerScr_tE1B9BC09759B71A062557C55569EB7876405B7FE_il2cpp_TypeInfo_var);
-		String_t* L_111 = ((SelectServerScr_tE1B9BC09759B71A062557C55569EB7876405B7FE_StaticFields*)il2cpp_codegen_static_fields_for(SelectServerScr_tE1B9BC09759B71A062557C55569EB7876405B7FE_il2cpp_TypeInfo_var))->___uname;
-		String_t* L_112 = ((SelectServerScr_tE1B9BC09759B71A062557C55569EB7876405B7FE_StaticFields*)il2cpp_codegen_static_fields_for(SelectServerScr_tE1B9BC09759B71A062557C55569EB7876405B7FE_il2cpp_TypeInfo_var))->___pass;
 		NullCheck(L_110);
-		bool L_113;
-		L_113 = Service_login_m2DEA6CC9AE8E67348C2526B1A2BE63E703E66C25(L_110, L_111, L_112, _stringLiteral110D2371244FFE12A0CCABED0136CFD91512F858, NULL);
+		Service_setClientType_mAD4FDA7FEC5DF39B8B89E97302847320ED0A7261(L_110, NULL);
+		Service_tE3EB1F3FC875575804A6E77D8503AF18289F8EE2* L_111;
+		L_111 = Service_gI_m91724E03B681C0C5E89D092CEC4A8893A1254395(NULL);
+		il2cpp_codegen_runtime_class_init_inline(SelectServerScr_tE1B9BC09759B71A062557C55569EB7876405B7FE_il2cpp_TypeInfo_var);
+		String_t* L_112 = ((SelectServerScr_tE1B9BC09759B71A062557C55569EB7876405B7FE_StaticFields*)il2cpp_codegen_static_fields_for(SelectServerScr_tE1B9BC09759B71A062557C55569EB7876405B7FE_il2cpp_TypeInfo_var))->___uname;
+		String_t* L_113 = ((SelectServerScr_tE1B9BC09759B71A062557C55569EB7876405B7FE_StaticFields*)il2cpp_codegen_static_fields_for(SelectServerScr_tE1B9BC09759B71A062557C55569EB7876405B7FE_il2cpp_TypeInfo_var))->___pass;
+		NullCheck(L_111);
+		bool L_114;
+		L_114 = Service_login_m2DEA6CC9AE8E67348C2526B1A2BE63E703E66C25(L_111, L_112, L_113, _stringLiteral110D2371244FFE12A0CCABED0136CFD91512F858, NULL);
 	}
 
 IL_04c7:
@@ -20710,9 +20757,10 @@ IL_0014_1:
 
 CATCH_0016:
 	{
+		Exception_t* L_1 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
 		il2cpp_codegen_runtime_class_init_inline(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&SelectServerScr_tE1B9BC09759B71A062557C55569EB7876405B7FE_il2cpp_TypeInfo_var)));
 		((SelectServerScr_tE1B9BC09759B71A062557C55569EB7876405B7FE_StaticFields*)il2cpp_codegen_static_fields_for(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&SelectServerScr_tE1B9BC09759B71A062557C55569EB7876405B7FE_il2cpp_TypeInfo_var))))->___serverListRefreshState = 3;
-		IL2CPP_POP_ACTIVE_EXCEPTION();
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_001f;
 	}
 
@@ -23342,6 +23390,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* ServerTile_NewestFile_mA565E6EB661A
 }
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerTile_TryNewer_m1DCF101A66B3117E85B9B2C76246017434F20B06 (String_t* ___0_path, String_t** ___1_best, int64_t* ___2_bestTime, const RuntimeMethod* method) 
 {
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
 	int64_t V_0 = 0;
 	DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D V_1;
 	memset((&V_1), 0, sizeof(V_1));
@@ -23375,6 +23429,7 @@ IL_0011:
 		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_5;
 		L_5 = File_GetLastWriteTimeUtc_m44C0073C3FDB3A95F87D0D6B8A92229FE01761C6(L_4, NULL);
 		V_1 = L_5;
+		il2cpp_codegen_runtime_class_init_inline(DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_il2cpp_TypeInfo_var);
 		int64_t L_6;
 		L_6 = DateTime_get_Ticks_mC2CF04ED0EAB425C72C2532FFC5743777F3C93A6((&V_1), NULL);
 		V_0 = L_6;
@@ -23628,7 +23683,8 @@ IL_002d_1:
 
 CATCH_002f:
 	{
-		IL2CPP_POP_ACTIVE_EXCEPTION();
+		RuntimeObject* L_11 = ((RuntimeObject*)IL2CPP_GET_ACTIVE_EXCEPTION(RuntimeObject*));;
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_0032;
 	}
 
@@ -23638,57 +23694,57 @@ IL_0032:
 	try
 	{
 		{
-			StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_11 = (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)SZArrayNew(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var, (uint32_t)5);
-			StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_12 = L_11;
+			StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_12 = (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)SZArrayNew(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var, (uint32_t)5);
+			StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_13 = L_12;
 			il2cpp_codegen_runtime_class_init_inline(Main_t3B4C0C80910D04AD6E50534BABFAB72F80345E0E_il2cpp_TypeInfo_var);
-			String_t* L_13 = ((Main_t3B4C0C80910D04AD6E50534BABFAB72F80345E0E_StaticFields*)il2cpp_codegen_static_fields_for(Main_t3B4C0C80910D04AD6E50534BABFAB72F80345E0E_il2cpp_TypeInfo_var))->___res;
-			NullCheck(L_12);
-			(L_12)->SetAt(static_cast<il2cpp_array_size_t>(0), (String_t*)L_13);
-			StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_14 = L_12;
-			NullCheck(L_14);
-			(L_14)->SetAt(static_cast<il2cpp_array_size_t>(1), (String_t*)_stringLiteral45E4848AD99097C61F497058628EC311A69F1B78);
-			StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_15 = L_14;
-			il2cpp_codegen_runtime_class_init_inline(mGraphics_t1C25252303413343857E7DE1E833CB9D520072FB_il2cpp_TypeInfo_var);
-			int32_t L_16;
-			L_16 = mGraphics_get_AssetZoom_m1D64B45BDF29CFDF3992CC695081061B3EE171DE(NULL);
-			V_5 = L_16;
-			String_t* L_17;
-			L_17 = Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5((&V_5), NULL);
+			String_t* L_14 = ((Main_t3B4C0C80910D04AD6E50534BABFAB72F80345E0E_StaticFields*)il2cpp_codegen_static_fields_for(Main_t3B4C0C80910D04AD6E50534BABFAB72F80345E0E_il2cpp_TypeInfo_var))->___res;
+			NullCheck(L_13);
+			(L_13)->SetAt(static_cast<il2cpp_array_size_t>(0), (String_t*)L_14);
+			StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_15 = L_13;
 			NullCheck(L_15);
-			(L_15)->SetAt(static_cast<il2cpp_array_size_t>(2), (String_t*)L_17);
-			StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_18 = L_15;
-			NullCheck(L_18);
-			(L_18)->SetAt(static_cast<il2cpp_array_size_t>(3), (String_t*)_stringLiteral5E697046D67075189C4449FB9E70FA6CAED7F040);
-			StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_19 = L_18;
-			String_t* L_20 = ___0_rel;
+			(L_15)->SetAt(static_cast<il2cpp_array_size_t>(1), (String_t*)_stringLiteral45E4848AD99097C61F497058628EC311A69F1B78);
+			StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_16 = L_15;
+			il2cpp_codegen_runtime_class_init_inline(mGraphics_t1C25252303413343857E7DE1E833CB9D520072FB_il2cpp_TypeInfo_var);
+			int32_t L_17;
+			L_17 = mGraphics_get_AssetZoom_m1D64B45BDF29CFDF3992CC695081061B3EE171DE(NULL);
+			V_5 = L_17;
+			String_t* L_18;
+			L_18 = Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5((&V_5), NULL);
+			NullCheck(L_16);
+			(L_16)->SetAt(static_cast<il2cpp_array_size_t>(2), (String_t*)L_18);
+			StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_19 = L_16;
 			NullCheck(L_19);
-			(L_19)->SetAt(static_cast<il2cpp_array_size_t>(4), (String_t*)L_20);
-			String_t* L_21;
-			L_21 = String_Concat_m647EBF831F54B6DF7D5AFA5FD012CF4EE7571B6A(L_19, NULL);
-			Image_t44E3B65D7E7C2E5A20124B9C68D14BD9A1C80C1B* L_22;
-			L_22 = Image_createImage_mF2B2677F74EFEEDA0210B724ED6ECC72AAD34BC8(L_21, NULL);
-			V_4 = L_22;
-			Image_t44E3B65D7E7C2E5A20124B9C68D14BD9A1C80C1B* L_23 = V_4;
-			if (!L_23)
-			{
-				goto IL_008a_1;
-			}
-		}
-		{
+			(L_19)->SetAt(static_cast<il2cpp_array_size_t>(3), (String_t*)_stringLiteral5E697046D67075189C4449FB9E70FA6CAED7F040);
+			StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_20 = L_19;
+			String_t* L_21 = ___0_rel;
+			NullCheck(L_20);
+			(L_20)->SetAt(static_cast<il2cpp_array_size_t>(4), (String_t*)L_21);
+			String_t* L_22;
+			L_22 = String_Concat_m647EBF831F54B6DF7D5AFA5FD012CF4EE7571B6A(L_20, NULL);
+			Image_t44E3B65D7E7C2E5A20124B9C68D14BD9A1C80C1B* L_23;
+			L_23 = Image_createImage_mF2B2677F74EFEEDA0210B724ED6ECC72AAD34BC8(L_22, NULL);
+			V_4 = L_23;
 			Image_t44E3B65D7E7C2E5A20124B9C68D14BD9A1C80C1B* L_24 = V_4;
-			NullCheck(L_24);
-			Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_25 = L_24->___texture;
-			il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-			bool L_26;
-			L_26 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_25, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-			if (!L_26)
+			if (!L_24)
 			{
 				goto IL_008a_1;
 			}
 		}
 		{
-			Image_t44E3B65D7E7C2E5A20124B9C68D14BD9A1C80C1B* L_27 = V_4;
-			V_3 = L_27;
+			Image_t44E3B65D7E7C2E5A20124B9C68D14BD9A1C80C1B* L_25 = V_4;
+			NullCheck(L_25);
+			Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_26 = L_25->___texture;
+			il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+			bool L_27;
+			L_27 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_26, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+			if (!L_27)
+			{
+				goto IL_008a_1;
+			}
+		}
+		{
+			Image_t44E3B65D7E7C2E5A20124B9C68D14BD9A1C80C1B* L_28 = V_4;
+			V_3 = L_28;
 			goto IL_0091;
 		}
 
@@ -23709,7 +23765,8 @@ IL_008a_1:
 
 CATCH_008c:
 	{
-		IL2CPP_POP_ACTIVE_EXCEPTION();
+		RuntimeObject* L_29 = ((RuntimeObject*)IL2CPP_GET_ACTIVE_EXCEPTION(RuntimeObject*));;
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_008f;
 	}
 
@@ -23720,8 +23777,8 @@ IL_008f:
 
 IL_0091:
 	{
-		Image_t44E3B65D7E7C2E5A20124B9C68D14BD9A1C80C1B* L_28 = V_3;
-		return L_28;
+		Image_t44E3B65D7E7C2E5A20124B9C68D14BD9A1C80C1B* L_30 = V_3;
+		return L_30;
 	}
 }
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerTile_Request_m9F165E0C9541D353ECAB594095AE039382793362 (String_t* ___0_rel, const RuntimeMethod* method) 
@@ -23869,7 +23926,8 @@ IL_0064:
 
 CATCH_007d:
 	{
-		IL2CPP_POP_ACTIVE_EXCEPTION();
+		RuntimeObject* L_25 = ((RuntimeObject*)IL2CPP_GET_ACTIVE_EXCEPTION(RuntimeObject*));;
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_0080;
 	}
 
@@ -24051,7 +24109,8 @@ IL_001c_1:
 
 CATCH_0039:
 	{
-		IL2CPP_POP_ACTIVE_EXCEPTION();
+		RuntimeObject* L_14 = ((RuntimeObject*)IL2CPP_GET_ACTIVE_EXCEPTION(RuntimeObject*));;
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_003c;
 	}
 
@@ -24255,7 +24314,8 @@ IL_0044_2:
 
 CATCH_0052_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_18 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_005f;
 			}
 		}
@@ -24340,7 +24400,8 @@ IL_0030:
 
 CATCH_0024_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_8 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0031;
 			}
 		}
@@ -24425,7 +24486,8 @@ IL_0030:
 
 CATCH_0024_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_8 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0031;
 			}
 		}
@@ -24510,7 +24572,8 @@ IL_0030:
 
 CATCH_0024_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_8 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0031;
 			}
 		}
@@ -24588,7 +24651,8 @@ IL_0025:
 
 CATCH_0019_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_5 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0026;
 			}
 		}
@@ -24722,7 +24786,8 @@ IL_003d:
 
 CATCH_0031_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_11 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_003e;
 			}
 		}
@@ -24807,7 +24872,8 @@ IL_0031:
 
 CATCH_0025_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_8 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0032;
 			}
 		}
@@ -24892,7 +24958,8 @@ IL_0031:
 
 CATCH_0025_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_8 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0032;
 			}
 		}
@@ -25123,7 +25190,8 @@ IL_0045_1:
 
 CATCH_010e:
 	{
-		IL2CPP_POP_ACTIVE_EXCEPTION();
+		Exception_t* L_45 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_0111;
 	}
 
@@ -25195,7 +25263,8 @@ IL_0025:
 
 CATCH_0019_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_5 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0026;
 			}
 		}
@@ -25286,7 +25355,8 @@ IL_003c:
 
 CATCH_0030_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_9 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_003d;
 			}
 		}
@@ -25384,7 +25454,8 @@ IL_0048:
 
 CATCH_003c_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_12 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0049;
 			}
 		}
@@ -25475,7 +25546,8 @@ IL_003c:
 
 CATCH_0030_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_9 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_003d;
 			}
 		}
@@ -25566,7 +25638,8 @@ IL_003c:
 
 CATCH_0030_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_9 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_003d;
 			}
 		}
@@ -25671,7 +25744,8 @@ IL_0054:
 
 CATCH_0048_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_15 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0055;
 			}
 		}
@@ -25776,7 +25850,8 @@ IL_0054:
 
 CATCH_0048_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_15 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0055;
 			}
 		}
@@ -25874,7 +25949,8 @@ IL_0048:
 
 CATCH_003c_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_12 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0049;
 			}
 		}
@@ -25965,7 +26041,8 @@ IL_003c:
 
 CATCH_0030_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_9 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_003d;
 			}
 		}
@@ -26063,7 +26140,8 @@ IL_0048:
 
 CATCH_003c_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_12 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0049;
 			}
 		}
@@ -26154,7 +26232,8 @@ IL_003c:
 
 CATCH_0030_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_9 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_003d;
 			}
 		}
@@ -26253,7 +26332,8 @@ IL_004e:
 
 CATCH_0042_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_12 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_004f;
 			}
 		}
@@ -26366,7 +26446,8 @@ IL_0066:
 
 CATCH_005a_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_18 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0067;
 			}
 		}
@@ -26465,7 +26546,8 @@ IL_004e:
 
 CATCH_0042_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_12 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_004f;
 			}
 		}
@@ -26672,15 +26754,16 @@ IL_0057_1:
 
 CATCH_010a:
 	{
+		Exception_t* L_51 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
 		V_4 = (bool)0;
-		IL2CPP_POP_ACTIVE_EXCEPTION();
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_0110;
 	}
 
 IL_0110:
 	{
-		bool L_51 = V_4;
-		return L_51;
+		bool L_52 = V_4;
+		return L_52;
 	}
 }
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Service_requestRegisterNew_mF8404BB4867A8A7E2AABB69619E8EB6653588C41 (Service_tE3EB1F3FC875575804A6E77D8503AF18289F8EE2* __this, String_t* ___0_username, String_t* ___1_pass, String_t* ___2_email, const RuntimeMethod* method) 
@@ -26741,7 +26824,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Service_requestRegisterNew_mF8404BB4867A
 
 CATCH_0040:
 	{
-		IL2CPP_POP_ACTIVE_EXCEPTION();
+		Exception_t* L_13 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_0043;
 	}
 
@@ -26793,7 +26877,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Service_requestForgetPass_m3FB8DD0563517
 
 CATCH_0029:
 	{
-		IL2CPP_POP_ACTIVE_EXCEPTION();
+		Exception_t* L_7 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_002c;
 	}
 
@@ -26859,7 +26944,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Service_requestForgetPassByIMEI_mEBB1348
 
 CATCH_0041:
 	{
-		IL2CPP_POP_ACTIVE_EXCEPTION();
+		Exception_t* L_13 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_0044;
 	}
 
@@ -26945,7 +27031,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Service_requestChangeZone_m68BFA11C88FDF
 
 CATCH_0034:
 	{
-		IL2CPP_POP_ACTIVE_EXCEPTION();
+		Exception_t* L_10 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_0037;
 	}
 
@@ -27033,7 +27120,8 @@ IL_0053_1:
 
 CATCH_0055:
 	{
-		IL2CPP_POP_ACTIVE_EXCEPTION();
+		Exception_t* L_16 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_0058;
 	}
 
@@ -27133,7 +27221,8 @@ IL_0026_2:
 
 CATCH_0034_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_12 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0041;
 			}
 		}
@@ -27227,7 +27316,8 @@ IL_0053_1:
 
 CATCH_0055:
 	{
-		IL2CPP_POP_ACTIVE_EXCEPTION();
+		Exception_t* L_16 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_0058;
 	}
 
@@ -27281,16 +27371,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Service_selectCharToPlay_m24CDF7C8085896
 
 CATCH_0023:
 	{
-		IL2CPP_POP_ACTIVE_EXCEPTION();
+		Exception_t* L_6 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_0026;
 	}
 
 IL_0026:
 	{
-		RuntimeObject* L_6 = __this->___session;
-		Message_t5457B07B89265B6DA81893753F18B59F14DE492E* L_7 = V_0;
-		NullCheck(L_6);
-		InterfaceActionInvoker1< Message_t5457B07B89265B6DA81893753F18B59F14DE492E* >::Invoke(0, ISession_t6689E6C0C12771180A0FF32B60DBC154CA236335_il2cpp_TypeInfo_var, L_6, L_7);
+		RuntimeObject* L_7 = __this->___session;
+		Message_t5457B07B89265B6DA81893753F18B59F14DE492E* L_8 = V_0;
+		NullCheck(L_7);
+		InterfaceActionInvoker1< Message_t5457B07B89265B6DA81893753F18B59F14DE492E* >::Invoke(0, ISession_t6689E6C0C12771180A0FF32B60DBC154CA236335_il2cpp_TypeInfo_var, L_7, L_8);
 		return;
 	}
 }
@@ -27360,16 +27451,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Service_createChar_mF90D6E1E748524370AA5
 
 CATCH_0048:
 	{
-		IL2CPP_POP_ACTIVE_EXCEPTION();
+		Exception_t* L_15 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_004b;
 	}
 
 IL_004b:
 	{
-		RuntimeObject* L_15 = __this->___session;
-		Message_t5457B07B89265B6DA81893753F18B59F14DE492E* L_16 = V_0;
-		NullCheck(L_15);
-		InterfaceActionInvoker1< Message_t5457B07B89265B6DA81893753F18B59F14DE492E* >::Invoke(0, ISession_t6689E6C0C12771180A0FF32B60DBC154CA236335_il2cpp_TypeInfo_var, L_15, L_16);
+		RuntimeObject* L_16 = __this->___session;
+		Message_t5457B07B89265B6DA81893753F18B59F14DE492E* L_17 = V_0;
+		NullCheck(L_16);
+		InterfaceActionInvoker1< Message_t5457B07B89265B6DA81893753F18B59F14DE492E* >::Invoke(0, ISession_t6689E6C0C12771180A0FF32B60DBC154CA236335_il2cpp_TypeInfo_var, L_16, L_17);
 		return;
 	}
 }
@@ -27443,7 +27535,8 @@ IL_0031:
 
 CATCH_0025_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_8 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0032;
 			}
 		}
@@ -27536,7 +27629,8 @@ IL_003c:
 
 CATCH_0030_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_11 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_003d;
 			}
 		}
@@ -27629,7 +27723,8 @@ IL_003c:
 
 CATCH_0030_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_11 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_003d;
 			}
 		}
@@ -27721,7 +27816,8 @@ IL_003c:
 
 CATCH_0030_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_11 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_003d;
 			}
 		}
@@ -27813,7 +27909,8 @@ IL_003c:
 
 CATCH_0030_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_11 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_003d;
 			}
 		}
@@ -27899,7 +27996,8 @@ IL_0030:
 
 CATCH_0024_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_8 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0031;
 			}
 		}
@@ -27985,7 +28083,8 @@ IL_0030:
 
 CATCH_0024_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_8 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0031;
 			}
 		}
@@ -28071,7 +28170,8 @@ IL_0030:
 
 CATCH_0024_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_8 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0031;
 			}
 		}
@@ -28157,7 +28257,8 @@ IL_0030:
 
 CATCH_0024_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_8 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0031;
 			}
 		}
@@ -28246,7 +28347,8 @@ IL_0030:
 
 CATCH_0024_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_8 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0031;
 			}
 		}
@@ -28259,46 +28361,46 @@ CATCH_0024_1:
 IL_0031:
 	{
 		il2cpp_codegen_runtime_class_init_inline(Char_t442195D71C9B5FBABB22E3CFBC72C7F97224EF5B_il2cpp_TypeInfo_var);
-		Char_t442195D71C9B5FBABB22E3CFBC72C7F97224EF5B* L_8;
-		L_8 = Char_getMyChar_m6E8968AC76842B45499AABDC21291590C2248694(NULL);
-		NullCheck(L_8);
-		ItemU5BU5D_t023EB730A75A87BE676E979F278703BDFCBC3ABD* L_9 = L_8->___arrItemBag;
-		int32_t L_10 = ___0_indexUI;
+		Char_t442195D71C9B5FBABB22E3CFBC72C7F97224EF5B* L_9;
+		L_9 = Char_getMyChar_m6E8968AC76842B45499AABDC21291590C2248694(NULL);
 		NullCheck(L_9);
-		int32_t L_11 = L_10;
-		Item_tD02017A884912D3CA5A7043632951FD30CC9C9ED* L_12 = (L_9)->GetAt(static_cast<il2cpp_array_size_t>(L_11));
-		if (!L_12)
+		ItemU5BU5D_t023EB730A75A87BE676E979F278703BDFCBC3ABD* L_10 = L_9->___arrItemBag;
+		int32_t L_11 = ___0_indexUI;
+		NullCheck(L_10);
+		int32_t L_12 = L_11;
+		Item_tD02017A884912D3CA5A7043632951FD30CC9C9ED* L_13 = (L_10)->GetAt(static_cast<il2cpp_array_size_t>(L_12));
+		if (!L_13)
 		{
 			goto IL_006d;
 		}
 	}
 	{
 		il2cpp_codegen_runtime_class_init_inline(Char_t442195D71C9B5FBABB22E3CFBC72C7F97224EF5B_il2cpp_TypeInfo_var);
-		Char_t442195D71C9B5FBABB22E3CFBC72C7F97224EF5B* L_13;
-		L_13 = Char_getMyChar_m6E8968AC76842B45499AABDC21291590C2248694(NULL);
-		NullCheck(L_13);
-		ItemU5BU5D_t023EB730A75A87BE676E979F278703BDFCBC3ABD* L_14 = L_13->___arrItemBag;
-		int32_t L_15 = ___0_indexUI;
+		Char_t442195D71C9B5FBABB22E3CFBC72C7F97224EF5B* L_14;
+		L_14 = Char_getMyChar_m6E8968AC76842B45499AABDC21291590C2248694(NULL);
 		NullCheck(L_14);
-		int32_t L_16 = L_15;
-		Item_tD02017A884912D3CA5A7043632951FD30CC9C9ED* L_17 = (L_14)->GetAt(static_cast<il2cpp_array_size_t>(L_16));
-		NullCheck(L_17);
-		ItemTemplate_t85D4E2A052AFE3AC6D985EEC0192FFF5D1E4BBBD* L_18 = L_17->___template;
+		ItemU5BU5D_t023EB730A75A87BE676E979F278703BDFCBC3ABD* L_15 = L_14->___arrItemBag;
+		int32_t L_16 = ___0_indexUI;
+		NullCheck(L_15);
+		int32_t L_17 = L_16;
+		Item_tD02017A884912D3CA5A7043632951FD30CC9C9ED* L_18 = (L_15)->GetAt(static_cast<il2cpp_array_size_t>(L_17));
 		NullCheck(L_18);
-		int8_t L_19 = L_18->___type;
-		if ((!(((uint32_t)L_19) == ((uint32_t)((int32_t)24)))))
+		ItemTemplate_t85D4E2A052AFE3AC6D985EEC0192FFF5D1E4BBBD* L_19 = L_18->___template;
+		NullCheck(L_19);
+		int8_t L_20 = L_19->___type;
+		if ((!(((uint32_t)L_20) == ((uint32_t)((int32_t)24)))))
 		{
 			goto IL_006d;
 		}
 	}
 	{
 		il2cpp_codegen_runtime_class_init_inline(GameScr_t3FC16A1B127B877A7A645A434F458E17243DBB95_il2cpp_TypeInfo_var);
-		GameScr_t3FC16A1B127B877A7A645A434F458E17243DBB95* L_20;
-		L_20 = GameScr_gI_mDBC145902FF18AE2D857A8A641E7F8D01C273DC1(NULL);
-		NullCheck(L_20);
-		GameScr_resetButton_m14808A6B7A64CD41A1086CAC0D38126DD5262813(L_20, NULL);
-		String_t* L_21 = ((String_t_StaticFields*)il2cpp_codegen_static_fields_for(String_t_il2cpp_TypeInfo_var))->___Empty;
-		InfoDlg_showWait_m92859DAAF715C478E10335A85A649727FC599F89(L_21, NULL);
+		GameScr_t3FC16A1B127B877A7A645A434F458E17243DBB95* L_21;
+		L_21 = GameScr_gI_mDBC145902FF18AE2D857A8A641E7F8D01C273DC1(NULL);
+		NullCheck(L_21);
+		GameScr_resetButton_m14808A6B7A64CD41A1086CAC0D38126DD5262813(L_21, NULL);
+		String_t* L_22 = ((String_t_StaticFields*)il2cpp_codegen_static_fields_for(String_t_il2cpp_TypeInfo_var))->___Empty;
+		InfoDlg_showWait_m92859DAAF715C478E10335A85A649727FC599F89(L_22, NULL);
 	}
 
 IL_006d:
@@ -28402,7 +28504,8 @@ IL_0030_2:
 
 CATCH_003e_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_13 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_004b;
 			}
 		}
@@ -28520,7 +28623,8 @@ IL_003c_2:
 
 CATCH_004a_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_16 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0057;
 			}
 		}
@@ -28606,7 +28710,8 @@ IL_0030:
 
 CATCH_0024_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_8 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0031;
 			}
 		}
@@ -28684,7 +28789,8 @@ IL_0024:
 
 CATCH_0018_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_5 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0025;
 			}
 		}
@@ -28763,7 +28869,8 @@ IL_0024:
 
 CATCH_0018_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_5 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0025;
 			}
 		}
@@ -28856,7 +28963,8 @@ IL_003c:
 
 CATCH_0030_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_11 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_003d;
 			}
 		}
@@ -28942,7 +29050,8 @@ IL_0030:
 
 CATCH_0024_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_8 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0031;
 			}
 		}
@@ -29049,7 +29158,8 @@ IL_0055:
 
 CATCH_0049_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_17 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0056;
 			}
 		}
@@ -29135,7 +29245,8 @@ IL_0030:
 
 CATCH_0024_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_8 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0031;
 			}
 		}
@@ -29228,7 +29339,8 @@ IL_003c:
 
 CATCH_0030_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_11 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_003d;
 			}
 		}
@@ -29313,7 +29425,8 @@ IL_0030:
 
 CATCH_0024_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_8 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0031;
 			}
 		}
@@ -29394,7 +29507,8 @@ IL_002a:
 
 CATCH_001e_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_5 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_002b;
 			}
 		}
@@ -29472,7 +29586,8 @@ IL_0024:
 
 CATCH_0018_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_5 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0025;
 			}
 		}
@@ -29557,7 +29672,8 @@ IL_0030:
 
 CATCH_0024_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_8 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0031;
 			}
 		}
@@ -29642,7 +29758,8 @@ IL_0030:
 
 CATCH_0024_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_8 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0031;
 			}
 		}
@@ -29778,7 +29895,8 @@ IL_0034_2:
 
 CATCH_0048_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_20 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0055;
 			}
 		}
@@ -29944,7 +30062,8 @@ IL_0058_2:
 
 CATCH_006c_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_28 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0079;
 			}
 		}
@@ -30080,7 +30199,8 @@ IL_0034_2:
 
 CATCH_0048_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_20 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0055;
 			}
 		}
@@ -30173,7 +30293,8 @@ IL_003f:
 
 CATCH_0033_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_10 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0040;
 			}
 		}
@@ -30259,7 +30380,8 @@ IL_0030:
 
 CATCH_0024_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_8 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0031;
 			}
 		}
@@ -30345,7 +30467,8 @@ IL_0030:
 
 CATCH_0024_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_8 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0031;
 			}
 		}
@@ -30431,7 +30554,8 @@ IL_0030:
 
 CATCH_0024_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_8 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0031;
 			}
 		}
@@ -30517,7 +30641,8 @@ IL_0030:
 
 CATCH_0024_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_8 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0031;
 			}
 		}
@@ -30603,7 +30728,8 @@ IL_0030:
 
 CATCH_0024_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_8 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0031;
 			}
 		}
@@ -30682,7 +30808,8 @@ IL_0024:
 
 CATCH_0018_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_5 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0025;
 			}
 		}
@@ -30761,7 +30888,8 @@ IL_0024:
 
 CATCH_0018_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_5 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0025;
 			}
 		}
@@ -30840,7 +30968,8 @@ IL_0024:
 
 CATCH_0018_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_5 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0025;
 			}
 		}
@@ -31026,7 +31155,8 @@ IL_005b_2:
 
 CATCH_006f_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_33 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_007c;
 			}
 		}
@@ -31384,7 +31514,8 @@ IL_0164_1:
 
 CATCH_0166:
 	{
-		IL2CPP_POP_ACTIVE_EXCEPTION();
+		Exception_t* L_69 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_0169;
 	}
 
@@ -31480,7 +31611,8 @@ IL_0039:
 
 CATCH_002d_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_10 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_003a;
 			}
 		}
@@ -31566,7 +31698,8 @@ IL_0030:
 
 CATCH_0024_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_8 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0031;
 			}
 		}
@@ -31645,7 +31778,8 @@ IL_0024:
 
 CATCH_0018_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_5 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0025;
 			}
 		}
@@ -31724,7 +31858,8 @@ IL_0024:
 
 CATCH_0018_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_5 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0025;
 			}
 		}
@@ -31837,7 +31972,8 @@ IL_0032_2:
 
 CATCH_0040_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_15 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_004d;
 			}
 		}
@@ -31990,7 +32126,8 @@ IL_0044_2:
 
 CATCH_0052_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_18 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_005f;
 			}
 		}
@@ -32068,7 +32205,8 @@ IL_0025:
 
 CATCH_0019_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_5 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0026;
 			}
 		}
@@ -32146,7 +32284,8 @@ IL_0025:
 
 CATCH_0019_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_5 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0026;
 			}
 		}
@@ -32224,7 +32363,8 @@ IL_0025:
 
 CATCH_0019_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_5 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0026;
 			}
 		}
@@ -32302,7 +32442,8 @@ IL_0025:
 
 CATCH_0019_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_5 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0026;
 			}
 		}
@@ -32380,7 +32521,8 @@ IL_0025:
 
 CATCH_0019_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_5 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0026;
 			}
 		}
@@ -32466,7 +32608,8 @@ IL_0030:
 
 CATCH_0024_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_8 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0031;
 			}
 		}
@@ -32552,7 +32695,8 @@ IL_0030:
 
 CATCH_0024_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_8 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0031;
 			}
 		}
@@ -32638,7 +32782,8 @@ IL_0030:
 
 CATCH_0024_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_8 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0031;
 			}
 		}
@@ -32724,7 +32869,8 @@ IL_0030:
 
 CATCH_0024_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_8 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0031;
 			}
 		}
@@ -32810,7 +32956,8 @@ IL_0030:
 
 CATCH_0024_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_8 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0031;
 			}
 		}
@@ -32896,7 +33043,8 @@ IL_0030:
 
 CATCH_0024_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_8 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0031;
 			}
 		}
@@ -32981,7 +33129,8 @@ IL_0030:
 
 CATCH_0024_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_8 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0031;
 			}
 		}
@@ -33067,7 +33216,8 @@ IL_0030:
 
 CATCH_0024_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_8 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0031;
 			}
 		}
@@ -33152,7 +33302,8 @@ IL_0031:
 
 CATCH_0025_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_8 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0032;
 			}
 		}
@@ -33237,7 +33388,8 @@ IL_0030:
 
 CATCH_0024_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_8 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0031;
 			}
 		}
@@ -33322,7 +33474,8 @@ IL_0030:
 
 CATCH_0024_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_8 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0031;
 			}
 		}
@@ -33407,7 +33560,8 @@ IL_0030:
 
 CATCH_0024_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_8 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0031;
 			}
 		}
@@ -33587,7 +33741,8 @@ IL_002f_2:
 
 CATCH_003d_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_13 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_004a;
 			}
 		}
@@ -33665,7 +33820,8 @@ IL_0024:
 
 CATCH_0018_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_5 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0025;
 			}
 		}
@@ -33750,7 +33906,8 @@ IL_0030:
 
 CATCH_0024_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_8 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0031;
 			}
 		}
@@ -33829,7 +33986,8 @@ IL_0024:
 
 CATCH_0018_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_5 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0025;
 			}
 		}
@@ -33907,7 +34065,8 @@ IL_0024:
 
 CATCH_0018_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_5 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0025;
 			}
 		}
@@ -33993,7 +34152,8 @@ IL_0030:
 
 CATCH_0024_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_8 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0031;
 			}
 		}
@@ -34125,7 +34285,8 @@ IL_0041_2:
 
 CATCH_0058_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_20 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0065;
 			}
 		}
@@ -34203,7 +34364,8 @@ IL_0024:
 
 CATCH_0018_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_5 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0025;
 			}
 		}
@@ -34288,7 +34450,8 @@ IL_0030:
 
 CATCH_0024_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_8 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0031;
 			}
 		}
@@ -34373,7 +34536,8 @@ IL_0030:
 
 CATCH_0024_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_8 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0031;
 			}
 		}
@@ -34459,7 +34623,8 @@ IL_0030:
 
 CATCH_0024_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_8 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0031;
 			}
 		}
@@ -34551,7 +34716,8 @@ IL_003c:
 
 CATCH_0030_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_10 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_003d;
 			}
 		}
@@ -34643,7 +34809,8 @@ IL_003c:
 
 CATCH_0030_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_10 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_003d;
 			}
 		}
@@ -34953,7 +35120,8 @@ IL_0044_2:
 
 CATCH_0084_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_24 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0091;
 			}
 		}
@@ -35039,7 +35207,8 @@ IL_0030:
 
 CATCH_0024_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_8 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0031;
 			}
 		}
@@ -35159,7 +35328,8 @@ IL_0060:
 
 CATCH_0054_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_18 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0061;
 			}
 		}
@@ -35304,7 +35474,8 @@ IL_0044_2:
 
 CATCH_0052_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_18 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_005f;
 			}
 		}
@@ -35456,7 +35627,8 @@ IL_0051_2:
 
 CATCH_005f_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_21 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_006c;
 			}
 		}
@@ -35548,7 +35720,8 @@ IL_003d:
 
 CATCH_0031_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_11 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_003e;
 			}
 		}
@@ -35722,7 +35895,8 @@ IL_0052_2:
 
 CATCH_0072_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_26 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_007f;
 			}
 		}
@@ -35807,7 +35981,8 @@ IL_0030:
 
 CATCH_0024_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_8 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0031;
 			}
 		}
@@ -35892,7 +36067,8 @@ IL_0030:
 
 CATCH_0024_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_8 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0031;
 			}
 		}
@@ -35984,7 +36160,8 @@ IL_003d:
 
 CATCH_0031_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_11 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_003e;
 			}
 		}
@@ -36069,7 +36246,8 @@ IL_0031:
 
 CATCH_0025_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_8 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0032;
 			}
 		}
@@ -36154,7 +36332,8 @@ IL_0031:
 
 CATCH_0025_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_8 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0032;
 			}
 		}
@@ -36239,7 +36418,8 @@ IL_0031:
 
 CATCH_0025_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_8 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0032;
 			}
 		}
@@ -36317,7 +36497,8 @@ IL_0025:
 
 CATCH_0019_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_5 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0026;
 			}
 		}
@@ -36395,7 +36576,8 @@ IL_0025:
 
 CATCH_0019_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_5 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0026;
 			}
 		}
@@ -36480,7 +36662,8 @@ IL_0031:
 
 CATCH_0025_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_8 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0032;
 			}
 		}
@@ -36558,7 +36741,8 @@ IL_0025:
 
 CATCH_0019_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_5 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0026;
 			}
 		}
@@ -36636,7 +36820,8 @@ IL_0025:
 
 CATCH_0019_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_5 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0026;
 			}
 		}
@@ -36722,7 +36907,8 @@ IL_0030:
 
 CATCH_0024_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_8 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0031;
 			}
 		}
@@ -36807,7 +36993,8 @@ IL_0031:
 
 CATCH_0025_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_8 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0032;
 			}
 		}
@@ -36906,7 +37093,8 @@ IL_0049:
 
 CATCH_003d_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_14 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_004a;
 			}
 		}
@@ -36991,7 +37179,8 @@ IL_0031:
 
 CATCH_0025_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_8 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0032;
 			}
 		}
@@ -37076,7 +37265,8 @@ IL_0031:
 
 CATCH_0025_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_8 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0032;
 			}
 		}
@@ -37154,7 +37344,8 @@ IL_0025:
 
 CATCH_0019_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_5 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0026;
 			}
 		}
@@ -37232,7 +37423,8 @@ IL_0025:
 
 CATCH_0019_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_5 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0026;
 			}
 		}
@@ -37310,7 +37502,8 @@ IL_0025:
 
 CATCH_0019_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_5 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0026;
 			}
 		}
@@ -37402,7 +37595,8 @@ IL_003d:
 
 CATCH_0031_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_11 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_003e;
 			}
 		}
@@ -37487,7 +37681,8 @@ IL_0031:
 
 CATCH_0025_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_8 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0032;
 			}
 		}
@@ -37579,7 +37774,8 @@ IL_003d:
 
 CATCH_0031_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_11 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_003e;
 			}
 		}
@@ -37664,7 +37860,8 @@ IL_0031:
 
 CATCH_0025_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_8 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0032;
 			}
 		}
@@ -37742,7 +37939,8 @@ IL_0025:
 
 CATCH_0019_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_5 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0026;
 			}
 		}
@@ -37827,7 +38025,8 @@ IL_0031:
 
 CATCH_0025_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_8 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0032;
 			}
 		}
@@ -37905,7 +38104,8 @@ IL_0025:
 
 CATCH_0019_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_5 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0026;
 			}
 		}
@@ -37999,7 +38199,8 @@ IL_0041:
 
 CATCH_0035_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_12 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0042;
 			}
 		}
@@ -38085,7 +38286,8 @@ IL_0030:
 
 CATCH_0024_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_8 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0031;
 			}
 		}
@@ -38171,7 +38373,8 @@ IL_0030:
 
 CATCH_0024_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_8 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0031;
 			}
 		}
@@ -38258,7 +38461,8 @@ IL_0035:
 
 CATCH_0029_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_8 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0036;
 			}
 		}
@@ -38352,7 +38556,8 @@ IL_0041:
 
 CATCH_0035_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_11 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0042;
 			}
 		}
@@ -38439,7 +38644,8 @@ IL_0035:
 
 CATCH_0029_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_8 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0036;
 			}
 		}
@@ -38707,7 +38913,8 @@ IL_00ba_2:
 
 CATCH_00ce_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_64 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_00db;
 			}
 		}
@@ -38955,7 +39162,8 @@ IL_00c6_2:
 
 CATCH_00dd_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_61 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_00ea;
 			}
 		}
@@ -39228,7 +39436,8 @@ IL_00ce_2:
 
 CATCH_00d0_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_54 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_00dd;
 			}
 		}
@@ -39314,7 +39523,8 @@ IL_0030:
 
 CATCH_0024_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_8 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0031;
 			}
 		}
@@ -39420,7 +39630,8 @@ IL_0055:
 
 CATCH_0049_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_16 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0056;
 			}
 		}
@@ -39513,7 +39724,8 @@ IL_003c:
 
 CATCH_0030_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_11 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_003d;
 			}
 		}
@@ -39599,7 +39811,8 @@ IL_0030:
 
 CATCH_0024_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_8 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0031;
 			}
 		}
@@ -39671,7 +39884,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Service_requestRegisterIME_m36CA08FDF9EE
 
 CATCH_0041:
 	{
-		IL2CPP_POP_ACTIVE_EXCEPTION();
+		Exception_t* L_13 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_0044;
 	}
 
@@ -39758,7 +39972,8 @@ IL_003c:
 
 CATCH_0030_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_11 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_003d;
 			}
 		}
@@ -39850,7 +40065,8 @@ IL_003d:
 
 CATCH_0031_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_11 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_003e;
 			}
 		}
@@ -39950,7 +40166,8 @@ IL_0048:
 
 CATCH_003c_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_14 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0049;
 			}
 		}
@@ -40078,7 +40295,8 @@ IL_007c:
 
 CATCH_0070_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_26 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_007d;
 			}
 		}
@@ -40164,7 +40382,8 @@ IL_0030:
 
 CATCH_0024_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_8 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0031;
 			}
 		}
@@ -40255,7 +40474,8 @@ IL_003d:
 
 CATCH_0031_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_10 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_003e;
 			}
 		}
@@ -40542,7 +40762,8 @@ IL_00d0_2:
 
 CATCH_00de_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_58 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_00eb;
 			}
 		}
@@ -40678,7 +40899,8 @@ IL_0034_2:
 
 CATCH_0048_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_20 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0055;
 			}
 		}
@@ -40770,7 +40992,8 @@ IL_003c:
 
 CATCH_0030_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_10 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_003d;
 			}
 		}
@@ -40862,7 +41085,8 @@ IL_003c:
 
 CATCH_0030_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_10 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_003d;
 			}
 		}
@@ -40929,7 +41153,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Service_sendGPS_m9E1CC592A272CAC76AA654A
 
 CATCH_0039:
 	{
-		IL2CPP_POP_ACTIVE_EXCEPTION();
+		Exception_t* L_9 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_003c;
 	}
 
@@ -40988,7 +41213,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Service_doRemoveVithu_m1FA5FE0E71E9634BF
 
 CATCH_0030:
 	{
-		IL2CPP_POP_ACTIVE_EXCEPTION();
+		Exception_t* L_8 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_0033;
 	}
 
@@ -41074,7 +41300,8 @@ IL_003c:
 
 CATCH_0030_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_10 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_003d;
 			}
 		}
@@ -41166,7 +41393,8 @@ IL_003c:
 
 CATCH_0030_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_10 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_003d;
 			}
 		}
@@ -41251,7 +41479,8 @@ IL_0030:
 
 CATCH_0024_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_7 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0031;
 			}
 		}
@@ -41336,7 +41565,8 @@ IL_0030:
 
 CATCH_0024_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_7 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0031;
 			}
 		}
@@ -41435,7 +41665,8 @@ IL_0048:
 
 CATCH_003c_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_13 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0049;
 			}
 		}
@@ -41520,7 +41751,8 @@ IL_0030:
 
 CATCH_0024_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_7 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0031;
 			}
 		}
@@ -41612,7 +41844,8 @@ IL_003c:
 
 CATCH_0030_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_10 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_003d;
 			}
 		}
@@ -41704,7 +41937,8 @@ IL_003c:
 
 CATCH_0030_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_10 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_003d;
 			}
 		}
@@ -41796,7 +42030,8 @@ IL_003c:
 
 CATCH_0030_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_10 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_003d;
 			}
 		}
@@ -41888,7 +42123,8 @@ IL_003c:
 
 CATCH_0030_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_10 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_003d;
 			}
 		}
@@ -41979,7 +42215,8 @@ IL_003c:
 
 CATCH_0030_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_9 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_003d;
 			}
 		}
@@ -42092,7 +42329,8 @@ IL_003a_2:
 
 CATCH_0048_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_14 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0055;
 			}
 		}
@@ -42177,7 +42415,8 @@ IL_0030:
 
 CATCH_0024_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_7 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0031;
 			}
 		}
@@ -42294,7 +42533,8 @@ IL_0026_2:
 
 CATCH_0039_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_12 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0046;
 			}
 		}
@@ -42406,7 +42646,8 @@ IL_0060:
 
 CATCH_0054_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_18 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0061;
 			}
 		}
@@ -42511,7 +42752,8 @@ IL_0054:
 
 CATCH_0048_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_15 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0055;
 			}
 		}
@@ -42610,7 +42852,8 @@ IL_0048:
 
 CATCH_003c_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_13 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0049;
 			}
 		}
@@ -42710,7 +42953,8 @@ IL_0050:
 
 CATCH_0044_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_13 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0051;
 			}
 		}
@@ -42817,7 +43061,8 @@ IL_005c:
 
 CATCH_0050_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_16 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_005d;
 			}
 		}
@@ -42910,7 +43155,8 @@ IL_0044:
 
 CATCH_0038_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_10 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0045;
 			}
 		}
@@ -43023,7 +43269,8 @@ IL_003a_2:
 
 CATCH_0048_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_14 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0055;
 			}
 		}
@@ -43329,7 +43576,8 @@ IL_0118_2:
 
 CATCH_0126_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_57 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0133;
 			}
 		}
@@ -43598,7 +43846,8 @@ IL_003a_2:
 
 CATCH_0048_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_14 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0055;
 			}
 		}
@@ -43696,7 +43945,8 @@ IL_0049:
 
 CATCH_003d_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_12 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_004a;
 			}
 		}
@@ -43803,7 +44053,8 @@ IL_005b:
 
 CATCH_004f_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_16 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_005c;
 			}
 		}
@@ -43915,7 +44166,8 @@ IL_0061:
 
 CATCH_0055_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_18 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0062;
 			}
 		}
@@ -44007,7 +44259,8 @@ IL_003c:
 
 CATCH_0030_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_10 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_003d;
 			}
 		}
@@ -44115,7 +44368,8 @@ IL_005b:
 
 CATCH_004f_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_17 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_005c;
 			}
 		}
@@ -44220,7 +44474,8 @@ IL_0054:
 
 CATCH_0048_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_15 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0055;
 			}
 		}
@@ -44332,7 +44587,8 @@ IL_0060:
 
 CATCH_0054_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_18 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0061;
 			}
 		}
@@ -44423,7 +44679,8 @@ IL_003c:
 
 CATCH_0030_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_9 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_003d;
 			}
 		}
@@ -44521,7 +44778,8 @@ IL_0048:
 
 CATCH_003c_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_12 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0049;
 			}
 		}
@@ -44612,7 +44870,8 @@ IL_003d:
 
 CATCH_0031_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_9 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_003e;
 			}
 		}
@@ -44710,7 +44969,8 @@ IL_0049:
 
 CATCH_003d_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_12 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_004a;
 			}
 		}
@@ -44801,7 +45061,8 @@ IL_003d:
 
 CATCH_0031_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_9 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_003e;
 			}
 		}
@@ -44899,7 +45160,8 @@ IL_0049:
 
 CATCH_003d_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_12 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_004a;
 			}
 		}
@@ -44996,7 +45258,8 @@ IL_0049:
 
 CATCH_003d_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_11 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_004a;
 			}
 		}
@@ -45094,7 +45357,8 @@ IL_0049:
 
 CATCH_003d_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_12 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_004a;
 			}
 		}
@@ -45192,7 +45456,8 @@ IL_0049:
 
 CATCH_003d_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_12 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_004a;
 			}
 		}
@@ -45290,7 +45555,8 @@ IL_0049:
 
 CATCH_003d_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_12 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_004a;
 			}
 		}
@@ -45396,7 +45662,8 @@ IL_005c:
 
 CATCH_0050_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_15 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_005d;
 			}
 		}
@@ -45481,7 +45748,8 @@ IL_0030:
 
 CATCH_0024_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_7 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0031;
 			}
 		}
@@ -45598,7 +45866,8 @@ IL_0026_2:
 
 CATCH_0039_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_12 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0046;
 			}
 		}
@@ -45703,7 +45972,8 @@ IL_0054:
 
 CATCH_0048_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_15 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0055;
 			}
 		}
@@ -45794,7 +46064,8 @@ IL_003c:
 
 CATCH_0030_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_9 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_003d;
 			}
 		}
@@ -45879,7 +46150,8 @@ IL_0030:
 
 CATCH_0024_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_7 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0031;
 			}
 		}
@@ -45971,7 +46243,8 @@ IL_003c:
 
 CATCH_0030_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_10 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_003d;
 			}
 		}
@@ -46063,7 +46336,8 @@ IL_003c:
 
 CATCH_0030_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_10 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_003d;
 			}
 		}
@@ -46155,7 +46429,8 @@ IL_003c:
 
 CATCH_0030_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_10 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_003d;
 			}
 		}
@@ -46240,7 +46515,8 @@ IL_0030:
 
 CATCH_0024_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_7 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0031;
 			}
 		}
@@ -46325,7 +46601,8 @@ IL_0030:
 
 CATCH_0024_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_7 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0031;
 			}
 		}
@@ -46417,7 +46694,8 @@ IL_003d:
 
 CATCH_0031_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_10 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_003e;
 			}
 		}
@@ -46502,7 +46780,8 @@ IL_0030:
 
 CATCH_0024_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_7 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0031;
 			}
 		}
@@ -46587,7 +46866,8 @@ IL_0030:
 
 CATCH_0024_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_7 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0031;
 			}
 		}
@@ -46684,7 +46964,8 @@ IL_0036:
 
 CATCH_002a_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_6 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0037;
 			}
 		}
@@ -46787,7 +47068,8 @@ IL_003e:
 
 CATCH_0032_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_10 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_003f;
 			}
 		}
@@ -46898,7 +47180,8 @@ IL_004c:
 
 CATCH_0040_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_14 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_004d;
 			}
 		}
@@ -47009,7 +47292,8 @@ IL_004c:
 
 CATCH_0040_1:
 			{
-				IL2CPP_POP_ACTIVE_EXCEPTION();
+				Exception_t* L_14 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_004d;
 			}
 		}

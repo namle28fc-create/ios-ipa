@@ -20,10 +20,14 @@
     #define BASELIB_PLATFORM_WASI 1
 #elif defined(__APPLE__)
     #include <TargetConditionals.h>
-// TODO: replace with actual define from TargetConditionals.h once it's there
-// Also remove the defined(TARGET_OS_BRATWURST) check, it's there to silence warnings on undefined symbols used
+    #if !defined(TARGET_OS_VISION)
+        #define TARGET_OS_VISION 0
+    #endif
+// TODO: Remove when Bratwurst is removed.
     #if defined(TARGET_OS_BRATWURST) && TARGET_OS_BRATWURST
         #define BASELIB_PLATFORM_BRATWURST 1
+    #elif TARGET_OS_VISION
+        #define BASELIB_PLATFORM_VISIONOS 1
     #elif TARGET_OS_IOS
         #define BASELIB_PLATFORM_IOS 1
     #elif TARGET_OS_TV

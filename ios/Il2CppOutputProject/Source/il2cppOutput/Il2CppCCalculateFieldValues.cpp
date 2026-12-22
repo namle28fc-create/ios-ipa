@@ -8056,69 +8056,6 @@ struct SpineSkillDirector_tD968F202C22E435CB9F64DDD30AD8B0C0BDFBAE6  : public Ru
 struct SpineSkillDirector_t4DECDD30258B57D2D815DFF600D88D0275FA93E2  : public RuntimeObject
 {
 };
-struct SpineSkillEntry_tDD7747392EA8C0E0581CD257D09413805AC71B25  : public RuntimeObject
-{
-	String_t* ___castAnim;
-	String_t* ___hitAnim;
-	String_t* ___castSkeleton;
-	String_t* ___hitSkeleton;
-	float ___scale;
-	float ___hitScale;
-	float ___castSpeed;
-	float ___hitSpeed;
-	float ___offsetX;
-	float ___offsetY;
-	float ___hitOffsetX;
-	float ___hitOffsetY;
-	int32_t ___anchorMode;
-	int32_t ___syncMode;
-	bool ___renderBehind;
-	bool ___hitAfterCast;
-	bool ___flipFacing;
-	bool ___discover;
-};
-struct SpineSkillEntry_t4C92F084A4C8C7B7001FD259A8834C3193BA3C29  : public RuntimeObject
-{
-	String_t* ___castAnim;
-	String_t* ___hitAnim;
-	String_t* ___castSkeleton;
-	String_t* ___hitSkeleton;
-	float ___scale;
-	float ___hitScale;
-	float ___castSpeed;
-	float ___hitSpeed;
-	float ___offsetX;
-	float ___offsetY;
-	float ___hitOffsetX;
-	float ___hitOffsetY;
-	int32_t ___anchorMode;
-	int32_t ___syncMode;
-	bool ___renderBehind;
-	bool ___hitAfterCast;
-	bool ___flipFacing;
-	bool ___discover;
-};
-struct SpineSkillEntry_t85EFB5CFF925054113B4253FAE2B78F637C81B56  : public RuntimeObject
-{
-	String_t* ___castAnim;
-	String_t* ___hitAnim;
-	String_t* ___castSkeleton;
-	String_t* ___hitSkeleton;
-	float ___scale;
-	float ___hitScale;
-	float ___castSpeed;
-	float ___hitSpeed;
-	float ___offsetX;
-	float ___offsetY;
-	float ___hitOffsetX;
-	float ___hitOffsetY;
-	int32_t ___anchorMode;
-	int32_t ___syncMode;
-	bool ___renderBehind;
-	bool ___hitAfterCast;
-	bool ___flipFacing;
-	bool ___discover;
-};
 struct SpineSkillLayer_tDF51431254F16E95394711C318DB4F2060947088  : public RuntimeObject
 {
 	String_t* ___skeleton;
@@ -12146,61 +12083,17 @@ struct U3CU3Ec_t563ADF049915505FC5F92CFB7790DE37EC657090  : public RuntimeObject
 struct U3CU3Ec_t8453E4E43E6BFB27395F0D94761EB3B4D883566B  : public RuntimeObject
 {
 };
-struct ActiveRow_t41A83998552983B38FC4031AF296D8FAF1C59C31  : public RuntimeObject
-{
-	String_t* ___s;
-	mFont_tACAC801D855571BA75D16FF2511EB748DFEA9BE7* ___f;
-	float ___alpha;
-	float ___ySlide;
-	int32_t ___timer;
-	int32_t ___totalTimer;
-	int32_t ___textWidth;
-	int32_t ___state;
-};
 struct U3CU3Ec__DisplayClass19_0_tE45053EC927BE8F07E748644644DA687F7C98A08  : public RuntimeObject
 {
 	InfoItem_t1CEA10FBCCAEA219E58D5F2EBD56AF4AB0CEA46E* ___item;
-};
-struct ActiveRow_tAD660960360A0EEE8B485B8E6967B8A26B9CC915  : public RuntimeObject
-{
-	String_t* ___s;
-	mFont_t97EDD9503592D93D7C6CE1E8FD54D0DBB403A1CE* ___f;
-	float ___alpha;
-	float ___ySlide;
-	int32_t ___timer;
-	int32_t ___totalTimer;
-	int32_t ___textWidth;
-	int32_t ___state;
 };
 struct U3CU3Ec__DisplayClass19_0_tA995EDC89B157618DB29BB09CF42D1E3310632A0  : public RuntimeObject
 {
 	InfoItem_tACF266B3943ADD45618C0F3484F9951029E6A49A* ___item;
 };
-struct ActiveRow_t7241D9896DF984DA4871F3900015BF9BC7E192AE  : public RuntimeObject
-{
-	String_t* ___s;
-	mFont_t49C6581497372ABC5AB5A477F794A8B26C4570B1* ___f;
-	float ___alpha;
-	float ___ySlide;
-	int32_t ___timer;
-	int32_t ___totalTimer;
-	int32_t ___textWidth;
-	int32_t ___state;
-};
 struct U3CU3Ec__DisplayClass19_0_t1464DBBDC8411723E325E1FECBA39753D889B219  : public RuntimeObject
 {
 	InfoItem_t621FFAFEB0ACD38671BB925AE816595625CEB31D* ___item;
-};
-struct ActiveRow_tC44823992700E26F7D105E282F0FF49584CA8502  : public RuntimeObject
-{
-	String_t* ___s;
-	mFont_t1BF9C7F659D46AC10DB6228B122DFEDCB843A910* ___f;
-	float ___alpha;
-	float ___ySlide;
-	int32_t ___timer;
-	int32_t ___totalTimer;
-	int32_t ___textWidth;
-	int32_t ___state;
 };
 struct U3CU3Ec_tCE1C8EB36871BB25C245A7ED066621706E7FBC57  : public RuntimeObject
 {
@@ -14784,14 +14677,6 @@ struct LruImageCache_tF15C98639C131573B4838FA3D3A85B46FFC68ECD  : public Runtime
 	int32_t ____count;
 	int32_t ____cap;
 };
-struct MessagePart_t4FF17A8E39F3C15C3BDAEFAF31E5C36F6F1ADC4D  : public RuntimeObject
-{
-	int32_t ___type;
-	String_t* ___text;
-	EmojiInfo_t023C4C910CA949BD1153AB04A02EB47112037F47* ___emoji;
-	mFont_tACAC801D855571BA75D16FF2511EB748DFEA9BE7* ___font;
-	int32_t ___w;
-};
 struct EmojiFrame_t22084D5BF496916D0FF77D1AE58397665C9E5E94  : public RuntimeObject
 {
 	int32_t ___x;
@@ -14812,14 +14697,6 @@ struct LruImageCache_t1CD41E8BD920F5962F4136FF1D5C67F6553F08B1  : public Runtime
 	ImageU5BU5D_t01DF541495D8B058F2C04286B109C44731782BA6* ____vals;
 	int32_t ____count;
 	int32_t ____cap;
-};
-struct MessagePart_tFBE1F46A6C30F79F45D243E1FF86329DBD356B72  : public RuntimeObject
-{
-	int32_t ___type;
-	String_t* ___text;
-	EmojiInfo_tF9D899BC6DC5DB8178224C3E3DF280152F470D8C* ___emoji;
-	mFont_t97EDD9503592D93D7C6CE1E8FD54D0DBB403A1CE* ___font;
-	int32_t ___w;
 };
 struct EmojiFrame_t769E105E349AA3077B764BFB884496B8AA640D50  : public RuntimeObject
 {
@@ -14842,14 +14719,6 @@ struct LruImageCache_t0723D7902567FD3DF27536C124946AF002F0C555  : public Runtime
 	int32_t ____count;
 	int32_t ____cap;
 };
-struct MessagePart_t4ABA796C655889EB7926761FF3F2F5D7A18E3AB3  : public RuntimeObject
-{
-	int32_t ___type;
-	String_t* ___text;
-	EmojiInfo_tED5666AA08B0F9EFC9C4598828A080688F24F328* ___emoji;
-	mFont_t49C6581497372ABC5AB5A477F794A8B26C4570B1* ___font;
-	int32_t ___w;
-};
 struct EmojiFrame_t18789583915A60278F8A10075A71278B58ED7B52  : public RuntimeObject
 {
 	int32_t ___x;
@@ -14870,14 +14739,6 @@ struct LruImageCache_t4CEDB97C9ED8A04FEFA446C443C25043DF3ACB2B  : public Runtime
 	ImageU5BU5D_tD0B76B4523171CE76A793197899E49E310A13EA8* ____vals;
 	int32_t ____count;
 	int32_t ____cap;
-};
-struct MessagePart_tC0FF87F75207712199F064E533F4B81C8765268E  : public RuntimeObject
-{
-	int32_t ___type;
-	String_t* ___text;
-	EmojiInfo_tDF88490FA48BF1D79F59BFD167F3C725EDB7746C* ___emoji;
-	mFont_t1BF9C7F659D46AC10DB6228B122DFEDCB843A910* ___font;
-	int32_t ___w;
 };
 struct MailAttachment_t3D94A7DD1472B1E76F76530C9CA1353C75DDA826  : public RuntimeObject
 {
@@ -17931,6 +17792,15 @@ struct EffectAuto_tA1CFB382D0E0A270A7EFDD26A062945000326590  : public Effect2_t5
 	int8_t ___loopCount;
 	int64_t ___endTime;
 	bool ___isInfinite_loop;
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2  : public ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F
+{
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_marshaled_pinvoke
+{
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_marshaled_com
+{
 };
 struct GameScr_t7DBA24E06D787249E531A43317C4E2403E4AF7F6  : public mScreen_tEDD089CBB83B4F3A2F7891873EB18A6C5E999F54
 {
@@ -22507,6 +22377,10 @@ struct As20_t693F145EB604CF4A0553ACBEA422F5DCBAF41881  : public As10_t9FAB3C17E8
 	AutoTask_t8D5D597958DA02107A679C8B650F57DE5274E219* ___taskHelper;
 	int32_t ___PhaiId;
 };
+struct FontStyle_tDD46734FA9BCB99FB315CD7CAD1137EE536136D1 
+{
+	int32_t ___value__;
+};
 struct Npc_t72985E5728337FF5B823BA9EBBB59C7E8FC2348A  : public Char_tAD4A836CEB9BA0C6651AEC6622232BACB068836F
 {
 	NpcTemplate_t4BCAB7769F75C09CF80C60EBED26F50156A79FC4* ___template;
@@ -22550,6 +22424,82 @@ struct ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD
 {
 	intptr_t ___m_Ptr;
 };
+struct SpineAnchorMode_t7ED276AA7BF188D7E41999E2FFBA91A6C59A39BE 
+{
+	int32_t ___value__;
+};
+struct SpineAnchorMode_tFDC3B43F3AB4272DCA48FC2B80BC78D1F5085107 
+{
+	int32_t ___value__;
+};
+struct SpineAnchorMode_t2F6A6EAA29E2BC9C07788971262F8039217F290C 
+{
+	int32_t ___value__;
+};
+struct SpineSyncMode_t1B770D0948FC0AF4C4B41A5DA47A071C012F82C4 
+{
+	int32_t ___value__;
+};
+struct SpineSyncMode_t22F465ED5E7C624ABA196EB271CA7E3CBE1A0AB2 
+{
+	int32_t ___value__;
+};
+struct SpineSyncMode_tC3232F9B7868FE6FFF1009D5686467C4C4AB3515 
+{
+	int32_t ___value__;
+};
+struct TabType_tC26CD01E2C514005ABED63AD4D1E77E651636998 
+{
+	int32_t ___value__;
+};
+struct TabType_tF909BE87E7A5B23BC8EA35FB6732AD9AAC144B56 
+{
+	int32_t ___value__;
+};
+struct TabType_t38A467426EF55128D86DD8798CA5923270D01DBA 
+{
+	int32_t ___value__;
+};
+struct TabType_tC3369FA3F56F4875BB019BC1461FF31ABB91894B 
+{
+	int32_t ___value__;
+};
+struct TextAnchor_tA46E794186AC1CD0F22888652F589EBF7DFDF830 
+{
+	int32_t ___value__;
+};
+struct TouchScreenKeyboardType_tB7865F3DC43FF03CC5E437916ED9D2D799E3B8E7 
+{
+	int32_t ___value__;
+};
+struct TouchScreenKeyboardType_t6857556F73CE2A251B1D39A813967C74002FA603 
+{
+	int32_t ___value__;
+};
+struct TouchScreenKeyboardType_t3BAB798F17F7B8DCA0AB1043A0336E43EF67EDB2 
+{
+	int32_t ___value__;
+};
+struct TouchScreenKeyboardType_t82D21A784B5736DA19CD68B9726384D27BF30E4A 
+{
+	int32_t ___value__;
+};
+struct iPhoneGeneration_tE4093BA960BF605B4A0A3DB39815DB0BA4408D3B 
+{
+	int32_t ___value__;
+};
+struct iPhoneGeneration_t164C076F460B0786D0402C9E11D4B3CC703A0D14 
+{
+	int32_t ___value__;
+};
+struct iPhoneGeneration_t4F656C532F13FAA08820AFAF85943B5518BEAF59 
+{
+	int32_t ___value__;
+};
+struct iPhoneGeneration_t94E376B81C92B0CBB8091BC1D9EF1B667B4D53D1 
+{
+	int32_t ___value__;
+};
 struct mFont_tACAC801D855571BA75D16FF2511EB748DFEA9BE7  : public RuntimeObject
 {
 	int32_t ___space;
@@ -22567,84 +22517,6 @@ struct mFont_tACAC801D855571BA75D16FF2511EB748DFEA9BE7  : public RuntimeObject
 	int32_t ___fstyle;
 	String_t* ___st1;
 	String_t* ___st2;
-};
-struct mFont_t97EDD9503592D93D7C6CE1E8FD54D0DBB403A1CE  : public RuntimeObject
-{
-	int32_t ___space;
-	Image_t465F017E2CF22CFD1E63179753DEC9B48222C6E6* ___imgFont;
-	String_t* ___strFont;
-	Int32U5BU5DU5BU5D_t179D865D5B30EFCBC50F82C9774329C15943466E* ___fImages;
-	bool ___useBanVipBitmap;
-	bool ___isNroTtf;
-	Font_tC95270EA3198038970422D78B74A7F2E218A96B6* ___myFont;
-	int32_t ___height;
-	int32_t ___wO;
-	bool ____uguiThick;
-	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___color1;
-	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___color2;
-	float ___customSize;
-	mFont_t97EDD9503592D93D7C6CE1E8FD54D0DBB403A1CE* ___flyFallback;
-	int8_t ___id;
-	int32_t ___fstyle;
-	String_t* ___st1;
-	String_t* ___st2;
-	GUIStyle_t20BA2F9F3FE9D13AAA607EEEBE5547835A6F6580* ____measureStyle;
-	GUIStyle_t20BA2F9F3FE9D13AAA607EEEBE5547835A6F6580* ____drawStyle;
-	int32_t ____drawStyleBaseFontSize;
-	int32_t ____drawStyleBaseAlignment;
-	int32_t ____drawStyleBaseFontStyle;
-};
-struct mFont_t49C6581497372ABC5AB5A477F794A8B26C4570B1  : public RuntimeObject
-{
-	int32_t ___space;
-	Image_t44E3B65D7E7C2E5A20124B9C68D14BD9A1C80C1B* ___imgFont;
-	String_t* ___strFont;
-	Int32U5BU5DU5BU5D_t179D865D5B30EFCBC50F82C9774329C15943466E* ___fImages;
-	bool ___useBanVipBitmap;
-	bool ___isNroTtf;
-	Font_tC95270EA3198038970422D78B74A7F2E218A96B6* ___myFont;
-	int32_t ___height;
-	int32_t ___wO;
-	bool ____uguiThick;
-	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___color1;
-	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___color2;
-	float ___customSize;
-	mFont_t49C6581497372ABC5AB5A477F794A8B26C4570B1* ___flyFallback;
-	int8_t ___id;
-	int32_t ___fstyle;
-	String_t* ___st1;
-	String_t* ___st2;
-	GUIStyle_t20BA2F9F3FE9D13AAA607EEEBE5547835A6F6580* ____measureStyle;
-	GUIStyle_t20BA2F9F3FE9D13AAA607EEEBE5547835A6F6580* ____drawStyle;
-	int32_t ____drawStyleBaseFontSize;
-	int32_t ____drawStyleBaseAlignment;
-	int32_t ____drawStyleBaseFontStyle;
-};
-struct mFont_t1BF9C7F659D46AC10DB6228B122DFEDCB843A910  : public RuntimeObject
-{
-	int32_t ___space;
-	Image_t4FCD5054B5EAAE8956EB3625217D8CBEE65EBBFD* ___imgFont;
-	String_t* ___strFont;
-	Int32U5BU5DU5BU5D_t179D865D5B30EFCBC50F82C9774329C15943466E* ___fImages;
-	bool ___useBanVipBitmap;
-	bool ___isNroTtf;
-	Font_tC95270EA3198038970422D78B74A7F2E218A96B6* ___myFont;
-	int32_t ___height;
-	int32_t ___wO;
-	bool ____uguiThick;
-	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___color1;
-	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___color2;
-	float ___customSize;
-	mFont_t1BF9C7F659D46AC10DB6228B122DFEDCB843A910* ___flyFallback;
-	int8_t ___id;
-	int32_t ___fstyle;
-	String_t* ___st1;
-	String_t* ___st2;
-	GUIStyle_t20BA2F9F3FE9D13AAA607EEEBE5547835A6F6580* ____measureStyle;
-	GUIStyle_t20BA2F9F3FE9D13AAA607EEEBE5547835A6F6580* ____drawStyle;
-	int32_t ____drawStyleBaseFontSize;
-	int32_t ____drawStyleBaseAlignment;
-	int32_t ____drawStyleBaseFontStyle;
 };
 struct mGraphics_t1DA407CAFB073F74C5A08C04CEE397C0913A9BBE  : public RuntimeObject
 {
@@ -22754,6 +22626,26 @@ struct mGraphics_tB75A49B4D7744CBC3352237372511C004EE57FBE  : public RuntimeObje
 	Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 ___matrixBackup;
 	int32_t ___currentBGColor;
 };
+struct ScrollFocus_t01ABC3E4C746C184293367135B4482A97242465E 
+{
+	int32_t ___value__;
+};
+struct ScrollFocus_t50FE1D2C4996D098145C661576386B86F92A463C 
+{
+	int32_t ___value__;
+};
+struct ScrollFocus_tD82884716566028C700C883681B0E3AA6D9C8B46 
+{
+	int32_t ___value__;
+};
+struct ScrollFocus_t80BE486B77E98E03C8B81DADC8A948A562A65058 
+{
+	int32_t ___value__;
+};
+struct ScrollFocus_t2D919F6732EC8644FD8709517DB21FB31AD4D7FB 
+{
+	int32_t ___value__;
+};
 struct AsyncJob_tEC98F91937D8852ECF8F3124EB5E8D60E75F49F5  : public RuntimeObject
 {
 	String_t* ___logicalPath;
@@ -22784,6 +22676,10 @@ struct Bubble_t71AFCC71EAD6AB2488CF1BA1049891C911D38600  : public RuntimeObject
 	CoordLink_tD69D4280C34A6656D6D483E5B05A25642292CCCA ___coordLink;
 	MyVector_t5E551DE127AB217F3BF51644B186993381C11E30* ___lines;
 };
+struct PartType_t41345D51DAE76AA9E9668D39B9D05124A5ADADAE 
+{
+	int32_t ___value__;
+};
 struct Bubble_t21B022BA748DA7D55481AA89A3B1F39E8CD70A9F  : public RuntimeObject
 {
 	String_t* ___rawName;
@@ -22800,6 +22696,10 @@ struct Bubble_t21B022BA748DA7D55481AA89A3B1F39E8CD70A9F  : public RuntimeObject
 	int32_t ___bubH;
 	CoordLink_tDD6146DFB54F34593B2D877F01587AAC6254E73B ___coordLink;
 	MyVector_t1BD8213FA9BC417210FACEAA3F24BE9229D47AFA* ___lines;
+};
+struct PartType_t953E32EC85359DBCF5819A80D4DC89B35B193D51 
+{
+	int32_t ___value__;
 };
 struct Bubble_t6109345025E16282727139876F12BA1C7BB5FDB1  : public RuntimeObject
 {
@@ -22818,6 +22718,10 @@ struct Bubble_t6109345025E16282727139876F12BA1C7BB5FDB1  : public RuntimeObject
 	CoordLink_tB64AF2F4406648B2C98946B3199709D6D77B711D ___coordLink;
 	MyVector_t61B634593D66B5A968E1D232F1872F341B5621DB* ___lines;
 };
+struct PartType_t18EF4ACA19EB6C19ADED5ECC1B77F21F36A6057F 
+{
+	int32_t ___value__;
+};
 struct Bubble_tD8362FC19215FF0D7870872872DA8EFF5E91DBB6  : public RuntimeObject
 {
 	String_t* ___rawName;
@@ -22834,6 +22738,10 @@ struct Bubble_tD8362FC19215FF0D7870872872DA8EFF5E91DBB6  : public RuntimeObject
 	int32_t ___bubH;
 	CoordLink_tA796D38C8A02F400A90D6EC8F1FC4F5699BAF16D ___coordLink;
 	MyVector_t3072E3C87A5BE75325A299733E843BA72CF1E0BB* ___lines;
+};
+struct PartType_tD9BCD05CA63DFCDC25653FE707286822D286D2CD 
+{
+	int32_t ___value__;
 };
 struct Cfg_tE8699D551CE20C8B4E70111D46BEF35E7261DAEF  : public RuntimeObject
 {
@@ -22889,6 +22797,22 @@ struct Cfg_tCB4D83C1E64039BC6713FD4E0297CC9826B1E62B  : public RuntimeObject
 	int32_t ___glints;
 	bool ___rainbow;
 };
+struct State_t8486142CE061D27066F71B6A5BA84077E03643F5 
+{
+	int32_t ___value__;
+};
+struct State_tE2EF5F2EE9FB6F562478EE510455D127BCE00531 
+{
+	int32_t ___value__;
+};
+struct State_tB0D6670F45562E6C478F101D31B3C5ABE19DF0ED 
+{
+	int32_t ___value__;
+};
+struct State_t035FF8AAFA7AC5F0F20095AABC744066AB5B5920 
+{
+	int32_t ___value__;
+};
 struct As20S_t03A370C2C6FEDA183E8CB3DFC90A2768B4C7B3C2  : public As20_t695930039030A28950FFE85B02153F67DBB8C601
 {
 	bool ___imeDone;
@@ -22903,6 +22827,223 @@ struct As20S_tEFEBB6A4964A2425F18E6774B1454F55C710664D  : public As20_t693F145EB
 };
 struct Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
 {
+};
+struct SpineSkillEntry_tDD7747392EA8C0E0581CD257D09413805AC71B25  : public RuntimeObject
+{
+	String_t* ___castAnim;
+	String_t* ___hitAnim;
+	String_t* ___castSkeleton;
+	String_t* ___hitSkeleton;
+	float ___scale;
+	float ___hitScale;
+	float ___castSpeed;
+	float ___hitSpeed;
+	float ___offsetX;
+	float ___offsetY;
+	float ___hitOffsetX;
+	float ___hitOffsetY;
+	int32_t ___anchorMode;
+	int32_t ___syncMode;
+	bool ___renderBehind;
+	bool ___hitAfterCast;
+	bool ___flipFacing;
+	bool ___discover;
+};
+struct SpineSkillEntry_t4C92F084A4C8C7B7001FD259A8834C3193BA3C29  : public RuntimeObject
+{
+	String_t* ___castAnim;
+	String_t* ___hitAnim;
+	String_t* ___castSkeleton;
+	String_t* ___hitSkeleton;
+	float ___scale;
+	float ___hitScale;
+	float ___castSpeed;
+	float ___hitSpeed;
+	float ___offsetX;
+	float ___offsetY;
+	float ___hitOffsetX;
+	float ___hitOffsetY;
+	int32_t ___anchorMode;
+	int32_t ___syncMode;
+	bool ___renderBehind;
+	bool ___hitAfterCast;
+	bool ___flipFacing;
+	bool ___discover;
+};
+struct SpineSkillEntry_t85EFB5CFF925054113B4253FAE2B78F637C81B56  : public RuntimeObject
+{
+	String_t* ___castAnim;
+	String_t* ___hitAnim;
+	String_t* ___castSkeleton;
+	String_t* ___hitSkeleton;
+	float ___scale;
+	float ___hitScale;
+	float ___castSpeed;
+	float ___hitSpeed;
+	float ___offsetX;
+	float ___offsetY;
+	float ___hitOffsetX;
+	float ___hitOffsetY;
+	int32_t ___anchorMode;
+	int32_t ___syncMode;
+	bool ___renderBehind;
+	bool ___hitAfterCast;
+	bool ___flipFacing;
+	bool ___discover;
+};
+struct mFont_t97EDD9503592D93D7C6CE1E8FD54D0DBB403A1CE  : public RuntimeObject
+{
+	int32_t ___space;
+	Image_t465F017E2CF22CFD1E63179753DEC9B48222C6E6* ___imgFont;
+	String_t* ___strFont;
+	Int32U5BU5DU5BU5D_t179D865D5B30EFCBC50F82C9774329C15943466E* ___fImages;
+	bool ___useBanVipBitmap;
+	bool ___isNroTtf;
+	Font_tC95270EA3198038970422D78B74A7F2E218A96B6* ___myFont;
+	int32_t ___height;
+	int32_t ___wO;
+	bool ____uguiThick;
+	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___color1;
+	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___color2;
+	float ___customSize;
+	mFont_t97EDD9503592D93D7C6CE1E8FD54D0DBB403A1CE* ___flyFallback;
+	int8_t ___id;
+	int32_t ___fstyle;
+	String_t* ___st1;
+	String_t* ___st2;
+	GUIStyle_t20BA2F9F3FE9D13AAA607EEEBE5547835A6F6580* ____measureStyle;
+	GUIStyle_t20BA2F9F3FE9D13AAA607EEEBE5547835A6F6580* ____drawStyle;
+	int32_t ____drawStyleBaseFontSize;
+	int32_t ____drawStyleBaseAlignment;
+	int32_t ____drawStyleBaseFontStyle;
+};
+struct mFont_t49C6581497372ABC5AB5A477F794A8B26C4570B1  : public RuntimeObject
+{
+	int32_t ___space;
+	Image_t44E3B65D7E7C2E5A20124B9C68D14BD9A1C80C1B* ___imgFont;
+	String_t* ___strFont;
+	Int32U5BU5DU5BU5D_t179D865D5B30EFCBC50F82C9774329C15943466E* ___fImages;
+	bool ___useBanVipBitmap;
+	bool ___isNroTtf;
+	Font_tC95270EA3198038970422D78B74A7F2E218A96B6* ___myFont;
+	int32_t ___height;
+	int32_t ___wO;
+	bool ____uguiThick;
+	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___color1;
+	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___color2;
+	float ___customSize;
+	mFont_t49C6581497372ABC5AB5A477F794A8B26C4570B1* ___flyFallback;
+	int8_t ___id;
+	int32_t ___fstyle;
+	String_t* ___st1;
+	String_t* ___st2;
+	GUIStyle_t20BA2F9F3FE9D13AAA607EEEBE5547835A6F6580* ____measureStyle;
+	GUIStyle_t20BA2F9F3FE9D13AAA607EEEBE5547835A6F6580* ____drawStyle;
+	int32_t ____drawStyleBaseFontSize;
+	int32_t ____drawStyleBaseAlignment;
+	int32_t ____drawStyleBaseFontStyle;
+};
+struct mFont_t1BF9C7F659D46AC10DB6228B122DFEDCB843A910  : public RuntimeObject
+{
+	int32_t ___space;
+	Image_t4FCD5054B5EAAE8956EB3625217D8CBEE65EBBFD* ___imgFont;
+	String_t* ___strFont;
+	Int32U5BU5DU5BU5D_t179D865D5B30EFCBC50F82C9774329C15943466E* ___fImages;
+	bool ___useBanVipBitmap;
+	bool ___isNroTtf;
+	Font_tC95270EA3198038970422D78B74A7F2E218A96B6* ___myFont;
+	int32_t ___height;
+	int32_t ___wO;
+	bool ____uguiThick;
+	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___color1;
+	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___color2;
+	float ___customSize;
+	mFont_t1BF9C7F659D46AC10DB6228B122DFEDCB843A910* ___flyFallback;
+	int8_t ___id;
+	int32_t ___fstyle;
+	String_t* ___st1;
+	String_t* ___st2;
+	GUIStyle_t20BA2F9F3FE9D13AAA607EEEBE5547835A6F6580* ____measureStyle;
+	GUIStyle_t20BA2F9F3FE9D13AAA607EEEBE5547835A6F6580* ____drawStyle;
+	int32_t ____drawStyleBaseFontSize;
+	int32_t ____drawStyleBaseAlignment;
+	int32_t ____drawStyleBaseFontStyle;
+};
+struct ActiveRow_t41A83998552983B38FC4031AF296D8FAF1C59C31  : public RuntimeObject
+{
+	String_t* ___s;
+	mFont_tACAC801D855571BA75D16FF2511EB748DFEA9BE7* ___f;
+	float ___alpha;
+	float ___ySlide;
+	int32_t ___timer;
+	int32_t ___totalTimer;
+	int32_t ___textWidth;
+	int32_t ___state;
+};
+struct ActiveRow_tAD660960360A0EEE8B485B8E6967B8A26B9CC915  : public RuntimeObject
+{
+	String_t* ___s;
+	mFont_t97EDD9503592D93D7C6CE1E8FD54D0DBB403A1CE* ___f;
+	float ___alpha;
+	float ___ySlide;
+	int32_t ___timer;
+	int32_t ___totalTimer;
+	int32_t ___textWidth;
+	int32_t ___state;
+};
+struct ActiveRow_t7241D9896DF984DA4871F3900015BF9BC7E192AE  : public RuntimeObject
+{
+	String_t* ___s;
+	mFont_t49C6581497372ABC5AB5A477F794A8B26C4570B1* ___f;
+	float ___alpha;
+	float ___ySlide;
+	int32_t ___timer;
+	int32_t ___totalTimer;
+	int32_t ___textWidth;
+	int32_t ___state;
+};
+struct ActiveRow_tC44823992700E26F7D105E282F0FF49584CA8502  : public RuntimeObject
+{
+	String_t* ___s;
+	mFont_t1BF9C7F659D46AC10DB6228B122DFEDCB843A910* ___f;
+	float ___alpha;
+	float ___ySlide;
+	int32_t ___timer;
+	int32_t ___totalTimer;
+	int32_t ___textWidth;
+	int32_t ___state;
+};
+struct MessagePart_t4FF17A8E39F3C15C3BDAEFAF31E5C36F6F1ADC4D  : public RuntimeObject
+{
+	int32_t ___type;
+	String_t* ___text;
+	EmojiInfo_t023C4C910CA949BD1153AB04A02EB47112037F47* ___emoji;
+	mFont_tACAC801D855571BA75D16FF2511EB748DFEA9BE7* ___font;
+	int32_t ___w;
+};
+struct MessagePart_tFBE1F46A6C30F79F45D243E1FF86329DBD356B72  : public RuntimeObject
+{
+	int32_t ___type;
+	String_t* ___text;
+	EmojiInfo_tF9D899BC6DC5DB8178224C3E3DF280152F470D8C* ___emoji;
+	mFont_t97EDD9503592D93D7C6CE1E8FD54D0DBB403A1CE* ___font;
+	int32_t ___w;
+};
+struct MessagePart_t4ABA796C655889EB7926761FF3F2F5D7A18E3AB3  : public RuntimeObject
+{
+	int32_t ___type;
+	String_t* ___text;
+	EmojiInfo_tED5666AA08B0F9EFC9C4598828A080688F24F328* ___emoji;
+	mFont_t49C6581497372ABC5AB5A477F794A8B26C4570B1* ___font;
+	int32_t ___w;
+};
+struct MessagePart_tC0FF87F75207712199F064E533F4B81C8765268E  : public RuntimeObject
+{
+	int32_t ___type;
+	String_t* ___text;
+	EmojiInfo_tDF88490FA48BF1D79F59BFD167F3C725EDB7746C* ___emoji;
+	mFont_t1BF9C7F659D46AC10DB6228B122DFEDCB843A910* ___font;
+	int32_t ___w;
 };
 struct Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA  : public Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3
 {
@@ -50471,6 +50612,85 @@ struct mFont_tACAC801D855571BA75D16FF2511EB748DFEA9BE7_StaticFields
 	mFont_tACAC801D855571BA75D16FF2511EB748DFEA9BE7* ___bigNumber_blue;
 	mFont_tACAC801D855571BA75D16FF2511EB748DFEA9BE7* ___tahoma_7_brown1;
 };
+struct mGraphics_t1DA407CAFB073F74C5A08C04CEE397C0913A9BBE_StaticFields
+{
+	int32_t ___HCENTER;
+	int32_t ___VCENTER;
+	int32_t ___LEFT;
+	int32_t ___RIGHT;
+	int32_t ___TOP;
+	int32_t ___BOTTOM;
+	int32_t ___zoomLevel;
+	int32_t ___romLevel;
+	float ___outScaleX;
+	float ___outScaleY;
+	bool ___matrixStretch;
+	float ___stretchScaleX;
+	float ___stretchScaleY;
+	Dictionary_2_t0597E21979F41E3E2699A161E640B3322CD3AF04* ___solidTexCache;
+	Hashtable_tEFC3B6496E6747787D8BB761B51F2AE3A8CFFE2D* ___cachedTextures;
+	bool ___hudTextSharp;
+};
+struct mGraphics_t4A6B924D471ADF93EF336B6751DE1A751C003991_StaticFields
+{
+	int32_t ___HCENTER;
+	int32_t ___VCENTER;
+	int32_t ___LEFT;
+	int32_t ___RIGHT;
+	int32_t ___TOP;
+	int32_t ___BOTTOM;
+	int32_t ___zoomLevel;
+	int32_t ___romLevel;
+	float ___outScaleX;
+	float ___outScaleY;
+	bool ___matrixStretch;
+	float ___stretchScaleX;
+	float ___stretchScaleY;
+	Dictionary_2_t0597E21979F41E3E2699A161E640B3322CD3AF04* ___solidTexCache;
+	Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___roundDot;
+	Hashtable_tEFC3B6496E6747787D8BB761B51F2AE3A8CFFE2D* ___cachedTextures;
+	bool ___hudTextSharp;
+};
+struct mGraphics_t1C25252303413343857E7DE1E833CB9D520072FB_StaticFields
+{
+	int32_t ___HCENTER;
+	int32_t ___VCENTER;
+	int32_t ___LEFT;
+	int32_t ___RIGHT;
+	int32_t ___TOP;
+	int32_t ___BOTTOM;
+	int32_t ___zoomLevel;
+	int32_t ___romLevel;
+	float ___outScaleX;
+	float ___outScaleY;
+	bool ___matrixStretch;
+	float ___stretchScaleX;
+	float ___stretchScaleY;
+	Dictionary_2_t0597E21979F41E3E2699A161E640B3322CD3AF04* ___solidTexCache;
+	Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___roundDot;
+	Hashtable_tEFC3B6496E6747787D8BB761B51F2AE3A8CFFE2D* ___cachedTextures;
+	bool ___hudTextSharp;
+};
+struct mGraphics_tB75A49B4D7744CBC3352237372511C004EE57FBE_StaticFields
+{
+	int32_t ___HCENTER;
+	int32_t ___VCENTER;
+	int32_t ___LEFT;
+	int32_t ___RIGHT;
+	int32_t ___TOP;
+	int32_t ___BOTTOM;
+	int32_t ___zoomLevel;
+	int32_t ___romLevel;
+	float ___outScaleX;
+	float ___outScaleY;
+	bool ___matrixStretch;
+	float ___stretchScaleX;
+	float ___stretchScaleY;
+	Dictionary_2_t0597E21979F41E3E2699A161E640B3322CD3AF04* ___solidTexCache;
+	Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___roundDot;
+	Hashtable_tEFC3B6496E6747787D8BB761B51F2AE3A8CFFE2D* ___cachedTextures;
+	bool ___hudTextSharp;
+};
 struct mFont_t97EDD9503592D93D7C6CE1E8FD54D0DBB403A1CE_StaticFields
 {
 	int32_t ___LEFT;
@@ -50704,85 +50924,6 @@ struct mFont_t1BF9C7F659D46AC10DB6228B122DFEDCB843A910_StaticFields
 	mFont_t1BF9C7F659D46AC10DB6228B122DFEDCB843A910* ___flyMobNormal;
 	mFont_t1BF9C7F659D46AC10DB6228B122DFEDCB843A910* ___flyMobCrit;
 	GUIContent_t15E48D4BEB1E6B6044F7DEB5E350800F511C2ED2* ____measureContent;
-};
-struct mGraphics_t1DA407CAFB073F74C5A08C04CEE397C0913A9BBE_StaticFields
-{
-	int32_t ___HCENTER;
-	int32_t ___VCENTER;
-	int32_t ___LEFT;
-	int32_t ___RIGHT;
-	int32_t ___TOP;
-	int32_t ___BOTTOM;
-	int32_t ___zoomLevel;
-	int32_t ___romLevel;
-	float ___outScaleX;
-	float ___outScaleY;
-	bool ___matrixStretch;
-	float ___stretchScaleX;
-	float ___stretchScaleY;
-	Dictionary_2_t0597E21979F41E3E2699A161E640B3322CD3AF04* ___solidTexCache;
-	Hashtable_tEFC3B6496E6747787D8BB761B51F2AE3A8CFFE2D* ___cachedTextures;
-	bool ___hudTextSharp;
-};
-struct mGraphics_t4A6B924D471ADF93EF336B6751DE1A751C003991_StaticFields
-{
-	int32_t ___HCENTER;
-	int32_t ___VCENTER;
-	int32_t ___LEFT;
-	int32_t ___RIGHT;
-	int32_t ___TOP;
-	int32_t ___BOTTOM;
-	int32_t ___zoomLevel;
-	int32_t ___romLevel;
-	float ___outScaleX;
-	float ___outScaleY;
-	bool ___matrixStretch;
-	float ___stretchScaleX;
-	float ___stretchScaleY;
-	Dictionary_2_t0597E21979F41E3E2699A161E640B3322CD3AF04* ___solidTexCache;
-	Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___roundDot;
-	Hashtable_tEFC3B6496E6747787D8BB761B51F2AE3A8CFFE2D* ___cachedTextures;
-	bool ___hudTextSharp;
-};
-struct mGraphics_t1C25252303413343857E7DE1E833CB9D520072FB_StaticFields
-{
-	int32_t ___HCENTER;
-	int32_t ___VCENTER;
-	int32_t ___LEFT;
-	int32_t ___RIGHT;
-	int32_t ___TOP;
-	int32_t ___BOTTOM;
-	int32_t ___zoomLevel;
-	int32_t ___romLevel;
-	float ___outScaleX;
-	float ___outScaleY;
-	bool ___matrixStretch;
-	float ___stretchScaleX;
-	float ___stretchScaleY;
-	Dictionary_2_t0597E21979F41E3E2699A161E640B3322CD3AF04* ___solidTexCache;
-	Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___roundDot;
-	Hashtable_tEFC3B6496E6747787D8BB761B51F2AE3A8CFFE2D* ___cachedTextures;
-	bool ___hudTextSharp;
-};
-struct mGraphics_tB75A49B4D7744CBC3352237372511C004EE57FBE_StaticFields
-{
-	int32_t ___HCENTER;
-	int32_t ___VCENTER;
-	int32_t ___LEFT;
-	int32_t ___RIGHT;
-	int32_t ___TOP;
-	int32_t ___BOTTOM;
-	int32_t ___zoomLevel;
-	int32_t ___romLevel;
-	float ___outScaleX;
-	float ___outScaleY;
-	bool ___matrixStretch;
-	float ___stretchScaleX;
-	float ___stretchScaleY;
-	Dictionary_2_t0597E21979F41E3E2699A161E640B3322CD3AF04* ___solidTexCache;
-	Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___roundDot;
-	Hashtable_tEFC3B6496E6747787D8BB761B51F2AE3A8CFFE2D* ___cachedTextures;
-	bool ___hudTextSharp;
 };
 struct AlertPanel_tCBEB6106A95A6261B6FBD34DD5C6DE231DCCFB4B_StaticFields
 {

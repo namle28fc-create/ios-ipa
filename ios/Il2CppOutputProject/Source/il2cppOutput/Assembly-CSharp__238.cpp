@@ -294,6 +294,7 @@ struct FrameImage_tA3EF998838B6060AAE202F7CF3B5B272FD5D18D6;
 struct GameObject_t76FEDD663AB33C991A9C9A23129337651094216F;
 struct GamePad_t3E03BCD146A7DCA0A20C27DB7327922FFDF5AE92;
 struct IDictionary_t6D03155AF1FA9083817AA5B6AD7DEEACC26AB220;
+struct ISlotTimeline_tCB3BFE80DFB9D4841122EFEE2DFB593BD77856DA;
 struct ISpineFxAnchor_tC3E4A74DAFFDFB427587B91762C7271EE3265804;
 struct Image_t6BFD91A4F16B701FE21D599D02B7D3D6340FDA08;
 struct IndexOutOfRangeException_t7ECB35264FB6CA8FAA516BD958F4B2ADC78E8A82;
@@ -491,6 +492,7 @@ IL2CPP_EXTERN_C RuntimeClass* Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF
 IL2CPP_EXTERN_C RuntimeClass* U3CU3Ec__DisplayClass32_0_tC8FEF453E0A81BD928F022F3E16CAEAE400AB55F_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* U3CU3Ec__DisplayClass41_0_tED2B9E42AC374A42DE09F35296ED66338FAE4A0F_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* mSystem_tD79F2E01F0F5A271645DF552013E20BE62EB305A_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeField* SpineCharAnchor_tFC80D5B34171C5C8B5E7C21C93029946BE855A05____skeleton_FieldInfo_var;
 IL2CPP_EXTERN_C RuntimeField* U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA____76B351CF70EE5EC7F1B83F392A5ECF88567129B80AC8399061D9BA3F1DB3DDD1_FieldInfo_var;
 IL2CPP_EXTERN_C String_t* _stringLiteral00474BDF8D8438A182D99C41E3A73F52B7F83068;
 IL2CPP_EXTERN_C String_t* _stringLiteral0170F62641C305FD32DF4EECD7752A3E1A084BFA;
@@ -919,6 +921,7 @@ IL2CPP_EXTERN_C const RuntimeMethod* Stack_1_get_Count_mDAD1AC69EB2DB87F5D0F3A9D
 IL2CPP_EXTERN_C const RuntimeMethod* U3CU3Ec__DisplayClass32_0_U3CTryStartCastU3Eb__0_m2402B9AA5E2FFFC1892636377D4FD9EC74C8D467_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* U3CU3Ec__DisplayClass41_0_U3CTryPlayHitU3Eb__0_m4082CD99F8FC5DB1FA0085250D07CA30FBBA3B85_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* ValueCollection_GetEnumerator_m1E436F2A7508B46BAF205DAE5EECD9FC3A5E9E82_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeType* SpineCharAnchor_tFC80D5B34171C5C8B5E7C21C93029946BE855A05_0_0_0_var;
 struct Delegate_t_marshaled_com;
 struct Delegate_t_marshaled_pinvoke;
 struct Exception_t_marshaled_com;
@@ -1401,22 +1404,6 @@ struct Bone_t4DCECFB81ED9C0BDD1A9B761CAE8FAA260417CA5  : public RuntimeObject
 	bool ___sorted;
 	bool ___active;
 };
-struct BoneData_t84F99F74AB40F657E1EB4C464E15811430305B7A  : public RuntimeObject
-{
-	int32_t ___index;
-	String_t* ___name;
-	BoneData_t84F99F74AB40F657E1EB4C464E15811430305B7A* ___parent;
-	float ___length;
-	float ___x;
-	float ___y;
-	float ___rotation;
-	float ___scaleX;
-	float ___scaleY;
-	float ___shearX;
-	float ___shearY;
-	int32_t ___transformMode;
-	bool ___skinRequired;
-};
 struct GameCanvas_t06E1C9509702A0E619096C516301D54C571414E6  : public RuntimeObject
 {
 	mGraphics_tFFF36620C2F1ECA6BBC6AC4BCF15E153A4EB5B21* ___g;
@@ -1513,22 +1500,6 @@ struct Slot_t6C9F8A568734A033D371E1FA269E58AE118DEB85  : public RuntimeObject
 	float ___attachmentTime;
 	ExposedList_1_tD73D23BD855506DEC8EFBB0A8EAA86A1F2053245* ___deform;
 	int32_t ___attachmentState;
-};
-struct SlotData_t2816203E3F6E61D19CD0F98B0654EBBF50E30BB1  : public RuntimeObject
-{
-	int32_t ___index;
-	String_t* ___name;
-	BoneData_t84F99F74AB40F657E1EB4C464E15811430305B7A* ___boneData;
-	float ___r;
-	float ___g;
-	float ___b;
-	float ___a;
-	float ___r2;
-	float ___g2;
-	float ___b2;
-	bool ___hasSecondColor;
-	String_t* ___attachmentName;
-	int32_t ___blendMode;
 };
 struct SpineAnimTuneEntry_tD548A1F43AB028D7417DCE8AF93FB9F668B3A6E0  : public RuntimeObject
 {
@@ -1710,27 +1681,6 @@ struct SpineSkillCatalog_tC7F0D6826C5C2E9804F00135C311C495D5194ED0  : public Run
 struct SpineSkillDirector_tA6DFB4326F49ED8F0A5ABBA8C8624AED78398DD2  : public RuntimeObject
 {
 };
-struct SpineSkillEntry_tB6E5E1C19AB564D5367BFFD1D13DE0E3874B7420  : public RuntimeObject
-{
-	String_t* ___castAnim;
-	String_t* ___hitAnim;
-	String_t* ___castSkeleton;
-	String_t* ___hitSkeleton;
-	float ___scale;
-	float ___hitScale;
-	float ___castSpeed;
-	float ___hitSpeed;
-	float ___offsetX;
-	float ___offsetY;
-	float ___hitOffsetX;
-	float ___hitOffsetY;
-	int32_t ___anchorMode;
-	int32_t ___syncMode;
-	bool ___renderBehind;
-	bool ___hitAfterCast;
-	bool ___flipFacing;
-	bool ___discover;
-};
 struct SpineSkillLayer_tCFF0FC502AC1951269D7AF68F3927EF9410258C9  : public RuntimeObject
 {
 	String_t* ___skeleton;
@@ -1752,44 +1702,6 @@ struct StringBuilder_t  : public RuntimeObject
 };
 struct TabSceneContext_t42845CF04662BFD5C55A8B831A941FFE7E0DAC90  : public RuntimeObject
 {
-};
-struct TrackEntry_t1496EC4C0D889FEFFA9170033055B7CF70FA43EB  : public RuntimeObject
-{
-	Animation_tD27D05B1F34A664CFD328E44F1FB594E82757D62* ___animation;
-	TrackEntry_t1496EC4C0D889FEFFA9170033055B7CF70FA43EB* ___next;
-	TrackEntry_t1496EC4C0D889FEFFA9170033055B7CF70FA43EB* ___mixingFrom;
-	TrackEntry_t1496EC4C0D889FEFFA9170033055B7CF70FA43EB* ___mixingTo;
-	TrackEntryDelegate_tC534B015761F6771D522A1894DFC271421A4A05C* ___Start;
-	TrackEntryDelegate_tC534B015761F6771D522A1894DFC271421A4A05C* ___Interrupt;
-	TrackEntryDelegate_tC534B015761F6771D522A1894DFC271421A4A05C* ___End;
-	TrackEntryDelegate_tC534B015761F6771D522A1894DFC271421A4A05C* ___Dispose;
-	TrackEntryDelegate_tC534B015761F6771D522A1894DFC271421A4A05C* ___Complete;
-	TrackEntryEventDelegate_tC73115975F60CA3AE0364B9EB9901B89E30359F3* ___Event;
-	int32_t ___trackIndex;
-	bool ___loop;
-	bool ___holdPrevious;
-	float ___eventThreshold;
-	float ___attachmentThreshold;
-	float ___drawOrderThreshold;
-	float ___animationStart;
-	float ___animationEnd;
-	float ___animationLast;
-	float ___nextAnimationLast;
-	float ___delay;
-	float ___trackTime;
-	float ___trackLast;
-	float ___nextTrackLast;
-	float ___trackEnd;
-	float ___timeScale;
-	float ___alpha;
-	float ___mixTime;
-	float ___mixDuration;
-	float ___interruptAlpha;
-	float ___totalAlpha;
-	int32_t ___mixBlend;
-	ExposedList_1_t78C35B13C09679E167D37A21B1793179083457D5* ___timelineMode;
-	ExposedList_1_t19DC027924CCEBF55B52280A831270C82F0F7B9E* ___timelineHoldMix;
-	ExposedList_1_tD73D23BD855506DEC8EFBB0A8EAA86A1F2053245* ___timelinesRotation;
 };
 struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F  : public RuntimeObject
 {
@@ -2248,6 +2160,15 @@ struct Color_tD001788D726C3A7F1379BEED0260B9591F440C1F
 	float ___b;
 	float ___a;
 };
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2  : public ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F
+{
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_marshaled_pinvoke
+{
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_marshaled_com
+{
+};
 struct FieldInfo_t  : public MemberInfo_t
 {
 };
@@ -2683,6 +2604,18 @@ struct Enumerator_t50C06614C48ECE397DF00A09A752FDC93BEDC055
 	KeyValuePair_2_t135A2018277392318149946FA95657C29544CDE6 ____current;
 	int32_t ____getEnumeratorRetType;
 };
+struct BindingFlags_t5DC2835E4AE9C1862B3AD172EF35B6A5F4F1812C 
+{
+	int32_t ___value__;
+};
+struct BlendMode_t0A136AF015FE67C8B00B2507E77E62B3C5EF42D3 
+{
+	int32_t ___value__;
+};
+struct CameraClearFlags_t91B921013F611457A09B92EF9C6B218CECF67202 
+{
+	int32_t ___value__;
+};
 struct Delegate_t  : public RuntimeObject
 {
 	intptr_t ___method_ptr;
@@ -2788,6 +2721,10 @@ struct Exception_t_marshaled_com
 	Il2CppSafeArray* ___native_trace_ips;
 	int32_t ___caught_in_unmanaged;
 };
+struct MarkerFlags_t58228A99AC6567F565911ED792189DBBDFF83E30 
+{
+	uint16_t ___value__;
+};
 struct MeshAttachment_t129AA3395D17D2957BCBA07FFC642CD9993DDF35  : public VertexAttachment_t664CA8A1B5A0699762A0CE9A8E4ABF6D1BAE89B9
 {
 	float ___regionOffsetX;
@@ -2817,6 +2754,10 @@ struct MeshAttachment_t129AA3395D17D2957BCBA07FFC642CD9993DDF35  : public Vertex
 	float ___U3CWidthU3Ek__BackingField;
 	float ___U3CHeightU3Ek__BackingField;
 };
+struct MixBlend_t116B57D71E0C1D266A187DDF3F8BE0C19D6D9245 
+{
+	int32_t ___value__;
+};
 struct Npc_t0318364D7E18EA97E179DC8936BF9C45D5E42139  : public Char_tAC9535BFDBF32A091EE4D890C6596393BF6411AA
 {
 	NpcTemplate_tA196B0F9DEF1745C3BA36FE1E03652950D50D459* ___template;
@@ -2840,6 +2781,10 @@ struct ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD
 {
 	intptr_t ___m_Ptr;
 };
+struct RenderTextureFormat_tB6F1ED5040395B46880CE00312D2FDDBF9EEB40F 
+{
+	int32_t ___value__;
+};
 struct RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 
 {
 	intptr_t ___value;
@@ -2847,6 +2792,58 @@ struct RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5
 struct RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B 
 {
 	intptr_t ___value;
+};
+struct ScaleMode_t16AD656758EE54C56B3DA34FE4F2033C9C2EE13D 
+{
+	int32_t ___value__;
+};
+struct SpineAnchorMode_t1A7876042FD8E7201DBB311D9771A68F8799169A 
+{
+	int32_t ___value__;
+};
+struct SpineSyncMode_t5E190D7DE7905E58CB90AAFF394258CF56890D8B 
+{
+	int32_t ___value__;
+};
+struct SpriteMaskInteraction_tC888A8071B3F72BFCCC7717F292C303839070D42 
+{
+	int32_t ___value__;
+};
+struct StringComparison_tE14A55CCFA001A5AC85D754179BF2888F45CC94D 
+{
+	int32_t ___value__;
+};
+struct StringSplitOptions_t4DD892C76C70DD4800FC1B76054D69826F770062 
+{
+	int32_t ___value__;
+};
+struct TextureFormat_t87A73E4A3850D3410DC211676FC14B94226C1C1D 
+{
+	int32_t ___value__;
+};
+struct TransformMode_tBE7B74C5F7DE70A4EEBAB1646101BB58AE78F27C 
+{
+	int32_t ___value__;
+};
+struct UpdateMode_t3F2A909DE2682AEDBDF54EAFDD1A065FB1E5384A 
+{
+	int32_t ___value__;
+};
+struct BoneData_t84F99F74AB40F657E1EB4C464E15811430305B7A  : public RuntimeObject
+{
+	int32_t ___index;
+	String_t* ___name;
+	BoneData_t84F99F74AB40F657E1EB4C464E15811430305B7A* ___parent;
+	float ___length;
+	float ___x;
+	float ___y;
+	float ___rotation;
+	float ___scaleX;
+	float ___scaleY;
+	float ___shearX;
+	float ___shearY;
+	int32_t ___transformMode;
+	bool ___skinRequired;
 };
 struct Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
 {
@@ -2878,11 +2875,86 @@ struct ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A_marshaled_pinv
 struct ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A_marshaled_com : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_com
 {
 };
+struct SlotData_t2816203E3F6E61D19CD0F98B0654EBBF50E30BB1  : public RuntimeObject
+{
+	int32_t ___index;
+	String_t* ___name;
+	BoneData_t84F99F74AB40F657E1EB4C464E15811430305B7A* ___boneData;
+	float ___r;
+	float ___g;
+	float ___b;
+	float ___a;
+	float ___r2;
+	float ___g2;
+	float ___b2;
+	bool ___hasSecondColor;
+	String_t* ___attachmentName;
+	int32_t ___blendMode;
+};
+struct SpineSkillEntry_tB6E5E1C19AB564D5367BFFD1D13DE0E3874B7420  : public RuntimeObject
+{
+	String_t* ___castAnim;
+	String_t* ___hitAnim;
+	String_t* ___castSkeleton;
+	String_t* ___hitSkeleton;
+	float ___scale;
+	float ___hitScale;
+	float ___castSpeed;
+	float ___hitSpeed;
+	float ___offsetX;
+	float ___offsetY;
+	float ___hitOffsetX;
+	float ___hitOffsetY;
+	int32_t ___anchorMode;
+	int32_t ___syncMode;
+	bool ___renderBehind;
+	bool ___hitAfterCast;
+	bool ___flipFacing;
+	bool ___discover;
+};
 struct SystemException_tCC48D868298F4C0705279823E34B00F4FBDB7295  : public Exception_t
 {
 };
 struct Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
 {
+};
+struct TrackEntry_t1496EC4C0D889FEFFA9170033055B7CF70FA43EB  : public RuntimeObject
+{
+	Animation_tD27D05B1F34A664CFD328E44F1FB594E82757D62* ___animation;
+	TrackEntry_t1496EC4C0D889FEFFA9170033055B7CF70FA43EB* ___next;
+	TrackEntry_t1496EC4C0D889FEFFA9170033055B7CF70FA43EB* ___mixingFrom;
+	TrackEntry_t1496EC4C0D889FEFFA9170033055B7CF70FA43EB* ___mixingTo;
+	TrackEntryDelegate_tC534B015761F6771D522A1894DFC271421A4A05C* ___Start;
+	TrackEntryDelegate_tC534B015761F6771D522A1894DFC271421A4A05C* ___Interrupt;
+	TrackEntryDelegate_tC534B015761F6771D522A1894DFC271421A4A05C* ___End;
+	TrackEntryDelegate_tC534B015761F6771D522A1894DFC271421A4A05C* ___Dispose;
+	TrackEntryDelegate_tC534B015761F6771D522A1894DFC271421A4A05C* ___Complete;
+	TrackEntryEventDelegate_tC73115975F60CA3AE0364B9EB9901B89E30359F3* ___Event;
+	int32_t ___trackIndex;
+	bool ___loop;
+	bool ___holdPrevious;
+	float ___eventThreshold;
+	float ___attachmentThreshold;
+	float ___drawOrderThreshold;
+	float ___animationStart;
+	float ___animationEnd;
+	float ___animationLast;
+	float ___nextAnimationLast;
+	float ___delay;
+	float ___trackTime;
+	float ___trackLast;
+	float ___nextTrackLast;
+	float ___trackEnd;
+	float ___timeScale;
+	float ___alpha;
+	float ___mixTime;
+	float ___mixDuration;
+	float ___interruptAlpha;
+	float ___totalAlpha;
+	int32_t ___mixBlend;
+	ExposedList_1_t78C35B13C09679E167D37A21B1793179083457D5* ___timelineMode;
+	ExposedList_1_t19DC027924CCEBF55B52280A831270C82F0F7B9E* ___timelineHoldMix;
+	ExposedList_1_tD73D23BD855506DEC8EFBB0A8EAA86A1F2053245* ___timelinesRotation;
 };
 struct Type_t  : public MemberInfo_t
 {
@@ -13527,12 +13599,26 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SpinePartUiAnchor__ctor_m356733AEDD9676D
 #endif
 IL2CPP_EXTERN_C void SpineCharAnchor_tFC80D5B34171C5C8B5E7C21C93029946BE855A05_marshal_pinvoke(const SpineCharAnchor_tFC80D5B34171C5C8B5E7C21C93029946BE855A05& unmarshaled, SpineCharAnchor_tFC80D5B34171C5C8B5E7C21C93029946BE855A05_marshaled_pinvoke& marshaled)
 {
-	Exception_t* ___skeletonException = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field 'skeleton' of type 'SpineCharAnchor': Reference type field marshaling is not supported.");
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SpineCharAnchor_tFC80D5B34171C5C8B5E7C21C93029946BE855A05_0_0_0_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SpineCharAnchor_tFC80D5B34171C5C8B5E7C21C93029946BE855A05____skeleton_FieldInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Exception_t* ___skeletonException = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '%s' of type '%s': Reference type field marshaling is not supported.", SpineCharAnchor_tFC80D5B34171C5C8B5E7C21C93029946BE855A05____skeleton_FieldInfo_var, SpineCharAnchor_tFC80D5B34171C5C8B5E7C21C93029946BE855A05_0_0_0_var);
 	IL2CPP_RAISE_MANAGED_EXCEPTION(___skeletonException, NULL);
 }
 IL2CPP_EXTERN_C void SpineCharAnchor_tFC80D5B34171C5C8B5E7C21C93029946BE855A05_marshal_pinvoke_back(const SpineCharAnchor_tFC80D5B34171C5C8B5E7C21C93029946BE855A05_marshaled_pinvoke& marshaled, SpineCharAnchor_tFC80D5B34171C5C8B5E7C21C93029946BE855A05& unmarshaled)
 {
-	Exception_t* ___skeletonException = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field 'skeleton' of type 'SpineCharAnchor': Reference type field marshaling is not supported.");
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SpineCharAnchor_tFC80D5B34171C5C8B5E7C21C93029946BE855A05_0_0_0_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SpineCharAnchor_tFC80D5B34171C5C8B5E7C21C93029946BE855A05____skeleton_FieldInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Exception_t* ___skeletonException = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '%s' of type '%s': Reference type field marshaling is not supported.", SpineCharAnchor_tFC80D5B34171C5C8B5E7C21C93029946BE855A05____skeleton_FieldInfo_var, SpineCharAnchor_tFC80D5B34171C5C8B5E7C21C93029946BE855A05_0_0_0_var);
 	IL2CPP_RAISE_MANAGED_EXCEPTION(___skeletonException, NULL);
 }
 IL2CPP_EXTERN_C void SpineCharAnchor_tFC80D5B34171C5C8B5E7C21C93029946BE855A05_marshal_pinvoke_cleanup(SpineCharAnchor_tFC80D5B34171C5C8B5E7C21C93029946BE855A05_marshaled_pinvoke& marshaled)
@@ -13540,12 +13626,26 @@ IL2CPP_EXTERN_C void SpineCharAnchor_tFC80D5B34171C5C8B5E7C21C93029946BE855A05_m
 }
 IL2CPP_EXTERN_C void SpineCharAnchor_tFC80D5B34171C5C8B5E7C21C93029946BE855A05_marshal_com(const SpineCharAnchor_tFC80D5B34171C5C8B5E7C21C93029946BE855A05& unmarshaled, SpineCharAnchor_tFC80D5B34171C5C8B5E7C21C93029946BE855A05_marshaled_com& marshaled)
 {
-	Exception_t* ___skeletonException = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field 'skeleton' of type 'SpineCharAnchor': Reference type field marshaling is not supported.");
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SpineCharAnchor_tFC80D5B34171C5C8B5E7C21C93029946BE855A05_0_0_0_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SpineCharAnchor_tFC80D5B34171C5C8B5E7C21C93029946BE855A05____skeleton_FieldInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Exception_t* ___skeletonException = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '%s' of type '%s': Reference type field marshaling is not supported.", SpineCharAnchor_tFC80D5B34171C5C8B5E7C21C93029946BE855A05____skeleton_FieldInfo_var, SpineCharAnchor_tFC80D5B34171C5C8B5E7C21C93029946BE855A05_0_0_0_var);
 	IL2CPP_RAISE_MANAGED_EXCEPTION(___skeletonException, NULL);
 }
 IL2CPP_EXTERN_C void SpineCharAnchor_tFC80D5B34171C5C8B5E7C21C93029946BE855A05_marshal_com_back(const SpineCharAnchor_tFC80D5B34171C5C8B5E7C21C93029946BE855A05_marshaled_com& marshaled, SpineCharAnchor_tFC80D5B34171C5C8B5E7C21C93029946BE855A05& unmarshaled)
 {
-	Exception_t* ___skeletonException = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field 'skeleton' of type 'SpineCharAnchor': Reference type field marshaling is not supported.");
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SpineCharAnchor_tFC80D5B34171C5C8B5E7C21C93029946BE855A05_0_0_0_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SpineCharAnchor_tFC80D5B34171C5C8B5E7C21C93029946BE855A05____skeleton_FieldInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Exception_t* ___skeletonException = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '%s' of type '%s': Reference type field marshaling is not supported.", SpineCharAnchor_tFC80D5B34171C5C8B5E7C21C93029946BE855A05____skeleton_FieldInfo_var, SpineCharAnchor_tFC80D5B34171C5C8B5E7C21C93029946BE855A05_0_0_0_var);
 	IL2CPP_RAISE_MANAGED_EXCEPTION(___skeletonException, NULL);
 }
 IL2CPP_EXTERN_C void SpineCharAnchor_tFC80D5B34171C5C8B5E7C21C93029946BE855A05_marshal_com_cleanup(SpineCharAnchor_tFC80D5B34171C5C8B5E7C21C93029946BE855A05_marshaled_com& marshaled)
@@ -21387,6 +21487,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SpinePartStage__cctor_m09D58BB3290A1F69C
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SpineSkillEntry__ctor_mC3DDD096D14922ADB56D7367C9B713D11A31F5BC (SpineSkillEntry_tB6E5E1C19AB564D5367BFFD1D13DE0E3874B7420* __this, const RuntimeMethod* method) 
 {
 	{
@@ -26438,9 +26554,10 @@ IL_0035:
 
 CATCH_0057:
 	{
+		Exception_t* L_13 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
 		il2cpp_codegen_runtime_class_init_inline(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&AwakenMode_t66AA8BA20858E276AA2D63F2F36FD9857162B9DB_il2cpp_TypeInfo_var)));
-		bool L_13 = ((AwakenMode_t66AA8BA20858E276AA2D63F2F36FD9857162B9DB_StaticFields*)il2cpp_codegen_static_fields_for(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&AwakenMode_t66AA8BA20858E276AA2D63F2F36FD9857162B9DB_il2cpp_TypeInfo_var))))->___debug;
-		IL2CPP_POP_ACTIVE_EXCEPTION();
+		bool L_14 = ((AwakenMode_t66AA8BA20858E276AA2D63F2F36FD9857162B9DB_StaticFields*)il2cpp_codegen_static_fields_for(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&AwakenMode_t66AA8BA20858E276AA2D63F2F36FD9857162B9DB_il2cpp_TypeInfo_var))))->___debug;
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_0000;
 	}
 

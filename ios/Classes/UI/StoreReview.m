@@ -1,4 +1,4 @@
-#if PLATFORM_IOS || PLATFORM_BRATWURST
+#if PLATFORM_IOS || PLATFORM_VISIONOS
 
 // This definition is here only for compiler to know about selector requestReview
 @interface UnityStoreReviewController
@@ -15,4 +15,4 @@ bool UnityRequestStoreReview()
     return true;
 }
 
-#endif // PLATFORM_IOS || PLATFORM_BRATWURST
+#endif // PLATFORM_IOS || PLATFORM_VISIONOS

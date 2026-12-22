@@ -116,7 +116,9 @@ void    UnityOrientationRequestWasCommitted(void);
 int     UnityReportResizeView(unsigned w, unsigned h, unsigned /*ScreenOrientation*/ contentOrientation);   // returns ScreenOrientation
 void    UnityReportSafeAreaChange(float x, float y, float w, float h);
 void    UnityReportBackbufferChange(UnityRenderBufferHandle colorBB, UnityRenderBufferHandle depthBB);
+#if !PLATFORM_VISIONOS
 float   UnityCalculateScalingFactorFromTargetDPI(UIScreen* screen);
+#endif
 void    UnityReportDisplayCutouts(const float* x, const float* y, const float* width, const float* height, int count);
 
 // player settings
@@ -229,11 +231,14 @@ extern "C" {
 // UnityAppController.mm
 UIViewController*       UnityGetGLViewController(void);
 UIView*                 UnityGetGLView(void);
+UnityView*              UnityGetUnityView(void);
 UIWindow*               UnityGetMainWindow(void);
 enum ScreenOrientation  UnityCurrentOrientation(void);
 
 // Unity/DisplayManager.mm
+#if !PLATFORM_VISIONOS
 float                   UnityScreenScaleFactor(UIScreen* screen);
+#endif
 
 // Unity/DeviceSettings.mm
 int                     UnityDeviceHasCutout(void);

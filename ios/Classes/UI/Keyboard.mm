@@ -27,7 +27,7 @@ extern "C" void UnityKeyboard_LayoutChanged(NSString* layout);
     // in case of multi-line input we use UITextView with UIToolbar as accessory view
     // tvOS does not support multiline input thus only UITextField option is implemented
     // tvOS does not support UIToolbar so we rely on tvOS default processing
-#if PLATFORM_IOS || PLATFORM_BRATWURST
+#if PLATFORM_IOS || PLATFORM_VISIONOS
     UITextView*     textView;
 
     UIToolbar*      viewToolbar;
@@ -38,7 +38,7 @@ extern "C" void UnityKeyboard_LayoutChanged(NSString* layout);
     UIBarButtonItem *singleLineDone, *singleLineCancel, *singleLineInputField;
 
     NSLayoutConstraint* widthConstraint;
-    int singleLineSystemButtonsSpace;
+    CGFloat singleLineSystemButtonsSpace;
 #endif
 
     UITextField*    textField;
@@ -92,7 +92,7 @@ extern "C" void UnityKeyboard_LayoutChanged(NSString* layout);
     return YES;
 }
 
-#if PLATFORM_IOS || PLATFORM_BRATWURST
+#if PLATFORM_IOS || PLATFORM_VISIONOS
 - (void)textInputModeDidChange:(NSNotification*)notification
 {
     [self setPendingSelectionRequest];
@@ -143,11 +143,21 @@ extern "C" void UnityKeyboard_LayoutChanged(NSString* layout);
 
 - (void)textViewDidChange:(UITextView *)textView
 {
+    if (textView.markedTextRange == nil && textView.text.length > _characterLimit && _characterLimit != 0)
+    {
+      textView.text = [textView.text substringToIndex: _characterLimit];
+    }
+    
     UnityKeyboard_TextChanged(textView.text);
 }
 
 - (void)textFieldDidChange:(UITextField*)textField
 {
+    if (textField.markedTextRange == nil && textField.text.length > _characterLimit && _characterLimit != 0)
+    {
+      textField.text = [textField.text substringToIndex: _characterLimit];
+    }
+    
     UnityKeyboard_TextChanged(textField.text);
 }
 
@@ -159,7 +169,7 @@ extern "C" void UnityKeyboard_LayoutChanged(NSString* layout);
     return YES;
 }
 
-#if PLATFORM_IOS || PLATFORM_BRATWURST
+#if PLATFORM_IOS || PLATFORM_VISIONOS
 
 - (void)keyboardWillShow:(NSNotification *)notification
 {
@@ -265,7 +275,7 @@ extern "C" void UnityKeyboard_LayoutChanged(NSString* layout);
     _keyboard = nil;
 }
 
-#if PLATFORM_IOS || PLATFORM_BRATWURST
+#if PLATFORM_IOS || PLATFORM_VISIONOS
 - (UIToolbar*)createToolbarWithItems:(NSArray*)items
 {
     UIToolbar* toolbar = [[UIToolbar alloc] initWithFrame: CGRectMake(0, 840, 320, kToolBarHeight)];
@@ -298,17 +308,18 @@ extern "C" void UnityKeyboard_LayoutChanged(NSString* layout);
     // That's why we keep UIBarButtonSystemItemDone/UIBarButtonSystemItemCancel above
     //   and try to translate "Done"/"Cancel" in a way that "should" work
     //   if localization fails we will still have "some" values (coming from english)
-    //   and while this wont work with, say, asian languages - it should not regress the current behaviour
     UIFont* font = [UIFont systemFontOfSize: kSingleLineFontSize];
     NSBundle* uikitBundle = [NSBundle bundleForClass: UIApplication.class];
     NSString* doneStr   = [uikitBundle localizedStringForKey: @"Done" value: nil table: nil];
     NSString* cancelStr = [uikitBundle localizedStringForKey: @"Cancel" value: nil table: nil];
 
     // mind you, all of that is highly empirical.
-    // we assume space between items to be 18 [both betwen buttons and on the sides]
-    // we also assume that button width would be more less title width exactly (it should be quite close though)
-    const int doneW   = (int)[doneStr sizeWithAttributes: @{NSFontAttributeName: font}].width;
-    const int cancelW = (int)[cancelStr sizeWithAttributes: @{NSFontAttributeName: font}].width;
+    // we assume space between items to be 18 [both between buttons and on the sides]
+    // we also assume that button width would be more or less the title width exactly (it should be quite close though)
+
+    // some language fonts (i.e korean, vietnamese..) can have non integer width (i.e 34.5999), thus we round up the width to fit the buttons
+    const CGFloat doneW   = ceil([doneStr   sizeWithAttributes: @{NSFontAttributeName: font}].width);
+    const CGFloat cancelW = ceil([cancelStr sizeWithAttributes: @{NSFontAttributeName: font}].width);
 
     singleLineSystemButtonsSpace = doneW + cancelW + 3 * 18;
 }
@@ -321,7 +332,7 @@ extern "C" void UnityKeyboard_LayoutChanged(NSString* layout);
     self = [super init];
     if (self)
     {
-#if PLATFORM_IOS || PLATFORM_BRATWURST
+#if PLATFORM_IOS || PLATFORM_VISIONOS
         textView = [[UITextView alloc] initWithFrame: CGRectMake(0, 840, 480, 30)];
         textView.delegate = self;
         textView.font = [UIFont systemFontOfSize: 18.0];
@@ -339,17 +350,17 @@ extern "C" void UnityKeyboard_LayoutChanged(NSString* layout);
         textField.font = [UIFont systemFontOfSize: kSingleLineFontSize];
         textField.clearButtonMode = UITextFieldViewModeWhileEditing;
 
-#if PLATFORM_IOS || PLATFORM_BRATWURST
+#if PLATFORM_IOS || PLATFORM_VISIONOS
         widthConstraint = [NSLayoutConstraint constraintWithItem: textField attribute: NSLayoutAttributeWidth relatedBy: NSLayoutRelationEqual toItem: nil attribute: NSLayoutAttributeNotAnAttribute multiplier: 1.0 constant: textField.frame.size.width];
         [textField addConstraint: widthConstraint];
 #endif
         [textField addTarget: self action: @selector(textFieldDidChange:) forControlEvents: UIControlEventEditingChanged];
 
-#if PLATFORM_IOS || PLATFORM_BRATWURST
+#if PLATFORM_IOS || PLATFORM_VISIONOS
         [self createToolbars];
 #endif
 
-#if PLATFORM_IOS || PLATFORM_BRATWURST
+#if PLATFORM_IOS || PLATFORM_VISIONOS
         [[NSNotificationCenter defaultCenter] addObserver: self selector: @selector(keyboardWillShow:) name: UIKeyboardWillShowNotification object: nil];
         [[NSNotificationCenter defaultCenter] addObserver: self selector: @selector(keyboardDidShow:) name: UIKeyboardDidShowNotification object: nil];
         [[NSNotificationCenter defaultCenter] addObserver: self selector: @selector(keyboardWillHide:) name: UIKeyboardWillHideNotification object: nil];
@@ -359,6 +370,7 @@ extern "C" void UnityKeyboard_LayoutChanged(NSString* layout);
 #endif
 
         [[NSNotificationCenter defaultCenter] addObserver: self selector: @selector(textInputDone:) name: UITextFieldTextDidEndEditingNotification object: nil];
+        [[NSNotificationCenter defaultCenter] addObserver: self selector: @selector(textInputDone:) name: UITextViewTextDidEndEditingNotification object: nil];
     }
 
     return self;
@@ -428,7 +440,7 @@ extern "C" void UnityKeyboard_LayoutChanged(NSString* layout);
 
     _characterLimit = param.characterLimit;
 
-#if PLATFORM_IOS || PLATFORM_BRATWURST
+#if PLATFORM_IOS || PLATFORM_VISIONOS
     _multiline = param.multiline;
     if (_multiline)
     {
@@ -485,6 +497,13 @@ extern "C" void UnityKeyboard_LayoutChanged(NSString* layout);
 
         [UnityGetGLView() addSubview: editView];
         [inputView becomeFirstResponder];
+
+#if PLATFORM_TVOS
+        // make keyboard usable via controller by allowing exit to home temporarily
+        // val 3, as second lowest bit indicates a temporary disable
+        if (UnityGetAppleTVRemoteAllowExitToMenu() == 0)
+            UnitySetAppleTVRemoteAllowExitToMenu(3);
+#endif
     }
 
     // we need to reload input views when switching the keyboard type for already active keyboard
@@ -508,7 +527,11 @@ extern "C" void UnityKeyboard_LayoutChanged(NSString* layout);
     // Keyboard notifications are not supported on tvOS so keyboardWillHide: will never be called which would set _active to false.
     // To work around that limitation we will update _active from here.
     #if PLATFORM_TVOS
+    BOOL wasActive = _active;
     _active = editView.isFirstResponder;
+    // if closing, restore exit value to what it was (getter ignores temp value and returns what it is meant to be)
+    if (!_active && wasActive)
+        UnitySetAppleTVRemoteAllowExitToMenu(UnityGetAppleTVRemoteAllowExitToMenu());
     #endif
 }
 
@@ -522,7 +545,7 @@ extern "C" void UnityKeyboard_LayoutChanged(NSString* layout);
     _active = editView.isFirstResponder;
     editView.hidden = YES;
 
-    #if PLATFORM_IOS || PLATFORM_BRATWURST
+    #if PLATFORM_IOS || PLATFORM_VISIONOS
     viewToolbar.hidden = YES;
     #endif
 
@@ -549,7 +572,7 @@ extern "C" void UnityKeyboard_LayoutChanged(NSString* layout);
 
     textField.returnKeyType = _inputHidden ? UIReturnKeyDone : UIReturnKeyDefault;
 
-    #if PLATFORM_IOS || PLATFORM_BRATWURST
+    #if PLATFORM_IOS || PLATFORM_VISIONOS
     viewToolbar.hidden  = !_multiline || _inputHidden ? YES : NO;
     #endif
     editView.hidden     = _inputHidden ? YES : NO;
@@ -557,7 +580,7 @@ extern "C" void UnityKeyboard_LayoutChanged(NSString* layout);
     [self setTextInputTraits: textField withParam: cachedKeyboardParam];
 }
 
-#if PLATFORM_IOS || PLATFORM_BRATWURST
+#if PLATFORM_IOS || PLATFORM_VISIONOS
 - (void)positionInput:(CGRect)kbRect x:(float)x y:(float)y
 {
     const float safeAreaInsetLeft = [UnityGetGLView() safeAreaInsets].left;
@@ -669,7 +692,7 @@ extern "C" void UnityKeyboard_LayoutChanged(NSString* layout);
 
 - (void)setText:(NSString*)newText
 {
-#if PLATFORM_IOS || PLATFORM_BRATWURST
+#if PLATFORM_IOS || PLATFORM_VISIONOS
     if (_multiline)
         textView.text = newText;
     else
@@ -714,6 +737,11 @@ extern "C" void UnityKeyboard_LayoutChanged(NSString* layout);
         return [NSClassFromString(@"GCKeyboard") valueForKey: @"coalescedKeyboard"] != nil;
     else // The minimum height a software keyboard will be on iOS is 160, A bluetooth keyboard just uses a toolbar which will be smaller than this.
         return _heightOfKeyboard < 160.0f;
+}
+
+- (UITextField*)getTextField
+{
+    return textField;
 }
 
 static bool StringContainsEmoji(NSString *string);
@@ -761,7 +789,7 @@ static bool StringContainsEmoji(NSString *string);
 
         NSString* newText = [currentText stringByReplacingCharactersInRange: range withString: newReplacementText];
 
-#if PLATFORM_IOS || PLATFORM_BRATWURST
+#if PLATFORM_IOS || PLATFORM_VISIONOS
         if (_multiline)
             [textView setText: newText];
         else
@@ -787,7 +815,7 @@ static bool StringContainsEmoji(NSString *string);
         if (_inputHidden && _hiddenSelection.length > 0)
         {
             NSString* newText = [currentText stringByReplacingCharactersInRange: _hiddenSelection withString: text_];
-#if PLATFORM_IOS || PLATFORM_BRATWURST
+#if PLATFORM_IOS || PLATFORM_VISIONOS
             if (_multiline)
                 [textView setText: newText];
             else

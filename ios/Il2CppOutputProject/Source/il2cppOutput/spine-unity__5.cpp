@@ -173,6 +173,7 @@ struct DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E;
 struct EventQueue_tD7A22C8477C3484CB82157A339353AD637C1704D;
 struct IAsyncResult_t7B9B5A0ECB35DCEC31B8A8122C37D687369253B5;
 struct IDictionary_t6D03155AF1FA9083817AA5B6AD7DEEACC26AB220;
+struct IHasRendererObject_t6594EF210C9A6646E5095CA66C71BF9EBDF70DE1;
 struct Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3;
 struct MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D;
 struct MemberFilter_tF644F1AE82F611B677CE1964D5A3277DDA21D553;
@@ -253,6 +254,9 @@ IL2CPP_EXTERN_C RuntimeClass* TrackEntryDelegate_tC534B015761F6771D522A1894DFC27
 IL2CPP_EXTERN_C RuntimeClass* TranslateTimeline_t36EFB83F76B7F46E3F19659128CF4F5428FEF8C5_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* Type_t_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeField* IntAndAtlasRegionKey_tCAE78073244D011942B12146D09733909DEEDF0A____region_FieldInfo_var;
+IL2CPP_EXTERN_C RuntimeField* MaterialTexturePair_t9FC9EF446FA82ED7D584C81C11ABE5776F441654____texture2D_FieldInfo_var;
+IL2CPP_EXTERN_C RuntimeField* SlotMaterialTextureTuple_t29B8FAB388123E050DB04095CA0221A102A8E3B1____slot_FieldInfo_var;
 IL2CPP_EXTERN_C String_t* _stringLiteral068D32A44FD7B0AEB9A21A798E396ED146BAE776;
 IL2CPP_EXTERN_C String_t* _stringLiteral148A426DD1C49827867FBFC78623B954CEE498DE;
 IL2CPP_EXTERN_C String_t* _stringLiteral17507BA2A7941191B3EFC1C1112526FB466FD8CA;
@@ -361,6 +365,9 @@ IL2CPP_EXTERN_C const RuntimeMethod* SkinUtilities_GetAttachment_mF3ABBFDC11D6A9
 IL2CPP_EXTERN_C const RuntimeMethod* SkinUtilities_RemoveAttachment_mAA8FAE9E16586170C455438334C5E58B21900621_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* SkinUtilities_SetAttachment_m3F750D9042C53844D7F8836CB85267F161DE46FA_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* WaitForSpineTrackEntryEnd_HandleEnd_mA05FF022BC59A4A1AD8B5717EC49969855D572BF_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeType* IntAndAtlasRegionKey_tCAE78073244D011942B12146D09733909DEEDF0A_0_0_0_var;
+IL2CPP_EXTERN_C const RuntimeType* MaterialTexturePair_t9FC9EF446FA82ED7D584C81C11ABE5776F441654_0_0_0_var;
+IL2CPP_EXTERN_C const RuntimeType* SlotMaterialTextureTuple_t29B8FAB388123E050DB04095CA0221A102A8E3B1_0_0_0_var;
 IL2CPP_EXTERN_C const RuntimeType* TranslateTimeline_t36EFB83F76B7F46E3F19659128CF4F5428FEF8C5_0_0_0_var;
 struct Delegate_t_marshaled_com;
 struct Delegate_t_marshaled_pinvoke;
@@ -536,18 +543,6 @@ struct AnimationState_t056B14929BC2451BF251DE322CC4B9C7982015DC  : public Runtim
 	int32_t ___unkeyedState;
 	Pool_1_t2511ABDF24C6E1B959576D963729E5F88506C991* ___trackEntryPool;
 };
-struct AtlasPage_t7006B5B3CA10AEC136EFEFD15809E997801EC22F  : public RuntimeObject
-{
-	String_t* ___name;
-	int32_t ___format;
-	int32_t ___minFilter;
-	int32_t ___magFilter;
-	int32_t ___uWrap;
-	int32_t ___vWrap;
-	RuntimeObject* ___rendererObject;
-	int32_t ___width;
-	int32_t ___height;
-};
 struct AtlasRegion_t6A2058CDC04D0E11186F88A4BDCA6DB9BAE30563  : public RuntimeObject
 {
 	AtlasPage_t7006B5B3CA10AEC136EFEFD15809E997801EC22F* ___page;
@@ -582,22 +577,6 @@ struct AttachmentCloneExtensions_t4061B205E9364F33C63F08337C29F603CF7121D3  : pu
 };
 struct AttachmentRegionExtensions_tA3275D9F0592C8829489F3C9242B211594FC6666  : public RuntimeObject
 {
-};
-struct BoneData_t84F99F74AB40F657E1EB4C464E15811430305B7A  : public RuntimeObject
-{
-	int32_t ___index;
-	String_t* ___name;
-	BoneData_t84F99F74AB40F657E1EB4C464E15811430305B7A* ___parent;
-	float ___length;
-	float ___x;
-	float ___y;
-	float ___rotation;
-	float ___scaleX;
-	float ___scaleY;
-	float ___shearX;
-	float ___shearY;
-	int32_t ___transformMode;
-	bool ___skinRequired;
 };
 struct CollectionExtensions_t0A0DFAA6EB30FA432CBFD9B831970E764C757665  : public RuntimeObject
 {
@@ -686,22 +665,6 @@ struct Slot_t6C9F8A568734A033D371E1FA269E58AE118DEB85  : public RuntimeObject
 	ExposedList_1_tD73D23BD855506DEC8EFBB0A8EAA86A1F2053245* ___deform;
 	int32_t ___attachmentState;
 };
-struct SlotData_t2816203E3F6E61D19CD0F98B0654EBBF50E30BB1  : public RuntimeObject
-{
-	int32_t ___index;
-	String_t* ___name;
-	BoneData_t84F99F74AB40F657E1EB4C464E15811430305B7A* ___boneData;
-	float ___r;
-	float ___g;
-	float ___b;
-	float ___a;
-	float ___r2;
-	float ___g2;
-	float ___b2;
-	bool ___hasSecondColor;
-	String_t* ___attachmentName;
-	int32_t ___blendMode;
-};
 struct String_t  : public RuntimeObject
 {
 	int32_t ____stringLength;
@@ -709,44 +672,6 @@ struct String_t  : public RuntimeObject
 };
 struct TimelineExtensions_t7592B34010DAA8AD97542034D1941C1D61443063  : public RuntimeObject
 {
-};
-struct TrackEntry_t1496EC4C0D889FEFFA9170033055B7CF70FA43EB  : public RuntimeObject
-{
-	Animation_tD27D05B1F34A664CFD328E44F1FB594E82757D62* ___animation;
-	TrackEntry_t1496EC4C0D889FEFFA9170033055B7CF70FA43EB* ___next;
-	TrackEntry_t1496EC4C0D889FEFFA9170033055B7CF70FA43EB* ___mixingFrom;
-	TrackEntry_t1496EC4C0D889FEFFA9170033055B7CF70FA43EB* ___mixingTo;
-	TrackEntryDelegate_tC534B015761F6771D522A1894DFC271421A4A05C* ___Start;
-	TrackEntryDelegate_tC534B015761F6771D522A1894DFC271421A4A05C* ___Interrupt;
-	TrackEntryDelegate_tC534B015761F6771D522A1894DFC271421A4A05C* ___End;
-	TrackEntryDelegate_tC534B015761F6771D522A1894DFC271421A4A05C* ___Dispose;
-	TrackEntryDelegate_tC534B015761F6771D522A1894DFC271421A4A05C* ___Complete;
-	TrackEntryEventDelegate_tC73115975F60CA3AE0364B9EB9901B89E30359F3* ___Event;
-	int32_t ___trackIndex;
-	bool ___loop;
-	bool ___holdPrevious;
-	float ___eventThreshold;
-	float ___attachmentThreshold;
-	float ___drawOrderThreshold;
-	float ___animationStart;
-	float ___animationEnd;
-	float ___animationLast;
-	float ___nextAnimationLast;
-	float ___delay;
-	float ___trackTime;
-	float ___trackLast;
-	float ___nextTrackLast;
-	float ___trackEnd;
-	float ___timeScale;
-	float ___alpha;
-	float ___mixTime;
-	float ___mixDuration;
-	float ___interruptAlpha;
-	float ___totalAlpha;
-	int32_t ___mixBlend;
-	ExposedList_1_t78C35B13C09679E167D37A21B1793179083457D5* ___timelineMode;
-	ExposedList_1_t19DC027924CCEBF55B52280A831270C82F0F7B9E* ___timelineHoldMix;
-	ExposedList_1_tD73D23BD855506DEC8EFBB0A8EAA86A1F2053245* ___timelinesRotation;
 };
 struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F  : public RuntimeObject
 {
@@ -1055,10 +980,18 @@ struct KeyValuePair_2_t28988BBBE3C6CF4DDD1C9D9B63EE08762A2FD045
 	SkinEntry_tACB08011A31FCF4A72C87167112DE23DB47B5198 ___key;
 	RuntimeObject* ___value;
 };
+struct BlendMode_t0A136AF015FE67C8B00B2507E77E62B3C5EF42D3 
+{
+	int32_t ___value__;
+};
 struct Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_Center;
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_Extents;
+};
+struct CopyTextureSupport_t4EFE718FA2FC4A185D5011E063FAA1249550C644 
+{
+	int32_t ___value__;
 };
 struct Delegate_t  : public RuntimeObject
 {
@@ -1165,6 +1098,14 @@ struct Exception_t_marshaled_com
 	Il2CppSafeArray* ___native_trace_ips;
 	int32_t ___caught_in_unmanaged;
 };
+struct FilterMode_t4AD57F1A3FE272D650E0E688BA044AE872BD2A34 
+{
+	int32_t ___value__;
+};
+struct Format_tEDB6982104E615C577FEB18811167334F6FEAB6E 
+{
+	int32_t ___value__;
+};
 struct MeshAttachment_t129AA3395D17D2957BCBA07FFC642CD9993DDF35  : public VertexAttachment_t664CA8A1B5A0699762A0CE9A8E4ABF6D1BAE89B9
 {
 	float ___regionOffsetX;
@@ -1194,6 +1135,10 @@ struct MeshAttachment_t129AA3395D17D2957BCBA07FFC642CD9993DDF35  : public Vertex
 	float ___U3CWidthU3Ek__BackingField;
 	float ___U3CHeightU3Ek__BackingField;
 };
+struct MixBlend_t116B57D71E0C1D266A187DDF3F8BE0C19D6D9245 
+{
+	int32_t ___value__;
+};
 struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C  : public RuntimeObject
 {
 	intptr_t ___m_CachedPtr;
@@ -1210,9 +1155,69 @@ struct RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B
 {
 	intptr_t ___value;
 };
+struct SpriteMaskInteraction_tC888A8071B3F72BFCCC7717F292C303839070D42 
+{
+	int32_t ___value__;
+};
+struct SpritePackingMode_t9D37AACA819C3BC33A2FFD3E1E4F8ADA38972C66 
+{
+	int32_t ___value__;
+};
+struct SpritePackingRotation_tB7E07D538FFBB0031B3C6FB2F987B8D64BC19000 
+{
+	int32_t ___value__;
+};
+struct TextureFilter_t9897C4559FFA98F52EAD880DACFFB498374920BE 
+{
+	int32_t ___value__;
+};
 struct TextureFormat_t87A73E4A3850D3410DC211676FC14B94226C1C1D 
 {
 	int32_t ___value__;
+};
+struct TextureWrap_t1E76B01890FC306AA7E65E82F6DF18E73C363068 
+{
+	int32_t ___value__;
+};
+struct TextureWrapMode_tF9851343029052ED45668D1C99BAE09B2CCC13AD 
+{
+	int32_t ___value__;
+};
+struct TransformMode_tBE7B74C5F7DE70A4EEBAB1646101BB58AE78F27C 
+{
+	int32_t ___value__;
+};
+struct UpdateMode_t3F2A909DE2682AEDBDF54EAFDD1A065FB1E5384A 
+{
+	int32_t ___value__;
+};
+struct AtlasPage_t7006B5B3CA10AEC136EFEFD15809E997801EC22F  : public RuntimeObject
+{
+	String_t* ___name;
+	int32_t ___format;
+	int32_t ___minFilter;
+	int32_t ___magFilter;
+	int32_t ___uWrap;
+	int32_t ___vWrap;
+	RuntimeObject* ___rendererObject;
+	int32_t ___width;
+	int32_t ___height;
+};
+struct BoneData_t84F99F74AB40F657E1EB4C464E15811430305B7A  : public RuntimeObject
+{
+	int32_t ___index;
+	String_t* ___name;
+	BoneData_t84F99F74AB40F657E1EB4C464E15811430305B7A* ___parent;
+	float ___length;
+	float ___x;
+	float ___y;
+	float ___rotation;
+	float ___scaleX;
+	float ___scaleY;
+	float ___shearX;
+	float ___shearY;
+	int32_t ___transformMode;
+	bool ___skinRequired;
 };
 struct Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
 {
@@ -1244,6 +1249,22 @@ struct ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A_marshaled_com 
 struct Shader_tADC867D36B7876EE22427FAA2CE485105F4EE692  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
 {
 };
+struct SlotData_t2816203E3F6E61D19CD0F98B0654EBBF50E30BB1  : public RuntimeObject
+{
+	int32_t ___index;
+	String_t* ___name;
+	BoneData_t84F99F74AB40F657E1EB4C464E15811430305B7A* ___boneData;
+	float ___r;
+	float ___g;
+	float ___b;
+	float ___a;
+	float ___r2;
+	float ___g2;
+	float ___b2;
+	bool ___hasSecondColor;
+	String_t* ___attachmentName;
+	int32_t ___blendMode;
+};
 struct Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
 {
 };
@@ -1252,6 +1273,44 @@ struct SystemException_tCC48D868298F4C0705279823E34B00F4FBDB7295  : public Excep
 };
 struct Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
 {
+};
+struct TrackEntry_t1496EC4C0D889FEFFA9170033055B7CF70FA43EB  : public RuntimeObject
+{
+	Animation_tD27D05B1F34A664CFD328E44F1FB594E82757D62* ___animation;
+	TrackEntry_t1496EC4C0D889FEFFA9170033055B7CF70FA43EB* ___next;
+	TrackEntry_t1496EC4C0D889FEFFA9170033055B7CF70FA43EB* ___mixingFrom;
+	TrackEntry_t1496EC4C0D889FEFFA9170033055B7CF70FA43EB* ___mixingTo;
+	TrackEntryDelegate_tC534B015761F6771D522A1894DFC271421A4A05C* ___Start;
+	TrackEntryDelegate_tC534B015761F6771D522A1894DFC271421A4A05C* ___Interrupt;
+	TrackEntryDelegate_tC534B015761F6771D522A1894DFC271421A4A05C* ___End;
+	TrackEntryDelegate_tC534B015761F6771D522A1894DFC271421A4A05C* ___Dispose;
+	TrackEntryDelegate_tC534B015761F6771D522A1894DFC271421A4A05C* ___Complete;
+	TrackEntryEventDelegate_tC73115975F60CA3AE0364B9EB9901B89E30359F3* ___Event;
+	int32_t ___trackIndex;
+	bool ___loop;
+	bool ___holdPrevious;
+	float ___eventThreshold;
+	float ___attachmentThreshold;
+	float ___drawOrderThreshold;
+	float ___animationStart;
+	float ___animationEnd;
+	float ___animationLast;
+	float ___nextAnimationLast;
+	float ___delay;
+	float ___trackTime;
+	float ___trackLast;
+	float ___nextTrackLast;
+	float ___trackEnd;
+	float ___timeScale;
+	float ___alpha;
+	float ___mixTime;
+	float ___mixDuration;
+	float ___interruptAlpha;
+	float ___totalAlpha;
+	int32_t ___mixBlend;
+	ExposedList_1_t78C35B13C09679E167D37A21B1793179083457D5* ___timelineMode;
+	ExposedList_1_t19DC027924CCEBF55B52280A831270C82F0F7B9E* ___timelineHoldMix;
+	ExposedList_1_tD73D23BD855506DEC8EFBB0A8EAA86A1F2053245* ___timelinesRotation;
 };
 struct Type_t  : public MemberInfo_t
 {
@@ -6573,12 +6632,26 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AtlasUtilities__cctor_mE1658277E9DD6D8A6
 #endif
 IL2CPP_EXTERN_C void IntAndAtlasRegionKey_tCAE78073244D011942B12146D09733909DEEDF0A_marshal_pinvoke(const IntAndAtlasRegionKey_tCAE78073244D011942B12146D09733909DEEDF0A& unmarshaled, IntAndAtlasRegionKey_tCAE78073244D011942B12146D09733909DEEDF0A_marshaled_pinvoke& marshaled)
 {
-	Exception_t* ___regionException = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field 'region' of type 'IntAndAtlasRegionKey': Reference type field marshaling is not supported.");
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IntAndAtlasRegionKey_tCAE78073244D011942B12146D09733909DEEDF0A_0_0_0_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IntAndAtlasRegionKey_tCAE78073244D011942B12146D09733909DEEDF0A____region_FieldInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Exception_t* ___regionException = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '%s' of type '%s': Reference type field marshaling is not supported.", IntAndAtlasRegionKey_tCAE78073244D011942B12146D09733909DEEDF0A____region_FieldInfo_var, IntAndAtlasRegionKey_tCAE78073244D011942B12146D09733909DEEDF0A_0_0_0_var);
 	IL2CPP_RAISE_MANAGED_EXCEPTION(___regionException, NULL);
 }
 IL2CPP_EXTERN_C void IntAndAtlasRegionKey_tCAE78073244D011942B12146D09733909DEEDF0A_marshal_pinvoke_back(const IntAndAtlasRegionKey_tCAE78073244D011942B12146D09733909DEEDF0A_marshaled_pinvoke& marshaled, IntAndAtlasRegionKey_tCAE78073244D011942B12146D09733909DEEDF0A& unmarshaled)
 {
-	Exception_t* ___regionException = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field 'region' of type 'IntAndAtlasRegionKey': Reference type field marshaling is not supported.");
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IntAndAtlasRegionKey_tCAE78073244D011942B12146D09733909DEEDF0A_0_0_0_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IntAndAtlasRegionKey_tCAE78073244D011942B12146D09733909DEEDF0A____region_FieldInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Exception_t* ___regionException = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '%s' of type '%s': Reference type field marshaling is not supported.", IntAndAtlasRegionKey_tCAE78073244D011942B12146D09733909DEEDF0A____region_FieldInfo_var, IntAndAtlasRegionKey_tCAE78073244D011942B12146D09733909DEEDF0A_0_0_0_var);
 	IL2CPP_RAISE_MANAGED_EXCEPTION(___regionException, NULL);
 }
 IL2CPP_EXTERN_C void IntAndAtlasRegionKey_tCAE78073244D011942B12146D09733909DEEDF0A_marshal_pinvoke_cleanup(IntAndAtlasRegionKey_tCAE78073244D011942B12146D09733909DEEDF0A_marshaled_pinvoke& marshaled)
@@ -6586,12 +6659,26 @@ IL2CPP_EXTERN_C void IntAndAtlasRegionKey_tCAE78073244D011942B12146D09733909DEED
 }
 IL2CPP_EXTERN_C void IntAndAtlasRegionKey_tCAE78073244D011942B12146D09733909DEEDF0A_marshal_com(const IntAndAtlasRegionKey_tCAE78073244D011942B12146D09733909DEEDF0A& unmarshaled, IntAndAtlasRegionKey_tCAE78073244D011942B12146D09733909DEEDF0A_marshaled_com& marshaled)
 {
-	Exception_t* ___regionException = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field 'region' of type 'IntAndAtlasRegionKey': Reference type field marshaling is not supported.");
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IntAndAtlasRegionKey_tCAE78073244D011942B12146D09733909DEEDF0A_0_0_0_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IntAndAtlasRegionKey_tCAE78073244D011942B12146D09733909DEEDF0A____region_FieldInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Exception_t* ___regionException = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '%s' of type '%s': Reference type field marshaling is not supported.", IntAndAtlasRegionKey_tCAE78073244D011942B12146D09733909DEEDF0A____region_FieldInfo_var, IntAndAtlasRegionKey_tCAE78073244D011942B12146D09733909DEEDF0A_0_0_0_var);
 	IL2CPP_RAISE_MANAGED_EXCEPTION(___regionException, NULL);
 }
 IL2CPP_EXTERN_C void IntAndAtlasRegionKey_tCAE78073244D011942B12146D09733909DEEDF0A_marshal_com_back(const IntAndAtlasRegionKey_tCAE78073244D011942B12146D09733909DEEDF0A_marshaled_com& marshaled, IntAndAtlasRegionKey_tCAE78073244D011942B12146D09733909DEEDF0A& unmarshaled)
 {
-	Exception_t* ___regionException = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field 'region' of type 'IntAndAtlasRegionKey': Reference type field marshaling is not supported.");
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IntAndAtlasRegionKey_tCAE78073244D011942B12146D09733909DEEDF0A_0_0_0_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IntAndAtlasRegionKey_tCAE78073244D011942B12146D09733909DEEDF0A____region_FieldInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Exception_t* ___regionException = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '%s' of type '%s': Reference type field marshaling is not supported.", IntAndAtlasRegionKey_tCAE78073244D011942B12146D09733909DEEDF0A____region_FieldInfo_var, IntAndAtlasRegionKey_tCAE78073244D011942B12146D09733909DEEDF0A_0_0_0_var);
 	IL2CPP_RAISE_MANAGED_EXCEPTION(___regionException, NULL);
 }
 IL2CPP_EXTERN_C void IntAndAtlasRegionKey_tCAE78073244D011942B12146D09733909DEEDF0A_marshal_com_cleanup(IntAndAtlasRegionKey_tCAE78073244D011942B12146D09733909DEEDF0A_marshaled_com& marshaled)
@@ -9775,12 +9862,26 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SlotBlendModes__ctor_m7B30AFA311AEA1D339
 #endif
 IL2CPP_EXTERN_C void MaterialTexturePair_t9FC9EF446FA82ED7D584C81C11ABE5776F441654_marshal_pinvoke(const MaterialTexturePair_t9FC9EF446FA82ED7D584C81C11ABE5776F441654& unmarshaled, MaterialTexturePair_t9FC9EF446FA82ED7D584C81C11ABE5776F441654_marshaled_pinvoke& marshaled)
 {
-	Exception_t* ___texture2DException = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field 'texture2D' of type 'MaterialTexturePair': Reference type field marshaling is not supported.");
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MaterialTexturePair_t9FC9EF446FA82ED7D584C81C11ABE5776F441654_0_0_0_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MaterialTexturePair_t9FC9EF446FA82ED7D584C81C11ABE5776F441654____texture2D_FieldInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Exception_t* ___texture2DException = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '%s' of type '%s': Reference type field marshaling is not supported.", MaterialTexturePair_t9FC9EF446FA82ED7D584C81C11ABE5776F441654____texture2D_FieldInfo_var, MaterialTexturePair_t9FC9EF446FA82ED7D584C81C11ABE5776F441654_0_0_0_var);
 	IL2CPP_RAISE_MANAGED_EXCEPTION(___texture2DException, NULL);
 }
 IL2CPP_EXTERN_C void MaterialTexturePair_t9FC9EF446FA82ED7D584C81C11ABE5776F441654_marshal_pinvoke_back(const MaterialTexturePair_t9FC9EF446FA82ED7D584C81C11ABE5776F441654_marshaled_pinvoke& marshaled, MaterialTexturePair_t9FC9EF446FA82ED7D584C81C11ABE5776F441654& unmarshaled)
 {
-	Exception_t* ___texture2DException = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field 'texture2D' of type 'MaterialTexturePair': Reference type field marshaling is not supported.");
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MaterialTexturePair_t9FC9EF446FA82ED7D584C81C11ABE5776F441654_0_0_0_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MaterialTexturePair_t9FC9EF446FA82ED7D584C81C11ABE5776F441654____texture2D_FieldInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Exception_t* ___texture2DException = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '%s' of type '%s': Reference type field marshaling is not supported.", MaterialTexturePair_t9FC9EF446FA82ED7D584C81C11ABE5776F441654____texture2D_FieldInfo_var, MaterialTexturePair_t9FC9EF446FA82ED7D584C81C11ABE5776F441654_0_0_0_var);
 	IL2CPP_RAISE_MANAGED_EXCEPTION(___texture2DException, NULL);
 }
 IL2CPP_EXTERN_C void MaterialTexturePair_t9FC9EF446FA82ED7D584C81C11ABE5776F441654_marshal_pinvoke_cleanup(MaterialTexturePair_t9FC9EF446FA82ED7D584C81C11ABE5776F441654_marshaled_pinvoke& marshaled)
@@ -9788,12 +9889,26 @@ IL2CPP_EXTERN_C void MaterialTexturePair_t9FC9EF446FA82ED7D584C81C11ABE5776F4416
 }
 IL2CPP_EXTERN_C void MaterialTexturePair_t9FC9EF446FA82ED7D584C81C11ABE5776F441654_marshal_com(const MaterialTexturePair_t9FC9EF446FA82ED7D584C81C11ABE5776F441654& unmarshaled, MaterialTexturePair_t9FC9EF446FA82ED7D584C81C11ABE5776F441654_marshaled_com& marshaled)
 {
-	Exception_t* ___texture2DException = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field 'texture2D' of type 'MaterialTexturePair': Reference type field marshaling is not supported.");
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MaterialTexturePair_t9FC9EF446FA82ED7D584C81C11ABE5776F441654_0_0_0_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MaterialTexturePair_t9FC9EF446FA82ED7D584C81C11ABE5776F441654____texture2D_FieldInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Exception_t* ___texture2DException = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '%s' of type '%s': Reference type field marshaling is not supported.", MaterialTexturePair_t9FC9EF446FA82ED7D584C81C11ABE5776F441654____texture2D_FieldInfo_var, MaterialTexturePair_t9FC9EF446FA82ED7D584C81C11ABE5776F441654_0_0_0_var);
 	IL2CPP_RAISE_MANAGED_EXCEPTION(___texture2DException, NULL);
 }
 IL2CPP_EXTERN_C void MaterialTexturePair_t9FC9EF446FA82ED7D584C81C11ABE5776F441654_marshal_com_back(const MaterialTexturePair_t9FC9EF446FA82ED7D584C81C11ABE5776F441654_marshaled_com& marshaled, MaterialTexturePair_t9FC9EF446FA82ED7D584C81C11ABE5776F441654& unmarshaled)
 {
-	Exception_t* ___texture2DException = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field 'texture2D' of type 'MaterialTexturePair': Reference type field marshaling is not supported.");
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MaterialTexturePair_t9FC9EF446FA82ED7D584C81C11ABE5776F441654_0_0_0_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MaterialTexturePair_t9FC9EF446FA82ED7D584C81C11ABE5776F441654____texture2D_FieldInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Exception_t* ___texture2DException = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '%s' of type '%s': Reference type field marshaling is not supported.", MaterialTexturePair_t9FC9EF446FA82ED7D584C81C11ABE5776F441654____texture2D_FieldInfo_var, MaterialTexturePair_t9FC9EF446FA82ED7D584C81C11ABE5776F441654_0_0_0_var);
 	IL2CPP_RAISE_MANAGED_EXCEPTION(___texture2DException, NULL);
 }
 IL2CPP_EXTERN_C void MaterialTexturePair_t9FC9EF446FA82ED7D584C81C11ABE5776F441654_marshal_com_cleanup(MaterialTexturePair_t9FC9EF446FA82ED7D584C81C11ABE5776F441654_marshaled_com& marshaled)
@@ -9828,12 +9943,26 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MaterialWithRefcount__ctor_m5EF31064549A
 #endif
 IL2CPP_EXTERN_C void SlotMaterialTextureTuple_t29B8FAB388123E050DB04095CA0221A102A8E3B1_marshal_pinvoke(const SlotMaterialTextureTuple_t29B8FAB388123E050DB04095CA0221A102A8E3B1& unmarshaled, SlotMaterialTextureTuple_t29B8FAB388123E050DB04095CA0221A102A8E3B1_marshaled_pinvoke& marshaled)
 {
-	Exception_t* ___slotException = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field 'slot' of type 'SlotMaterialTextureTuple': Reference type field marshaling is not supported.");
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SlotMaterialTextureTuple_t29B8FAB388123E050DB04095CA0221A102A8E3B1_0_0_0_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SlotMaterialTextureTuple_t29B8FAB388123E050DB04095CA0221A102A8E3B1____slot_FieldInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Exception_t* ___slotException = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '%s' of type '%s': Reference type field marshaling is not supported.", SlotMaterialTextureTuple_t29B8FAB388123E050DB04095CA0221A102A8E3B1____slot_FieldInfo_var, SlotMaterialTextureTuple_t29B8FAB388123E050DB04095CA0221A102A8E3B1_0_0_0_var);
 	IL2CPP_RAISE_MANAGED_EXCEPTION(___slotException, NULL);
 }
 IL2CPP_EXTERN_C void SlotMaterialTextureTuple_t29B8FAB388123E050DB04095CA0221A102A8E3B1_marshal_pinvoke_back(const SlotMaterialTextureTuple_t29B8FAB388123E050DB04095CA0221A102A8E3B1_marshaled_pinvoke& marshaled, SlotMaterialTextureTuple_t29B8FAB388123E050DB04095CA0221A102A8E3B1& unmarshaled)
 {
-	Exception_t* ___slotException = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field 'slot' of type 'SlotMaterialTextureTuple': Reference type field marshaling is not supported.");
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SlotMaterialTextureTuple_t29B8FAB388123E050DB04095CA0221A102A8E3B1_0_0_0_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SlotMaterialTextureTuple_t29B8FAB388123E050DB04095CA0221A102A8E3B1____slot_FieldInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Exception_t* ___slotException = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '%s' of type '%s': Reference type field marshaling is not supported.", SlotMaterialTextureTuple_t29B8FAB388123E050DB04095CA0221A102A8E3B1____slot_FieldInfo_var, SlotMaterialTextureTuple_t29B8FAB388123E050DB04095CA0221A102A8E3B1_0_0_0_var);
 	IL2CPP_RAISE_MANAGED_EXCEPTION(___slotException, NULL);
 }
 IL2CPP_EXTERN_C void SlotMaterialTextureTuple_t29B8FAB388123E050DB04095CA0221A102A8E3B1_marshal_pinvoke_cleanup(SlotMaterialTextureTuple_t29B8FAB388123E050DB04095CA0221A102A8E3B1_marshaled_pinvoke& marshaled)
@@ -9841,12 +9970,26 @@ IL2CPP_EXTERN_C void SlotMaterialTextureTuple_t29B8FAB388123E050DB04095CA0221A10
 }
 IL2CPP_EXTERN_C void SlotMaterialTextureTuple_t29B8FAB388123E050DB04095CA0221A102A8E3B1_marshal_com(const SlotMaterialTextureTuple_t29B8FAB388123E050DB04095CA0221A102A8E3B1& unmarshaled, SlotMaterialTextureTuple_t29B8FAB388123E050DB04095CA0221A102A8E3B1_marshaled_com& marshaled)
 {
-	Exception_t* ___slotException = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field 'slot' of type 'SlotMaterialTextureTuple': Reference type field marshaling is not supported.");
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SlotMaterialTextureTuple_t29B8FAB388123E050DB04095CA0221A102A8E3B1_0_0_0_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SlotMaterialTextureTuple_t29B8FAB388123E050DB04095CA0221A102A8E3B1____slot_FieldInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Exception_t* ___slotException = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '%s' of type '%s': Reference type field marshaling is not supported.", SlotMaterialTextureTuple_t29B8FAB388123E050DB04095CA0221A102A8E3B1____slot_FieldInfo_var, SlotMaterialTextureTuple_t29B8FAB388123E050DB04095CA0221A102A8E3B1_0_0_0_var);
 	IL2CPP_RAISE_MANAGED_EXCEPTION(___slotException, NULL);
 }
 IL2CPP_EXTERN_C void SlotMaterialTextureTuple_t29B8FAB388123E050DB04095CA0221A102A8E3B1_marshal_com_back(const SlotMaterialTextureTuple_t29B8FAB388123E050DB04095CA0221A102A8E3B1_marshaled_com& marshaled, SlotMaterialTextureTuple_t29B8FAB388123E050DB04095CA0221A102A8E3B1& unmarshaled)
 {
-	Exception_t* ___slotException = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field 'slot' of type 'SlotMaterialTextureTuple': Reference type field marshaling is not supported.");
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SlotMaterialTextureTuple_t29B8FAB388123E050DB04095CA0221A102A8E3B1_0_0_0_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SlotMaterialTextureTuple_t29B8FAB388123E050DB04095CA0221A102A8E3B1____slot_FieldInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Exception_t* ___slotException = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '%s' of type '%s': Reference type field marshaling is not supported.", SlotMaterialTextureTuple_t29B8FAB388123E050DB04095CA0221A102A8E3B1____slot_FieldInfo_var, SlotMaterialTextureTuple_t29B8FAB388123E050DB04095CA0221A102A8E3B1_0_0_0_var);
 	IL2CPP_RAISE_MANAGED_EXCEPTION(___slotException, NULL);
 }
 IL2CPP_EXTERN_C void SlotMaterialTextureTuple_t29B8FAB388123E050DB04095CA0221A102A8E3B1_marshal_com_cleanup(SlotMaterialTextureTuple_t29B8FAB388123E050DB04095CA0221A102A8E3B1_marshaled_com& marshaled)
