@@ -1,0 +1,51 @@
+workflows:
+  ios-unsigned:
+    name: Build unsigned IPA
+    max_build_duration: 90
+    instance_type: mac_mini_m2
+    environment:
+      xcode: 16.2
+    scripts:
+      - name: Ghep file lon da chia nho
+        script: |
+          cd "$CM_BUILD_DIR/ios"
+          for f in $(find . -name "*.part000"); do
+            base="${f%.part000}"
+            cat "$base".part* > "$base"
+            rm "$base".part*
+          done
+
+      - name: Kiem tra thu muc build
+        script: |
+          ls -la "$CM_BUILD_DIR/ios"
+          test -d "$CM_BUILD_DIR/ios/Unity-iPhone.xcodeproj"
+          xcodebuild -version
+          xcodebuild -showsdks
+
+      - name: CocoaPods (bo qua neu khong co Podfile)
+        script: |
+          cd "$CM_BUILD_DIR/ios"
+          if [ -f Podfile ]; then pod install; fi
+
+      - name: Build khong ky
+        script: |
+          set -o pipefail
+          cd "$CM_BUILD_DIR/ios"
+          if [ -d Unity-iPhone.xcworkspace ]; then
+            TARGET="-workspace Unity-iPhone.xcworkspace"
+          else
+            TARGET="-project Unity-iPhone.xcodeproj"
+          fi
+          xcodebuild $TARGET -scheme Unity-iPhone -configuration Release \
+            -sdk iphoneos -destination 'generic/platform=iOS' \
+            -derivedDataPath ../build \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY=""
+
+      - name: Dong goi IPA
+        script: |
+          cd "$CM_BUILD_DIR"
+          mkdir Payload
+          cp -R build/Build/Products/Release-iphoneos/*.app Payload/
+          zip -r app.ipa Payload
+    artifacts:
+      - app.ipa
