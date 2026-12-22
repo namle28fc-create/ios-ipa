@@ -1,8 +1,12 @@
 name: Build unsigned IPA
+
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
+    inputs:
+      xcode_version:
+        description: 'Phien ban Xcode (vi du 16.2, 16.1)'
+        required: false
+        default: '16.2'
 
 env:
   BUILD_DIR: ios
@@ -10,36 +14,55 @@ env:
 jobs:
   build:
     runs-on: macos-14
+    runs-on: macos-15-intel
     steps:
       - uses: actions/checkout@v4
-        with:
-          lfs: true
 
-      - name: CocoaPods (bỏ qua nếu không có Podfile)
+      - name: Ghep file lon da chia nho
+        run: |
+          cd "$BUILD_DIR"
+          for f in $(find . -name "*.part000"); do
+            base="${f%.part000}"
+            cat "$base".part* > "$base"
+            rm "$base".part*
+          done
+
+      - name: Chon Xcode
+        uses: maxim-lobanov/setup-xcode@v1
+        with:
+          xcode-version: ${{ github.event.inputs.xcode_version }}
+
+      - name: Kiem tra thu muc build
+        run: |
+          ls -la "$BUILD_DIR"
+          test -d "$BUILD_DIR/Unity-iPhone.xcodeproj"
+
+      - name: CocoaPods (bo qua neu khong co Podfile)
         working-directory: ${{ env.BUILD_DIR }}
         run: |
           if [ -f Podfile ]; then pod install; fi
 
-      - name: Build không ký
+      - name: Build khong ky
         working-directory: ${{ env.BUILD_DIR }}
         run: |
-          if [ -d Unity-iPhone.xcworkspace ]; then TARGET="-workspace Unity-iPhone.xcworkspace"; else TARGET="-project Unity-iPhone.xcodeproj"; fi
+          set -o pipefail
+          if [ -d Unity-iPhone.xcworkspace ]; then
+            TARGET="-workspace Unity-iPhone.xcworkspace"
+          else
+            TARGET="-project Unity-iPhone.xcodeproj"
+          fi
           xcodebuild $TARGET -scheme Unity-iPhone -configuration Release \
-            -sdk iphoneos \
-            -derivedDataPath $RUNNER_TEMP/build \
-            CODE_SIGNING_ALLOWED=NO \
-            CODE_SIGNING_REQUIRED=NO \
-            CODE_SIGN_IDENTITY="" \
-            build
+            -sdk iphoneos -destination 'generic/platform=iOS' \
+            -derivedDataPath ../build \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY=""
 
-      - name: Đóng gói IPA
+      - name: Dong goi IPA
         run: |
-          APP=$(find $RUNNER_TEMP/build/Build/Products -name "*.app" -maxdepth 2 | head -n 1)
-          mkdir -p Payload
-          cp -R "$APP" Payload/
-          zip -r app-unsigned.ipa Payload
+          mkdir Payload
+          cp -R build/Build/Products/Release-iphoneos/*.app Payload/
+          zip -r app.ipa Payload
 
       - uses: actions/upload-artifact@v4
         with:
-          name: unsigned-ipa
-          path: app-unsigned.ipa
+          name: ipa
+          path: app.ipa
